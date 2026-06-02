@@ -1,0 +1,61 @@
+2026-05-31 13:27:07,787 [INFO] ============================================================
+2026-05-31 13:27:07,787 [INFO] Inicialización de base SQLite del pipeline
+2026-05-31 13:27:07,787 [INFO] Path: C:\Dx_db\pipeline.db
+2026-05-31 13:27:07,788 [INFO] ============================================================
+2026-05-31 13:27:07,788 [INFO] Base existente — verificando/actualizando schema...
+2026-05-31 13:27:07,794 [INFO] Creando tablas...
+2026-05-31 13:27:07,794 [INFO]   OK: ot_intervenciones
+2026-05-31 13:27:07,795 [INFO]   OK: tau_lecturas
+2026-05-31 13:27:07,795 [INFO]   OK: features_ot
+2026-05-31 13:27:07,795 [INFO]   OK: labels_reiterado
+2026-05-31 13:27:07,795 [INFO]   OK: predicciones
+2026-05-31 13:27:07,797 [INFO]   OK: feedback_predicciones
+2026-05-31 13:27:07,797 [INFO]   OK: notificaciones_enviadas
+2026-05-31 13:27:07,797 [INFO]   OK: modelo_versiones
+2026-05-31 13:27:07,802 [INFO]   OK: intervenciones_supervisor
+2026-05-31 13:27:07,802 [INFO] Creando índices...
+2026-05-31 13:27:07,803 [INFO]   20 índices OK
+2026-05-31 13:27:07,804 [INFO] Creando vistas...
+2026-05-31 13:27:07,804 [INFO]   OK: v_training_dataset
+2026-05-31 13:27:07,804 [INFO]   OK: v_modelo_performance
+2026-05-31 13:27:07,804 [INFO]   OK: v_ots_pendientes_label
+2026-05-31 13:27:07,805 [INFO]   OK: v_ranking_tecnicos_30d
+2026-05-31 13:27:07,805 [INFO] Aplicando migraciones de schema...
+2026-05-31 13:27:07,806 [INFO]   Schema al día (1 columnas ya existían)
+2026-05-31 13:27:07,806 [INFO] ============================================================
+2026-05-31 13:27:07,806 [INFO] Tablas:  9
+2026-05-31 13:27:07,807 [INFO] Índices: 20
+2026-05-31 13:27:07,807 [INFO] Vistas:  4
+2026-05-31 13:27:07,807 [INFO] ============================================================
+2026-05-31 13:27:07,807 [INFO] ============================================================
+2026-05-31 13:27:07,808 [INFO] Base: C:\Dx_db\pipeline.db
+2026-05-31 13:27:07,808 [INFO] Tamaño: 84012.0 KB
+2026-05-31 13:27:07,808 [INFO] Última modificación: 2026-05-31 12:30:40
+2026-05-31 13:27:07,808 [INFO] ============================================================
+2026-05-31 13:27:07,809 [INFO] Tablas:
+2026-05-31 13:27:07,809 [INFO]   alertas_infraestructura                  8 filas
+2026-05-31 13:27:07,810 [INFO]   alertas_tempranas                       77 filas
+2026-05-31 13:27:07,810 [INFO]   clientes_ciclo                           0 filas
+2026-05-31 13:27:07,816 [INFO]   features_ot                          7,055 filas
+2026-05-31 13:27:07,816 [INFO]   feedback_predicciones                    0 filas
+2026-05-31 13:27:07,817 [INFO]   intervenciones_supervisor                0 filas
+2026-05-31 13:27:07,821 [INFO]   labels_reiterado                     9,493 filas
+2026-05-31 13:27:07,822 [INFO]   ml_readiness                            47 filas
+2026-05-31 13:27:07,822 [INFO]   modelo_versiones                        30 filas
+2026-05-31 13:27:07,823 [INFO]   notificaciones_enviadas                  0 filas
+2026-05-31 13:27:07,823 [INFO]   ont_excluidas                            4 filas
+2026-05-31 13:27:07,835 [INFO]   ot_intervenciones                   10,851 filas
+2026-05-31 13:27:07,904 [INFO]   perfil_detalle_ot                   43,098 filas
+2026-05-31 13:27:07,905 [INFO]   perfil_tecnicos                        216 filas
+2026-05-31 13:27:07,910 [INFO]   pipeline_estado                        377 filas
+2026-05-31 13:27:07,976 [INFO]   predicciones                        62,531 filas
+2026-05-31 13:27:07,977 [INFO]   tau_corrida_resumen                     58 filas
+2026-05-31 13:27:07,991 [INFO]   tau_lecturas                        21,437 filas
+2026-05-31 13:27:07,991 [INFO]   tecnicos_contactos                      11 filas
+2026-05-31 13:27:07,991 [INFO] Vistas:
+2026-05-31 13:27:07,991 [INFO]   v_modelo_performance
+2026-05-31 13:27:07,992 [INFO]   v_ots_pendientes_label
+2026-05-31 13:27:07,992 [INFO]   v_ranking_tecnicos_30d
+2026-05-31 13:27:07,992 [INFO]   v_training_dataset
+2026-05-31 13:27:07,992 [INFO] Índices: 20
+2026-05-31 13:27:07,992 [INFO] Listo

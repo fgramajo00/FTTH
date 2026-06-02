@@ -1,0 +1,36 @@
+2026-05-18 12:44:46,869 [INFO] =======================================================
+2026-05-18 12:44:46,870 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-18 12:44:46,871 [INFO] Región Tucumán | 18/05/2026 12:44
+2026-05-18 12:44:46,871 [INFO] =======================================================
+2026-05-18 12:44:46,876 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-18 12:44:46,876 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-18 12:44:46,876 [INFO] Etapas a correr: [6]
+2026-05-18 12:44:46,876 [INFO] Corrida ID: 20260518_124446
+2026-05-18 12:44:46,877 [INFO] 
+=======================================================
+2026-05-18 12:44:46,877 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-18 12:44:46,877 [INFO] =======================================================
+2026-05-18 12:44:46,881 [INFO]   Generando informes por supervisor...
+2026-05-18 12:44:46,882 [INFO]   Corriendo: generar_informe.py 
+2026-05-18 12:44:49,567 [INFO]   Generando mails por supervisor...
+2026-05-18 12:44:49,567 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-18 12:44:51,383 [INFO]   Enviando mails a supervisores...
+2026-05-18 12:44:51,384 [INFO]   Corriendo: enviar_mails.py 
+2026-05-18 12:45:03,032 [INFO]   Enviando resumen gerencial...
+2026-05-18 12:45:03,034 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-18 12:45:03,942 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-18 12:45:03,942 [INFO]   Consultando técnicos con casos activos...
+2026-05-18 12:45:04,271 [INFO]   6 técnicos con casos activos
+2026-05-18 12:45:05,663 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AsbLAf5CTS1EnFx3dvUnoi0"}}
+2026-05-18 12:45:06,277 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AvwckKeKz3CKljxmfFwLXvT"}}
+2026-05-18 12:45:06,914 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"A3Awh-n18QKPgpjskJRiEVo"}}
+2026-05-18 12:45:07,490 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AGLN5q-lzTOFnJTrTGJ-ZEH"}}
+2026-05-18 12:45:08,098 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AupQ0rHvF8n1VskgLcBSfFg"}}
+2026-05-18 12:45:08,694 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"Adk92fruLaA9gVpSEZmbssd"}}
+2026-05-18 12:45:08,699 [INFO]   WhatsApp: 0 enviados | 6 errores | 0 sin contacto
+2026-05-18 12:45:08,702 [INFO]   ✅ Etapa 6 OK (22s)
+2026-05-18 12:45:08,702 [INFO] 
+=======================================================
+2026-05-18 12:45:08,703 [INFO] Pipeline finalizado: 0.4 minutos
+2026-05-18 12:45:08,703 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260518_124446.log
+2026-05-18 12:45:08,704 [INFO] =======================================================

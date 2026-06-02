@@ -1,0 +1,31 @@
+2026-05-19 14:21:07,872 [INFO] =======================================================
+2026-05-19 14:21:07,872 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-19 14:21:07,874 [INFO] Región Tucumán | 19/05/2026 14:21
+2026-05-19 14:21:07,874 [INFO] =======================================================
+2026-05-19 14:21:07,879 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-19 14:21:07,880 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-19 14:21:07,880 [INFO] Etapas a correr: [6]
+2026-05-19 14:21:07,880 [INFO] Corrida ID: 20260519_142107
+2026-05-19 14:21:07,881 [INFO] 
+=======================================================
+2026-05-19 14:21:07,881 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-19 14:21:07,881 [INFO] =======================================================
+2026-05-19 14:21:07,883 [INFO]   Generando informes por supervisor...
+2026-05-19 14:21:07,884 [INFO]   Corriendo: generar_informe.py 
+2026-05-19 14:21:10,205 [INFO]   Generando mails por supervisor...
+2026-05-19 14:21:10,205 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-19 14:21:11,767 [INFO]   Enviando mails a supervisores...
+2026-05-19 14:21:11,767 [INFO]   Corriendo: enviar_mails.py 
+2026-05-19 14:21:22,020 [INFO]   Enviando resumen gerencial...
+2026-05-19 14:21:22,023 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-19 14:21:23,541 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-19 14:21:23,541 [INFO]   Consultando técnicos con casos activos...
+2026-05-19 14:21:23,998 [INFO]   1 técnicos con casos activos
+2026-05-19 14:21:25,169 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AyD-HZtEGWW6Z8aWQrD8179"}}
+2026-05-19 14:21:25,172 [INFO]   WhatsApp: 0 enviados | 1 errores | 0 sin contacto
+2026-05-19 14:21:25,175 [INFO]   ✅ Etapa 6 OK (17s)
+2026-05-19 14:21:25,175 [INFO] 
+=======================================================
+2026-05-19 14:21:25,175 [INFO] Pipeline finalizado: 0.3 minutos
+2026-05-19 14:21:25,176 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260519_142107.log
+2026-05-19 14:21:25,176 [INFO] =======================================================

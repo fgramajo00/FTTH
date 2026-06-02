@@ -1,0 +1,10 @@
+2026-05-29 15:42:34,024 [INFO] ============================================================
+2026-05-29 15:42:34,024 [INFO] Notificación de desfasados — inicio
+2026-05-29 15:42:34,024 [INFO] Datos dir: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-29 15:42:34,025 [INFO] ============================================================
+2026-05-29 15:42:34,028 [INFO] Último análisis encontrado: final_con_tau_v3_20260529_153531.xlsx
+2026-05-29 15:42:34,044 [INFO] Contactos cargados: 11 técnicos
+2026-05-29 15:42:34,055 [INFO] El archivo no tiene 'TAU_Detalle' ni 'OTs_de_Desfasados'. Hojas presentes: ['Total', 'Resumen_Global']
+2026-05-29 15:42:34,055 [INFO] Esto significa que NO hay ONTs problemáticas en la corrida — no se generan notificaciones.
+2026-05-29 15:42:34,095 [INFO] Casos ML (ALTO, últimos 7 días): 0
+2026-05-29 15:42:34,097 [INFO] No hay casos imputables (ni de TAU ni de ML). Fin.

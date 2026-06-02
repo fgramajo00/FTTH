@@ -1,0 +1,15 @@
+2026-05-20 14:22:39,421 [INFO] =======================================================
+2026-05-20 14:22:39,421 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-20 14:22:39,422 [INFO] Región Tucumán | 20/05/2026 14:22
+2026-05-20 14:22:39,422 [INFO] =======================================================
+2026-05-20 14:22:39,426 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-20 14:22:39,426 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-20 14:22:39,426 [INFO] Etapas a correr: [4, 5, 6]
+2026-05-20 14:22:39,426 [INFO] Corrida ID: 20260520_142239
+2026-05-20 14:22:39,427 [INFO] 
+=======================================================
+2026-05-20 14:22:39,427 [INFO] ETAPA 4 — TAU
+2026-05-20 14:22:39,427 [INFO] =======================================================
+2026-05-20 14:22:39,428 [INFO]   tau_problematicas_v3.py maneja el login de TAU internamente.
+2026-05-20 14:22:39,428 [INFO]   Escaneá el QR cuando Edge se abra solo.
+2026-05-20 14:22:39,432 [INFO]   Corriendo: tau_problematicas_v3.py 

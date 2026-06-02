@@ -1,0 +1,12 @@
+13:17:26 | INFO    | ════════════════════════════════════════════════════════════
+13:17:26 | INFO    | PERFILADOR DE TÉCNICOS v1.0
+13:17:26 | INFO    | Corrida: 2026-05-22T13:17:26
+13:17:26 | INFO    | ════════════════════════════════════════════════════════════
+13:17:26 | INFO    | Modo MVP — supervisor: FEDERICO GRAMAJO
+13:17:26 | INFO    | ✅ Tablas del perfilador verificadas
+13:17:26 | INFO    | ── Cargando datos ──
+13:17:27 | INFO    |    Excluidas 4 OTs por ont_excluidas
+13:17:27 | INFO    | ✅ Datos: 2303 OTs, 5698 lecturas TAU, 2246 seriales
+13:17:27 | INFO    | ── Calculando checkpoints por OT ──
+13:17:35 | INFO    | ✅ Detalle OT: 2296 OTs con checkpoints
+13:17:35 | INFO    | ── Detectando alertas tempranas ──

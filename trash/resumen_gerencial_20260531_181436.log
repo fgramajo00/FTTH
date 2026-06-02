@@ -1,0 +1,10 @@
+2026-05-31 18:14:36,244 [INFO] ============================================================
+2026-05-31 18:14:36,244 [INFO] Resumen gerencial FTTH
+2026-05-31 18:14:36,244 [INFO] ============================================================
+2026-05-31 18:14:36,264 [INFO] Carpeta de informes: informe_20260531_173801
+2026-05-31 18:14:36,265 [INFO] Informes encontrados: 1
+2026-05-31 18:14:36,265 [INFO]   informe_FEDERICO_GRAMAJO.xlsx
+2026-05-31 18:14:36,606 [INFO] Métricas globales:
+2026-05-31 18:14:36,608 [INFO]   Técnicos: 50 | OTs: 2377
+2026-05-31 18:14:36,608 [INFO]   Fallas TAU: INTERRUPTED=539 DEGRADED=0 ROB=2
+2026-05-31 18:14:36,609 [INFO]   ML ALTO: 3039 | Tasa reit.: 6.9%

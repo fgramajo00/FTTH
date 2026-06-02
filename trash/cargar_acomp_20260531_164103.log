@@ -1,0 +1,21 @@
+2026-05-31 16:41:03,234 [INFO] ============================================================
+2026-05-31 16:41:03,234 [INFO] Carga de acompañamientos — Pipeline FTTH Tucumán
+2026-05-31 16:41:03,235 [INFO] ============================================================
+2026-05-31 16:41:03,236 [INFO]   Config cargado desde: C:\Dx_db\config.json
+2026-05-31 16:41:03,238 [INFO] Leyendo: Registro de Acompañamiento Técnico FTTH.xlsx
+2026-05-31 16:41:03,640 [INFO]   5 respuestas encontradas
+2026-05-31 16:41:03,641 [INFO]   Columnas: ['Id', 'Hora de inicio', 'Hora de finalización', 'Correo electrónico', 'Nombre', 'Supervisor que registra:', 'Tecnico acompañado:', 'Fecha del acompañamiento:\xa0', 'Tipo de intervencion:\xa0', '¿La intervención tiene OT asociada?\n', 'Número/s de OT o codcaso (separados por coma si son varios)', 'Serial de la ONT', '¿Qué aspectos se trabajaron?', 'Observación adicional (opcional', 'Evaluación del técnico en la intervención']
+2026-05-31 16:41:03,648 [INFO]   Columnas mapeadas por nombre: 15
+2026-05-31 16:41:03,669 [WARNING]   ⚠ Técnico no reconocido: 'Opción 1' — fila descartada
+2026-05-31 16:41:03,669 [WARNING]   ⚠ Fila 2 inválida (sin técnico), saltando
+2026-05-31 16:41:03,674 [INFO]   ✅ 2026-05-30 | ALBORNOZ | acompañamiento | cal=4
+2026-05-31 16:41:03,675 [INFO]   ✅ 2026-05-30 | SEBASTIAN IBAÑEZ | capacitacion | cal=3
+2026-05-31 16:41:03,676 [INFO]   ✅ 2026-05-30 | ALBORNOZ | acompañamiento | cal=4
+2026-05-31 16:41:03,677 [INFO]   ✅ 2026-05-30 | SEBASTIAN IBAÑEZ | capacitacion | cal=3
+2026-05-31 16:41:03,680 [INFO] ============================================================
+2026-05-31 16:41:03,680 [INFO]   Nuevas:     4
+2026-05-31 16:41:03,680 [INFO]   Duplicadas: 0
+2026-05-31 16:41:03,680 [INFO]   Inválidas:  1
+2026-05-31 16:41:03,681 [INFO]   Errores:    0
+2026-05-31 16:41:03,681 [INFO] ============================================================
+2026-05-31 16:41:03,681 [INFO] ✅ Acompañamientos cargados exitosamente

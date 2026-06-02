@@ -1,0 +1,66 @@
+2026-05-18 12:26:02,098 [INFO] =======================================================
+2026-05-18 12:26:02,099 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-18 12:26:02,099 [INFO] Región Tucumán | 18/05/2026 12:26
+2026-05-18 12:26:02,101 [INFO] *** MODO DRY-RUN — sin ejecución real ***
+2026-05-18 12:26:02,101 [INFO] =======================================================
+2026-05-18 12:26:02,105 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-18 12:26:02,106 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-18 12:26:02,106 [INFO] Etapas a correr: [5, 6]
+2026-05-18 12:26:02,106 [INFO] Corrida ID: 20260518_122602
+2026-05-18 12:26:02,106 [INFO] 
+=======================================================
+2026-05-18 12:26:02,106 [INFO] ETAPA 5 — ALERTAS
+2026-05-18 12:26:02,106 [INFO] =======================================================
+2026-05-18 12:26:02,196 [INFO]   7 alertas generadas
+2026-05-18 12:26:02,197 [INFO]     ⚠ [infraestructura] OLT BUAR01: 20 de 20 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 12:26:02,197 [INFO]     ⚠ [infraestructura] OLT YERN01: 8 de 8 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 12:26:02,197 [INFO]     ⚠ [infraestructura] OLT VLU701: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 12:26:02,197 [INFO]     ℹ [cliente] Cliente DNI 70234451: 12 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 12:26:02,197 [INFO]     ℹ [cliente] Cliente DNI 67542808: 8 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 12:26:02,198 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 12:26:02,198 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 57 vs 326 semana anterior (-83%)
+2026-05-18 12:26:02,201 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-18 12:26:02,201 [INFO] 
+=======================================================
+2026-05-18 12:26:02,201 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-18 12:26:02,201 [INFO] =======================================================
+2026-05-18 12:26:02,202 [INFO]   Generando informes por supervisor...
+2026-05-18 12:26:02,203 [INFO]   Corriendo: generar_informe.py 
+2026-05-18 12:26:02,203 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\generar_informe.py
+2026-05-18 12:26:02,203 [INFO]   Generando mails por supervisor...
+2026-05-18 12:26:02,204 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-18 12:26:02,204 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\notificar_desfasados.py
+2026-05-18 12:26:02,204 [INFO]   Enviando mails a supervisores...
+2026-05-18 12:26:02,204 [INFO]   Corriendo: enviar_mails.py 
+2026-05-18 12:26:02,205 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\enviar_mails.py
+2026-05-18 12:26:02,205 [INFO]   Enviando resumen gerencial...
+2026-05-18 12:26:02,205 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-18 12:26:02,205 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\enviar_resumen_gerencial.py
+2026-05-18 12:26:02,206 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-18 12:26:02,206 [INFO]   Consultando técnicos con casos activos...
+2026-05-18 12:26:02,377 [INFO]   6 técnicos con casos activos
+2026-05-18 12:26:02,787 [INFO]   [DRY-RUN] WA → 543816406136: 📡 Calidad FTTH — Telecom Argentina
+
+Técnico: Edgardo Nicolas...
+2026-05-18 12:26:02,787 [INFO]   [DRY-RUN] WA → 543816405214: 📡 Calidad FTTH — Telecom Argentina
+
+Técnico: Eduardo Nicolas...
+2026-05-18 12:26:02,787 [INFO]   [DRY-RUN] WA → 543816419699: 📡 Calidad FTTH — Telecom Argentina
+
+Técnico: Hector Luciano ...
+2026-05-18 12:26:02,788 [INFO]   [DRY-RUN] WA → 543816046364: 📡 Calidad FTTH — Telecom Argentina
+
+Técnico: Jose David El G...
+2026-05-18 12:26:02,788 [INFO]   [DRY-RUN] WA → 543812380293: 📡 Calidad FTTH — Telecom Argentina
+
+Técnico: Mario Paolo Ver...
+2026-05-18 12:26:02,789 [INFO]   [DRY-RUN] WA → 543816400519: 📡 Calidad FTTH — Telecom Argentina
+
+Técnico: Walter Maximili...
+2026-05-18 12:26:02,789 [INFO]   WhatsApp: 6 enviados | 0 errores | 0 sin contacto
+2026-05-18 12:26:02,790 [INFO]   ✅ Etapa 6 OK (1s)
+2026-05-18 12:26:02,790 [INFO] 
+=======================================================
+2026-05-18 12:26:02,790 [INFO] Pipeline finalizado: 0.0 minutos
+2026-05-18 12:26:02,791 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260518_122602.log
+2026-05-18 12:26:02,791 [INFO] =======================================================

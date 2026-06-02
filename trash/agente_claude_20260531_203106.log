@@ -1,0 +1,11 @@
+2026-05-31 20:31:06,981 [INFO] =======================================================
+2026-05-31 20:31:06,981 [INFO] Agente Claude — Análisis de Calidad Técnica FTTH
+2026-05-31 20:31:06,982 [INFO] =======================================================
+2026-05-31 20:31:06,996 [INFO]   Recopilando contexto...
+2026-05-31 20:31:07,000 [INFO]   Contexto: 12 técnicos | 2 alertas temp | 1 alertas infra | 6 intervenciones
+2026-05-31 20:31:07,004 [INFO]   API key cargada desde: C:\Dx_db\config.json
+2026-05-31 20:31:07,006 [INFO]   Llamando a API Claude (claude-sonnet-4-6)...
+2026-05-31 20:31:07,007 [INFO]   Contexto: 3597 chars | System: 319 chars
+2026-05-31 20:32:18,997 [INFO]   ✅ Análisis generado | tokens: 2072 in / 4038 out
+2026-05-31 20:32:19,006 [INFO]   Análisis guardado en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\analisis_agente_20260531.txt
+2026-05-31 20:32:19,006 [INFO] ✅ Análisis de calidad completado

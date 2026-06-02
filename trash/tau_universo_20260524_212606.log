@@ -1,0 +1,69 @@
+2026-05-24 21:26:06,851 [INFO] Script dir: C:\Dx_pipeline
+2026-05-24 21:26:06,851 [INFO] CWD actual: C:\Dx_pipeline
+2026-05-24 21:26:06,851 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-24 21:26:06,851 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-24 21:26:07,670 [INFO] Total filas: 2015 | Lotes de 50
+2026-05-24 21:26:07,670 [INFO] Token en cache: expira en 19.7h  (legajo=u178516)
+2026-05-24 21:26:07,683 [INFO] Fase masiva con 5 workers paralelos...
+2026-05-24 21:28:39,904 [INFO]   Progreso: 50/2015 | ok: 0
+2026-05-24 21:31:07,083 [INFO]   Progreso: 100/2015 | ok: 0
+2026-05-24 21:33:42,551 [INFO]   Progreso: 150/2015 | ok: 0
+2026-05-24 21:35:54,019 [INFO]   Progreso: 200/2015 | ok: 0
+2026-05-24 21:38:10,760 [INFO]   Progreso: 250/2015 | ok: 0
+2026-05-24 21:40:16,399 [INFO]   Progreso: 300/2015 | ok: 0
+2026-05-24 21:42:48,873 [INFO]   Progreso: 350/2015 | ok: 0
+2026-05-24 21:45:10,616 [INFO]   Progreso: 400/2015 | ok: 0
+2026-05-24 21:47:28,031 [INFO]   Progreso: 450/2015 | ok: 0
+2026-05-24 21:49:46,717 [INFO]   Progreso: 500/2015 | ok: 0
+2026-05-24 21:52:31,196 [INFO]   Progreso: 550/2015 | ok: 0
+2026-05-24 21:55:27,244 [INFO]   Progreso: 600/2015 | ok: 0
+2026-05-24 21:58:19,020 [INFO]   Progreso: 650/2015 | ok: 0
+2026-05-24 22:01:11,927 [INFO]   Progreso: 700/2015 | ok: 0
+2026-05-24 22:04:21,413 [INFO]   Progreso: 750/2015 | ok: 0
+2026-05-24 22:06:59,787 [INFO]   Progreso: 800/2015 | ok: 0
+2026-05-24 22:10:01,577 [INFO]   Progreso: 850/2015 | ok: 0
+2026-05-24 22:13:04,431 [INFO]   Progreso: 900/2015 | ok: 0
+2026-05-24 22:16:12,320 [INFO]   Progreso: 950/2015 | ok: 0
+2026-05-24 22:19:15,018 [INFO]   Progreso: 1000/2015 | ok: 0
+2026-05-24 22:22:08,290 [INFO]   Progreso: 1050/2015 | ok: 0
+2026-05-24 22:25:17,583 [INFO]   Progreso: 1100/2015 | ok: 0
+2026-05-24 22:28:07,568 [INFO]   Progreso: 1150/2015 | ok: 0
+2026-05-24 22:31:19,833 [INFO]   Progreso: 1200/2015 | ok: 0
+2026-05-24 22:34:14,997 [INFO]   Progreso: 1250/2015 | ok: 0
+2026-05-24 22:36:56,207 [INFO]   Progreso: 1300/2015 | ok: 0
+2026-05-24 22:39:47,528 [INFO]   Progreso: 1350/2015 | ok: 0
+2026-05-24 22:42:44,715 [INFO]   Progreso: 1400/2015 | ok: 0
+2026-05-24 22:45:51,783 [INFO]   Progreso: 1450/2015 | ok: 0
+2026-05-24 22:48:49,970 [INFO]   Progreso: 1500/2015 | ok: 0
+2026-05-24 22:51:50,389 [INFO]   Progreso: 1550/2015 | ok: 0
+2026-05-24 22:54:46,207 [INFO]   Progreso: 1600/2015 | ok: 0
+2026-05-24 22:57:44,112 [INFO]   Progreso: 1650/2015 | ok: 0
+2026-05-24 23:00:33,458 [INFO]   Progreso: 1700/2015 | ok: 0
+2026-05-24 23:03:45,154 [INFO]   Progreso: 1750/2015 | ok: 0
+2026-05-24 23:06:48,167 [INFO]   Progreso: 1800/2015 | ok: 0
+2026-05-24 23:09:49,917 [INFO]   Progreso: 1850/2015 | ok: 0
+2026-05-24 23:12:48,932 [INFO]   Progreso: 1900/2015 | ok: 0
+2026-05-24 23:15:57,480 [INFO]   Progreso: 1950/2015 | ok: 0
+2026-05-24 23:18:46,660 [INFO]   Progreso: 2000/2015 | ok: 0
+2026-05-24 23:19:37,343 [INFO]   Progreso: 2015/2015 | ok: 0
+2026-05-24 23:19:37,515 [INFO] Fase masiva: 0 ok | 2009 no-data | 0 error | 6 sin-ONT | total 2015
+2026-05-24 23:19:37,593 [INFO] Filtrados (tau_rxOnt problemático): 2015
+2026-05-24 23:19:37,603 [INFO]     No-data: 2009
+2026-05-24 23:19:37,604 [INFO]     Sin ONT: 6
+2026-05-24 23:19:37,605 [INFO] Generando Resumen_por_Tecnico...
+2026-05-24 23:19:37,686 [INFO]   Técnicos en resumen: 52
+2026-05-24 23:19:40,683 [INFO] Generando Excels por supervisor...
+2026-05-24 23:19:40,718 [INFO]   → analisis_CLAUDIO_MACIEL_MEDINA.xlsx  (13 técnicos, 0 a verificar)
+2026-05-24 23:19:40,740 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (10 técnicos, 0 a verificar)
+2026-05-24 23:19:40,762 [INFO]   → analisis_LUCAS_EZEQUIEL_FEMENIAS.xlsx  (13 técnicos, 0 a verificar)
+2026-05-24 23:19:40,784 [INFO]   → analisis_MARIA_CECILIA_DIAZ_FALCAO.xlsx  (6 técnicos, 0 a verificar)
+2026-05-24 23:19:40,803 [INFO]   → analisis_SIN_SUPERVISOR.xlsx  (1 técnicos, 0 a verificar)
+2026-05-24 23:19:40,825 [INFO]   → analisis_VICTOR_OSVALDO_CASARES.xlsx  (9 técnicos, 0 a verificar)
+2026-05-24 23:19:40,826 [INFO]   6 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\universo_20260524_231937
+2026-05-24 23:19:40,826 [INFO] ==================================================
+2026-05-24 23:19:40,826 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_universo_20260524_231937.xlsx
+2026-05-24 23:19:40,827 [INFO]   Total:          2015 filas
+2026-05-24 23:19:40,827 [INFO]   Sin_Senal_ONT:  2015 filas (sin detalle — ver tau_problematicas.py)
+2026-05-24 23:19:40,827 [INFO]   Resumen:        52 técnicos
+2026-05-24 23:19:40,828 [INFO] NOTA: Para detalle de estado ONT (DEGRADED/INTERRUPTED) corré tau_problematicas.py
+2026-05-24 23:19:40,828 [INFO] Proceso finalizado

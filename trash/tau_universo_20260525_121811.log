@@ -1,0 +1,64 @@
+2026-05-25 12:18:11,406 [INFO] Script dir: C:\Dx_pipeline
+2026-05-25 12:18:11,406 [INFO] CWD actual: C:\Dx_pipeline
+2026-05-25 12:18:11,406 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-25 12:18:11,410 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-25 12:18:11,659 [INFO] Total filas: 10 | Lotes de 50
+2026-05-25 12:18:11,660 [INFO] ==================================================
+2026-05-25 12:18:11,660 [INFO] Configuración activa:
+2026-05-25 12:18:11,660 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-25 12:18:11,660 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-25 12:18:11,660 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-25 12:18:11,665 [INFO]   WA modo:  PRUEBA
+2026-05-25 12:18:11,665 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-25 12:18:11,665 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-25 12:18:11,667 [INFO] ==================================================
+2026-05-25 12:18:11,672 [INFO] TAU_UNIVERSO  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 10/10 filas
+2026-05-25 12:18:11,711 [INFO] ONTs excluidas: 0 filtradas (4 en lista) — quedan 10
+2026-05-25 12:18:11,713 [INFO] Token en cache: expira en 4.8h  (legajo=u178516)
+2026-05-25 12:18:11,713 [INFO] Fase masiva con 5 workers paralelos...
+2026-05-25 12:18:22,387 [INFO] DEBUG 48575443AEB7B89E: metricsCards type=dict
+2026-05-25 12:18:22,387 [INFO] DEBUG 48575443AEB7B89E: keys=['type', 'title', 'status', 'detail', 'exceptionDetails', 'traceId']
+2026-05-25 12:18:22,387 [INFO] DEBUG 48575443AEB7B89E: contenido={'type': 'https://httpstatuses.io/206', 'title': 'Partial Content', 'status': 206, 'detail': 'No se encontraron datos para el elemento seleccionado. Microservicio: ms-ftth. Hora: 12:18hs', 'exceptionDetails': [{'message': 'No se encontraron datos para el elemento seleccionado', 'type': 'Domain.Exceptions.BusinessProcessException', 'raw': 'Domain.Exceptions.BusinessProcessException: No se encontraron datos para el elemento seleccionado\n   at Application.Features.ONT.Queries.MetricsCardsQueryHand
+2026-05-25 12:18:22,639 [INFO] DEBUG 4857544354A36EB3: metricsCards type=dict
+2026-05-25 12:18:22,639 [INFO] DEBUG 4857544354A36EB3: keys=['type', 'title', 'status', 'detail', 'exceptionDetails', 'traceId']
+2026-05-25 12:18:22,639 [INFO] DEBUG 4857544354A36EB3: contenido={'type': 'https://httpstatuses.io/206', 'title': 'Partial Content', 'status': 206, 'detail': 'No se encontraron datos para el elemento seleccionado. Microservicio: ms-ftth. Hora: 12:18hs', 'exceptionDetails': [{'message': 'No se encontraron datos para el elemento seleccionado', 'type': 'Domain.Exceptions.BusinessProcessException', 'raw': 'Domain.Exceptions.BusinessProcessException: No se encontraron datos para el elemento seleccionado\n   at Application.Features.ONT.Queries.MetricsCardsQueryHand
+2026-05-25 12:18:32,311 [INFO] DEBUG 414C434CB40ADEC0: metricsCards type=dict
+2026-05-25 12:18:32,311 [INFO] DEBUG 48575443C132C3AF: metricsCards type=dict
+2026-05-25 12:18:32,311 [INFO] DEBUG 414C434CB40ADEC0: keys=['_error']
+2026-05-25 12:18:32,311 [INFO] DEBUG 48575443C132C3AF: keys=['_error']
+2026-05-25 12:18:32,311 [INFO] DEBUG 414C434CB40ADEC0: contenido={'_error': 'REQ_ReadTimeout'}
+2026-05-25 12:18:32,311 [INFO] DEBUG 48575443C132C3AF: contenido={'_error': 'REQ_ReadTimeout'}
+2026-05-25 12:18:32,380 [INFO] DEBUG 4857544378BCA5B6: metricsCards type=dict
+2026-05-25 12:18:32,381 [INFO] DEBUG 4857544378BCA5B6: keys=['_error']
+2026-05-25 12:18:32,381 [INFO] DEBUG 4857544378BCA5B6: contenido={'_error': 'REQ_ReadTimeout'}
+2026-05-25 12:18:42,988 [INFO] DEBUG 4857544378C8F1B6: metricsCards type=dict
+2026-05-25 12:18:42,988 [INFO] DEBUG 4857544378C8F1B6: keys=['_error']
+2026-05-25 12:18:42,988 [INFO] DEBUG 4857544378C8F1B6: contenido={'_error': 'REQ_ReadTimeout'}
+2026-05-25 12:18:43,378 [INFO] DEBUG 48575443CFE217AF: metricsCards type=dict
+2026-05-25 12:18:43,378 [INFO] DEBUG 48575443CFE217AF: keys=['_error']
+2026-05-25 12:18:43,378 [INFO] DEBUG 48575443CFE217AF: contenido={'_error': 'REQ_ReadTimeout'}
+2026-05-25 12:18:43,807 [INFO] DEBUG 534D4253005DE714: metricsCards type=dict
+2026-05-25 12:18:43,807 [INFO] DEBUG ALCLB4796690: metricsCards type=dict
+2026-05-25 12:18:43,807 [INFO] DEBUG 534D4253005DE714: keys=['type', 'title', 'status', 'detail', 'exceptionDetails', 'traceId']
+2026-05-25 12:18:43,807 [INFO] DEBUG ALCLB4796690: keys=['type', 'title', 'status', 'detail', 'exceptionDetails', 'traceId']
+2026-05-25 12:18:43,807 [INFO] DEBUG 534D4253005DE714: contenido={'type': 'https://httpstatuses.io/206', 'title': 'Partial Content', 'status': 206, 'detail': 'No se encontraron datos para el elemento seleccionado. Microservicio: ms-ftth. Hora: 12:18hs', 'exceptionDetails': [{'message': 'No se encontraron datos para el elemento seleccionado', 'type': 'Domain.Exceptions.BusinessProcessException', 'raw': 'Domain.Exceptions.BusinessProcessException: No se encontraron datos para el elemento seleccionado\n   at Application.Features.ONT.Queries.MetricsCardsQueryHand
+2026-05-25 12:18:43,810 [INFO] DEBUG ALCLB4796690: contenido={'type': 'https://httpstatuses.io/206', 'title': 'Partial Content', 'status': 206, 'detail': 'No se encontraron datos para el elemento seleccionado. Microservicio: ms-ftth. Hora: 12:18hs', 'exceptionDetails': [{'message': 'No se encontraron datos para el elemento seleccionado', 'type': 'Domain.Exceptions.BusinessProcessException', 'raw': 'Domain.Exceptions.BusinessProcessException: No se encontraron datos para el elemento seleccionado\n   at Application.Features.ONT.Queries.MetricsCardsQueryHand
+2026-05-25 12:18:52,845 [INFO] DEBUG 48575443E8D52C9E: metricsCards type=dict
+2026-05-25 12:18:52,845 [INFO] DEBUG 48575443E8D52C9E: keys=['_error']
+2026-05-25 12:18:52,846 [INFO] DEBUG 48575443E8D52C9E: contenido={'_error': 'REQ_ReadTimeout'}
+2026-05-25 12:18:52,846 [INFO]   Progreso: 10/10 | ok: 0
+2026-05-25 12:18:52,850 [INFO] Fase masiva: 0 ok | 10 no-data | 0 error | 0 sin-ONT | total 10
+2026-05-25 12:18:52,860 [INFO] Filtrados (tau_rxOnt problemático): 10
+2026-05-25 12:18:52,861 [INFO]     No-data: 10
+2026-05-25 12:18:52,863 [INFO] Generando Resumen_por_Tecnico...
+2026-05-25 12:18:52,887 [INFO]   Técnicos en resumen: 6
+2026-05-25 12:18:52,950 [INFO] Generando Excels por supervisor...
+2026-05-25 12:18:52,967 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (6 técnicos, 0 a verificar)
+2026-05-25 12:18:52,968 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\universo_20260525_121852
+2026-05-25 12:18:52,968 [INFO] ==================================================
+2026-05-25 12:18:52,968 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_universo_20260525_121852.xlsx
+2026-05-25 12:18:52,970 [INFO]   Total:          10 filas
+2026-05-25 12:18:52,970 [INFO]   Sin_Senal_ONT:  10 filas (sin detalle — ver tau_problematicas.py)
+2026-05-25 12:18:52,970 [INFO]   Resumen:        6 técnicos
+2026-05-25 12:18:52,970 [INFO] NOTA: Para detalle de estado ONT (DEGRADED/INTERRUPTED) corré tau_problematicas.py
+2026-05-25 12:18:52,971 [INFO] Proceso finalizado

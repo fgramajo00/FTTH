@@ -1,0 +1,23 @@
+2026-05-19 11:46:08,949 [INFO] =======================================================
+2026-05-19 11:46:08,949 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-19 11:46:08,949 [INFO] =======================================================
+2026-05-19 11:46:08,949 [INFO] Script dir: C:\Dx_pipeline
+2026-05-19 11:46:08,949 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-19 11:46:08,949 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-19 11:46:08,949 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-19 11:46:09,672 [INFO] Total filas: 1849
+2026-05-19 11:46:09,683 [INFO] ==================================================
+2026-05-19 11:46:09,683 [INFO] Configuración activa:
+2026-05-19 11:46:09,683 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-19 11:46:09,683 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-19 11:46:09,683 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-19 11:46:09,683 [INFO]   WA modo:  PRUEBA
+2026-05-19 11:46:09,683 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-19 11:46:09,683 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-19 11:46:09,683 [INFO] ==================================================
+2026-05-19 11:46:09,688 [INFO] TAU  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 407/1849 filas
+2026-05-19 11:46:09,699 [INFO] ONTs excluidas: 2 filtradas (4 en lista) — quedan 405
+2026-05-19 11:46:09,708 [INFO] Cache de localización: 459 ONTs conocidas
+2026-05-19 11:46:09,711 [INFO] Delta: 35 nuevas + 370 en cache = 405 total
+2026-05-19 11:46:09,711 [INFO] Sin token válido en cache — relogueando...
+2026-05-19 11:46:09,711 [INFO] Abriendo Edge para capturar token...

@@ -1,0 +1,14 @@
+2026-05-17 23:20:07,395 [INFO] =======================================================
+2026-05-17 23:20:07,395 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-17 23:20:07,395 [INFO] Región Tucumán | 17/05/2026 23:20
+2026-05-17 23:20:07,395 [INFO] =======================================================
+2026-05-17 23:20:07,399 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-17 23:20:07,402 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-17 23:20:07,402 [INFO] Etapas a correr: [1, 2, 3, 4, 5, 6]
+2026-05-17 23:20:07,402 [INFO] Corrida ID: 20260517_232007
+2026-05-17 23:20:07,402 [INFO] 
+=======================================================
+2026-05-17 23:20:07,403 [INFO] ETAPA 1 — INSUMOS
+2026-05-17 23:20:07,403 [INFO] =======================================================
+2026-05-17 23:20:07,406 [INFO]   Corriendo: descargar_insumos.py 
+2026-05-17 23:21:53,479 [INFO]   Corriendo: procesar_unificado.py 

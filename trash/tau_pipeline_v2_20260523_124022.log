@@ -1,0 +1,254 @@
+2026-05-23 12:40:22,738 [INFO] =======================================================
+2026-05-23 12:40:22,740 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-23 12:40:22,740 [INFO] =======================================================
+2026-05-23 12:40:22,740 [INFO] Script dir: C:\Dx_pipeline
+2026-05-23 12:40:22,740 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-23 12:40:22,740 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-23 12:40:22,740 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-23 12:40:23,517 [INFO] Total filas: 1981
+2026-05-23 12:40:23,517 [INFO] ==================================================
+2026-05-23 12:40:23,525 [INFO] Configuración activa:
+2026-05-23 12:40:23,525 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-23 12:40:23,525 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-23 12:40:23,525 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-23 12:40:23,525 [INFO]   WA modo:  PRUEBA
+2026-05-23 12:40:23,525 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-23 12:40:23,525 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-23 12:40:23,525 [INFO] ==================================================
+2026-05-23 12:40:23,536 [INFO] TAU  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 435/1981 filas
+2026-05-23 12:40:23,549 [INFO] ONTs excluidas: 2 filtradas (4 en lista) — quedan 433
+2026-05-23 12:40:23,554 [INFO] Cache de localización: 505 ONTs conocidas
+2026-05-23 12:40:23,561 [INFO] Delta: 18 nuevas + 415 en cache = 433 total
+2026-05-23 12:40:23,563 [INFO] Token en cache: expira en 0.2h  (legajo=u178516)
+2026-05-23 12:40:23,563 [INFO] Fase LOCALIZAR: 18 ONTs (LastMetricsByOnt)
+2026-05-23 12:40:35,833 [INFO] Fase LOCALIZAR: 0/18 localizadas con OLT
+2026-05-23 12:40:35,846 [INFO] Cache actualizado: 505 ONTs
+2026-05-23 12:40:35,994 [INFO] Fase ESTADO: consultando metricsGrid en 382 puerto(s)...
+2026-05-23 12:41:22,426 [INFO]   [20/382] puertos consultados
+2026-05-23 12:42:23,600 [INFO]   [40/382] puertos consultados
+2026-05-23 12:43:19,358 [INFO]   [60/382] puertos consultados
+2026-05-23 12:44:29,129 [INFO]   [80/382] puertos consultados
+2026-05-23 12:44:59,744 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-23 12:45:50,147 [INFO]   [100/382] puertos consultados
+2026-05-23 12:46:39,924 [INFO]   [120/382] puertos consultados
+2026-05-23 12:47:47,446 [INFO]   [140/382] puertos consultados
+2026-05-23 12:48:53,343 [INFO]   [160/382] puertos consultados
+2026-05-23 12:49:35,726 [INFO]   [180/382] puertos consultados
+2026-05-23 12:50:14,982 [INFO]   [200/382] puertos consultados
+2026-05-23 12:51:14,510 [INFO]   [220/382] puertos consultados
+2026-05-23 12:52:21,851 [INFO]   [240/382] puertos consultados
+2026-05-23 12:53:11,418 [INFO]   [260/382] puertos consultados
+2026-05-23 12:54:38,418 [INFO]   [280/382] puertos consultados
+2026-05-23 12:55:36,923 [INFO]   [300/382] puertos consultados
+2026-05-23 12:56:07,570 [WARNING] metricsGrid vacío para VLU701/4/6
+2026-05-23 12:56:07,651 [WARNING] metricsGrid vacío para VLU801/19/9
+2026-05-23 12:56:07,744 [WARNING] metricsGrid vacío para BUAQ01/1/5
+2026-05-23 12:56:07,839 [WARNING] metricsGrid vacío para BUAQ01/3/6
+2026-05-23 12:56:07,951 [WARNING] metricsGrid vacío para MUS401/1/13
+2026-05-23 12:56:08,048 [WARNING] metricsGrid vacío para TVJP01/18/14
+2026-05-23 12:56:08,143 [WARNING] metricsGrid vacío para TVJP01/19/0
+2026-05-23 12:56:08,190 [WARNING] metricsGrid vacío para ARTTBUA0OLI006/13/13
+2026-05-23 12:56:09,048 [WARNING] metricsGrid vacío para ARTTMNR0OLI001/2/3
+2026-05-23 12:56:09,145 [WARNING] metricsGrid vacío para ARTTBUA0OLI006/18/14
+2026-05-23 12:56:09,659 [WARNING] metricsGrid vacío para ARTTVLU0OLI005/7/14
+2026-05-23 12:56:09,747 [WARNING] metricsGrid vacío para ARTTBUA0OLI005/3/14
+2026-05-23 12:56:10,444 [WARNING] metricsGrid vacío para YERN01/1/1
+2026-05-23 12:56:10,492 [WARNING] metricsGrid vacío para MANN01/3/2
+2026-05-23 12:56:10,651 [WARNING] metricsGrid vacío para ARTTMUS0OLI011/4/11
+2026-05-23 12:56:10,700 [WARNING] metricsGrid vacío para BUAR01/6/9
+2026-05-23 12:56:10,748 [WARNING] metricsGrid vacío para YERN01/7/4
+2026-05-23 12:56:10,794 [WARNING] metricsGrid vacío para VLU801/13/10
+2026-05-23 12:56:10,953 [WARNING] metricsGrid vacío para BUAS01/13/8
+2026-05-23 12:56:11,048 [WARNING] metricsGrid vacío para YERO01/7/4
+2026-05-23 12:56:11,143 [WARNING] metricsGrid vacío para ARTTMUS0OLI011/4/3
+2026-05-23 12:56:11,243 [WARNING] metricsGrid vacío para VLU801/14/14
+2026-05-23 12:56:11,353 [WARNING] metricsGrid vacío para ARTTBUA0OLI006/18/7
+2026-05-23 12:56:11,444 [WARNING] metricsGrid vacío para MUS601/1/0
+2026-05-23 12:56:11,492 [WARNING] metricsGrid vacío para MUS801/7/15
+2026-05-23 12:56:11,543 [WARNING] metricsGrid vacío para VLU801/15/14
+2026-05-23 12:56:11,587 [WARNING] metricsGrid vacío para ARTTVLU0OLI005/2/2
+2026-05-23 12:56:11,634 [WARNING] metricsGrid vacío para VLU501/2/1
+2026-05-23 12:56:11,682 [WARNING] metricsGrid vacío para ARTTLUL0OLI001/2/7
+2026-05-23 12:56:11,729 [WARNING] metricsGrid vacío para ARTTBET0OLI001/4/2
+2026-05-23 12:56:11,763 [WARNING] metricsGrid vacío para BUAR01/5/10
+2026-05-23 12:56:11,808 [WARNING] metricsGrid vacío para YERO01/8/8
+2026-05-23 12:56:11,856 [WARNING] metricsGrid vacío para CYON01/1/1
+2026-05-23 12:56:11,903 [WARNING] metricsGrid vacío para BUAR01/17/8
+2026-05-23 12:56:11,951 [WARNING] metricsGrid vacío para TVJN01/16/1
+2026-05-23 12:56:12,047 [WARNING] metricsGrid vacío para ARTTBET0OLI001/3/14
+2026-05-23 12:56:12,156 [WARNING] metricsGrid vacío para ARTTYER0OLI001/2/12
+2026-05-23 12:56:12,188 [WARNING] metricsGrid vacío para ARTTLUL0OLI001/4/3
+2026-05-23 12:56:12,244 [WARNING] metricsGrid vacío para TVJN01/18/4
+2026-05-23 12:56:12,347 [WARNING] metricsGrid vacío para ARTTLUL0OLI001/3/3
+2026-05-23 12:56:12,394 [WARNING] metricsGrid vacío para MUS901/19/3
+2026-05-23 12:56:12,444 [WARNING] metricsGrid vacío para NJLN01/6/4
+2026-05-23 12:56:12,654 [WARNING] metricsGrid vacío para BUAS01/5/0
+2026-05-23 12:56:12,696 [WARNING] metricsGrid vacío para ARTTBUA0OLI005/4/14
+2026-05-23 12:56:12,744 [WARNING] metricsGrid vacío para BUAR01/11/2
+2026-05-23 12:56:13,145 [WARNING] metricsGrid vacío para ARSSRSC0OLI010/8/4
+2026-05-23 12:56:13,195 [WARNING] metricsGrid vacío para MUS101/12/0
+2026-05-23 12:56:13,250 [WARNING] metricsGrid vacío para TVJN01/7/3
+2026-05-23 12:56:13,346 [WARNING] metricsGrid vacío para MUS201/2/3
+2026-05-23 12:56:13,445 [WARNING] metricsGrid vacío para MUS001/16/2
+2026-05-23 12:56:13,551 [WARNING] metricsGrid vacío para BUAN01/12/0
+2026-05-23 12:56:13,645 [WARNING] metricsGrid vacío para ARTTBUA0OLI005/14/1
+2026-05-23 12:56:13,693 [WARNING] metricsGrid vacío para BUAR01/6/8
+2026-05-23 12:56:13,724 [WARNING] metricsGrid vacío para BUAQ01/14/15
+2026-05-23 12:56:13,772 [WARNING] metricsGrid vacío para MUS001/2/1
+2026-05-23 12:56:13,819 [WARNING] metricsGrid vacío para ARTTBUA0OLI005/2/12
+2026-05-23 12:56:13,851 [WARNING] metricsGrid vacío para VLU801/13/8
+2026-05-23 12:56:13,898 [WARNING] metricsGrid vacío para BUAR01/13/13
+2026-05-23 12:56:13,946 [WARNING] metricsGrid vacío para BUAR01/13/14
+2026-05-23 12:56:13,994 [WARNING] metricsGrid vacío para MUS001/5/7
+2026-05-23 12:56:14,058 [WARNING] metricsGrid vacío para YERO01/9/4
+2026-05-23 12:56:14,089 [WARNING] metricsGrid vacío para MUS001/4/5
+2026-05-23 12:56:14,154 [WARNING] metricsGrid vacío para VLU901/14/5
+2026-05-23 12:56:14,248 [WARNING] metricsGrid vacío para VLU801/17/4
+2026-05-23 12:56:14,295 [WARNING] metricsGrid vacío para MUS901/16/2
+2026-05-23 12:56:14,346 [WARNING] metricsGrid vacío para TVJN01/12/10
+2026-05-23 12:56:14,446 [WARNING] metricsGrid vacío para ARTTBUA0OLI005/2/3
+2026-05-23 12:56:14,486 [WARNING] metricsGrid vacío para BUAR01/17/11
+2026-05-23 12:56:14,534 [WARNING] metricsGrid vacío para KEN101/3/1
+2026-05-23 12:56:14,646 [WARNING] metricsGrid vacío para TVJN01/3/14
+2026-05-23 12:56:14,725 [INFO] Fase ESTADO completada. Distribución:
+2026-05-23 12:56:14,725 [INFO]     OK: 331
+2026-05-23 12:56:14,725 [INFO]     DESCONOCIDO: 90
+2026-05-23 12:56:14,725 [INFO]     INTERRUPTED: 6
+2026-05-23 12:56:14,725 [INFO]     REDUCED_ROBUSTNESS: 3
+2026-05-23 12:56:14,725 [INFO]     SWITCHED_OFF: 2
+2026-05-23 12:56:14,725 [INFO]     UNKNOW: 1
+2026-05-23 12:56:14,790 [INFO] Fase RESCATE: 15 ONTs en cache de inalcanzables (skip)
+2026-05-23 12:56:14,804 [INFO] Fase RESCATE: 74 ONTs → gpon/values (timeout=5s, max_retry=1)
+2026-05-23 12:56:15,011 [ERROR] ONT 48575443587ACEAC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:15,361 [ERROR] ONT 414C434CFBDA04F5 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:15,746 [ERROR] ONT 48575443C22FD6AC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:16,091 [ERROR] ONT 48575443D858B9AC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:16,442 [ERROR] ONT 534D425300142E04 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:16,850 [ERROR] ONT 485754435A342CA3 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:17,183 [ERROR] ONT ALCLB40B04C1 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:17,534 [ERROR] ONT 48575443C12822AF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:17,948 [ERROR] ONT 414C434CB4075D5C — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:18,294 [ERROR] ONT ALCLB4921291 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:18,628 [ERROR] ONT ALCLB40AF0E4 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:19,151 [ERROR] ONT 485754436165ADB6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:19,483 [ERROR] ONT 485754435E94D4B3 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:20,165 [ERROR] ONT 485754437A2FA0AF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:21,165 [ERROR] ONT 534D42530014361E — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:21,515 [ERROR] ONT 48575443F3279CAC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:21,852 [ERROR] ONT 485754437BFD24B6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:22,196 [ERROR] ONT 414C434CFBDA2CA7 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:22,564 [ERROR] ONT 414C434CB2B692FE — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:22,896 [ERROR] ONT 48575443F58F32B2 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:23,253 [ERROR] ONT 48575443EE07C1AE — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:23,660 [ERROR] ONT 485754437CB654AA — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:24,007 [ERROR] ONT 485754437BE687B6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:24,340 [ERROR] ONT 48575443C01D42AC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:24,767 [ERROR] ONT 485754435428E8B7 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:25,100 [ERROR] ONT 48575443C532C6B3 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:25,455 [ERROR] ONT 4857544328F53CB4 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:25,862 [ERROR] ONT 48575443A56E00AE — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:26,210 [ERROR] ONT 48575443F5A94EB2 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:26,544 [ERROR] ONT ALCLB2B6695E — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:26,956 [ERROR] ONT 48575443A55F2BB2 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:27,310 [ERROR] ONT 48575443F91BF7AF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:27,653 [ERROR] ONT 485754437BF28AB6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:28,067 [ERROR] ONT 534D4253005DEA5E — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:28,400 [ERROR] ONT 5445414E20257AF7 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:28,750 [ERROR] ONT 485754437BF8AAB6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:29,162 [ERROR] ONT 534D4253004A8FAB — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:29,495 [ERROR] ONT 48575443542BB6B7 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:29,847 [ERROR] ONT ALCLB495C90C — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:30,264 [ERROR] ONT 485754436754D4AA — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:30,609 [ERROR] ONT ALCLB260E3E8 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:30,940 [ERROR] ONT 485754439F5B1DA3 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:31,362 [ERROR] ONT 414C434CB40765B4 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:31,702 [ERROR] ONT 414C434CB26BD0E8 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:32,050 [ERROR] ONT 485754437BF5CEB6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:32,463 [ERROR] ONT 485754437ECA98AF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:32,795 [ERROR] ONT 48575443F94C3AAF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:33,656 [ERROR] ONT ALCLFBDA2362 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:34,000 [ERROR] ONT 48575443BCA3A7AC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:34,333 [ERROR] ONT 48575443D83D3EAC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:35,146 [ERROR] ONT 48575443CFD574AF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:35,494 [ERROR] ONT 414C434CB495516D — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:35,830 [ERROR] ONT 485754437BE00EB6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:36,175 [ERROR] ONT 48575443F9534BAF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:37,160 [ERROR] ONT 485754437BDEC7B6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:37,494 [ERROR] ONT 48575443951BB6AC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:37,843 [ERROR] ONT 48575443817232A3 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:38,193 [ERROR] ONT 4857544363E23AAF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:38,527 [ERROR] ONT 48575443DF7E28B0 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:38,954 [ERROR] ONT 485754437BE754B6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:39,290 [ERROR] ONT 48575443C157F9AF — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:39,637 [ERROR] ONT 48575443A1C203B2 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:40,053 [ERROR] ONT 485754437BDE41B6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:40,387 [ERROR] ONT 485754431082B8B3 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:40,736 [ERROR] ONT 485754437BFCC0B6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:41,084 [ERROR] ONT ALCLB4935B5A — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:41,419 [ERROR] ONT 485754437BFE5FB6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:41,774 [ERROR] ONT 48575443F9DCDEAC — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:42,659 [ERROR] ONT 48575443124A37AB — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:43,004 [ERROR] ONT 48575443548D3AB3 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:43,336 [ERROR] ONT 48575443DF18F8B0 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:43,684 [ERROR] ONT ALCLB40AEF1E — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:44,032 [ERROR] ONT 485754437BE8BEB6 — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:44,445 [ERROR] ONT 414C434CFBDA11FB — falló 1 veces: Respuesta vacía
+2026-05-23 12:56:44,755 [INFO]   74 ONTs agregadas a cache de inalcanzables (no se reintentarán por 7 días)
+2026-05-23 12:56:44,762 [INFO] Fase RESCATE completada: 0 reclasificadas de 74
+2026-05-23 12:56:44,762 [INFO]   DESCONOCIDO: 73
+2026-05-23 12:56:44,762 [INFO]   UNKNOW: 1
+2026-05-23 12:56:44,780 [INFO] Filtradas (DEGRADED + INTERRUPTED): 6 de 433
+2026-05-23 12:56:44,780 [INFO] Fase RXONT: 6 ONTs (gpon/values)
+2026-05-23 12:56:44,969 [WARNING] ONT 485754432923A3B4 — fallo 1/3: Respuesta vacía
+2026-05-23 12:56:44,969 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-23 12:56:50,007 [WARNING] ONT 485754432923A3B4 — fallo 2/3: Respuesta vacía
+2026-05-23 12:56:50,007 [INFO]   Backoff: esperando 10s (intento 2)
+2026-05-23 12:57:00,565 [ERROR] ONT 485754432923A3B4 — falló 3 veces: Respuesta vacía
+2026-05-23 12:57:00,898 [WARNING] ONT 48575443542A8EB7 — fallo 1/3: Respuesta vacía
+2026-05-23 12:57:00,898 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-23 12:57:05,941 [WARNING] ONT 48575443542A8EB7 — fallo 2/3: Respuesta vacía
+2026-05-23 12:57:05,941 [INFO]   Backoff: esperando 10s (intento 2)
+2026-05-23 12:57:16,069 [ERROR] ONT 48575443542A8EB7 — falló 3 veces: Respuesta vacía
+2026-05-23 12:57:16,410 [WARNING] ONT 414C434CB280045D — fallo 1/3: Respuesta vacía
+2026-05-23 12:57:16,410 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-23 12:57:21,458 [WARNING] ONT 414C434CB280045D — fallo 2/3: Respuesta vacía
+2026-05-23 12:57:21,458 [INFO]   Backoff: esperando 10s (intento 2)
+2026-05-23 12:57:32,065 [ERROR] ONT 414C434CB280045D — falló 3 veces: Respuesta vacía
+2026-05-23 12:57:32,468 [WARNING] ONT 414C434CB4077F85 — fallo 1/3: Respuesta vacía
+2026-05-23 12:57:32,468 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-23 12:57:37,506 [WARNING] ONT 414C434CB4077F85 — fallo 2/3: Respuesta vacía
+2026-05-23 12:57:37,506 [INFO]   Backoff: esperando 10s (intento 2)
+2026-05-23 12:57:47,547 [ERROR] ONT 414C434CB4077F85 — falló 3 veces: Respuesta vacía
+2026-05-23 12:57:47,896 [WARNING] ONT 414C434CFBDA4D69 — fallo 1/3: Respuesta vacía
+2026-05-23 12:57:47,896 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-23 12:57:52,936 [WARNING] ONT 414C434CFBDA4D69 — fallo 2/3: Respuesta vacía
+2026-05-23 12:57:52,936 [INFO]   Backoff: esperando 10s (intento 2)
+2026-05-23 12:58:03,053 [ERROR] ONT 414C434CFBDA4D69 — falló 3 veces: Respuesta vacía
+2026-05-23 12:58:03,406 [WARNING] ONT 414C434CB2B68FFD — fallo 1/3: Respuesta vacía
+2026-05-23 12:58:03,406 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-23 12:58:08,758 [WARNING] ONT 414C434CB2B68FFD — fallo 2/3: Respuesta vacía
+2026-05-23 12:58:08,758 [INFO]   Backoff: esperando 10s (intento 2)
+2026-05-23 12:58:18,842 [ERROR] ONT 414C434CB2B68FFD — falló 3 veces: Respuesta vacía
+2026-05-23 12:58:19,182 [INFO] Fase DETALLE: 6 ONTs (Info + metrics + historic)
+2026-05-23 12:58:28,661 [INFO]   [6/6]  OK:6  err:0  elapsed:9s  eta:0s
+2026-05-23 12:58:29,200 [INFO] Generando Resumen_por_Tecnico...
+2026-05-23 12:58:29,304 [INFO]   Técnicos en resumen: 10
+2026-05-23 12:58:29,878 [INFO] Generando Excels por supervisor...
+2026-05-23 12:58:29,954 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (10 técnicos, 6 a verificar)
+2026-05-23 12:58:29,954 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\analisis_v3_20260523_125829
+2026-05-23 12:58:30,236 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-23 12:58:30,236 [INFO]   1 informes ejecutivos en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260523_125829
+2026-05-23 12:58:30,239 [INFO] =======================================================
+2026-05-23 12:58:30,242 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_v3_20260523_125829.xlsx
+2026-05-23 12:58:30,242 [INFO]   Total:          433 filas
+2026-05-23 12:58:30,242 [INFO]   Estado del servicio (TODAS las OTs):
+2026-05-23 12:58:30,242 [INFO]     OK: 331
+2026-05-23 12:58:30,242 [INFO]     REDUCED_ROBUSTNESS: 3
+2026-05-23 12:58:30,242 [INFO]     INTERRUPTED: 6
+2026-05-23 12:58:30,242 [INFO]     SWITCHED_OFF: 2
+2026-05-23 12:58:30,242 [INFO]     UNKNOW: 1
+2026-05-23 12:58:30,242 [INFO]     DESCONOCIDO: 90
+2026-05-23 12:58:30,242 [INFO]   Sin_Senal_ONT (DEGRADED+INTERRUPTED): 6 filas
+2026-05-23 12:58:30,242 [INFO]   TAU_Detalle:    6 filas
+2026-05-23 12:58:30,242 [INFO]   Cache loc:      505 ONTs
+2026-05-23 12:58:30,242 [INFO] Proceso finalizado v3

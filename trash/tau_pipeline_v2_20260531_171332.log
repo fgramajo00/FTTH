@@ -1,0 +1,89 @@
+2026-05-31 17:13:32,963 [INFO] =======================================================
+2026-05-31 17:13:32,964 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-31 17:13:32,964 [INFO] =======================================================
+2026-05-31 17:13:32,964 [INFO] Script dir: C:\Dx_pipeline
+2026-05-31 17:13:32,964 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-31 17:13:32,965 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-31 17:13:32,965 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-31 17:13:33,563 [INFO] Total filas: 2573
+2026-05-31 17:13:33,565 [INFO] ==================================================
+2026-05-31 17:13:33,566 [INFO] Configuración activa:
+2026-05-31 17:13:33,566 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-31 17:13:33,566 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-31 17:13:33,566 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-31 17:13:33,566 [INFO]   WA modo:  PRUEBA
+2026-05-31 17:13:33,566 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-31 17:13:33,566 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-31 17:13:33,567 [INFO] ==================================================
+2026-05-31 17:13:33,572 [INFO] TAU  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 535/2573 filas
+2026-05-31 17:13:33,585 [INFO] ONTs excluidas: 0 filtradas (4 en lista) — quedan 535
+2026-05-31 17:13:33,588 [INFO] Cache de localización: 792 ONTs conocidas
+2026-05-31 17:13:33,592 [INFO] Delta: 5 nuevas + 530 en cache = 535 total
+2026-05-31 17:13:33,594 [INFO] Token en cache: expira en 14.9h  (legajo=u178516)
+2026-05-31 17:13:33,594 [INFO] Fase LOCALIZAR: 5 ONTs (LastMetricsByOnt)
+2026-05-31 17:13:38,070 [INFO] Fase LOCALIZAR: 0/5 localizadas con OLT
+2026-05-31 17:13:38,082 [INFO] Cache actualizado: 792 ONTs
+2026-05-31 17:13:38,235 [INFO] Fase ESTADO: consultando metricsGrid en 479 puerto(s)...
+2026-05-31 17:14:35,891 [INFO]   [20/479] puertos consultados
+2026-05-31 17:15:22,589 [INFO]   [40/479] puertos consultados
+2026-05-31 17:16:13,316 [INFO]   [60/479] puertos consultados
+2026-05-31 17:17:12,912 [INFO]   [80/479] puertos consultados
+2026-05-31 17:18:11,182 [INFO]   [100/479] puertos consultados
+2026-05-31 17:19:05,604 [INFO]   [120/479] puertos consultados
+2026-05-31 17:20:07,911 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-31 17:20:15,630 [INFO]   [140/479] puertos consultados
+2026-05-31 17:21:37,094 [INFO]   [160/479] puertos consultados
+2026-05-31 17:22:45,492 [INFO]   [180/479] puertos consultados
+2026-05-31 17:23:36,084 [INFO]   [200/479] puertos consultados
+2026-05-31 17:24:16,282 [INFO]   [220/479] puertos consultados
+2026-05-31 17:25:13,091 [INFO]   [240/479] puertos consultados
+2026-05-31 17:26:04,682 [INFO]   [260/479] puertos consultados
+2026-05-31 17:26:58,282 [INFO]   [280/479] puertos consultados
+2026-05-31 17:27:16,978 [WARNING] metricsGrid vacío para BUAR01/6/3
+2026-05-31 17:27:35,196 [WARNING] metricsGrid vacío para VLU401/16/8
+2026-05-31 17:27:45,781 [INFO]   [300/479] puertos consultados
+2026-05-31 17:28:58,331 [INFO]   [320/479] puertos consultados
+2026-05-31 17:30:12,875 [INFO]   [340/479] puertos consultados
+2026-05-31 17:31:02,985 [INFO]   [360/479] puertos consultados
+2026-05-31 17:31:41,876 [INFO]   [380/479] puertos consultados
+2026-05-31 17:32:30,878 [INFO]   [400/479] puertos consultados
+2026-05-31 17:33:21,505 [INFO]   [420/479] puertos consultados
+2026-05-31 17:34:25,388 [INFO]   [440/479] puertos consultados
+2026-05-31 17:35:41,913 [INFO]   [460/479] puertos consultados
+2026-05-31 17:36:51,005 [INFO] Fase ESTADO completada. Distribución:
+2026-05-31 17:36:51,007 [INFO]     OK: 505
+2026-05-31 17:36:51,008 [INFO]     DESCONOCIDO: 10
+2026-05-31 17:36:51,009 [INFO]     SWITCHED_OFF: 10
+2026-05-31 17:36:51,010 [INFO]     REDUCED_ROBUSTNESS: 6
+2026-05-31 17:36:51,011 [INFO]     INTERRUPTED: 4
+2026-05-31 17:36:51,116 [INFO] Fase RESCATE: 6 ONTs en cache de inalcanzables (skip)
+2026-05-31 17:36:51,117 [INFO] Fase RESCATE: 3 ONTs → gpon/values (timeout=5s, max_retry=1)
+2026-05-31 17:36:56,281 [ERROR] ONT 414C434CB43A96DA — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-31 17:37:01,748 [ERROR] ONT 48575443B5D5069E — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-31 17:37:02,057 [INFO]   2 ONTs agregadas a cache de inalcanzables (no se reintentarán por 7 días)
+2026-05-31 17:37:02,084 [INFO] Fase RESCATE completada: 0 reclasificadas de 3
+2026-05-31 17:37:02,085 [INFO]   DESCONOCIDO: 3
+2026-05-31 17:37:02,099 [INFO] Filtradas (DEGRADED + INTERRUPTED): 4 de 535
+2026-05-31 17:37:02,100 [INFO] Fase RXONT: 4 ONTs (gpon/values)
+2026-05-31 17:37:14,183 [INFO] Fase DETALLE: 4 ONTs (Info + metrics + historic)
+2026-05-31 17:37:39,578 [INFO]   [4/4]  OK:4  err:0  elapsed:25s  eta:0s
+2026-05-31 17:37:40,149 [INFO] Generando Resumen_por_Tecnico...
+2026-05-31 17:37:40,331 [INFO]   Técnicos en resumen: 9
+2026-05-31 17:37:41,185 [INFO] Generando Excels por supervisor...
+2026-05-31 17:37:41,271 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (9 técnicos, 4 a verificar)
+2026-05-31 17:37:41,272 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\analisis_v3_20260531_173740
+2026-05-31 17:37:41,544 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-31 17:37:41,545 [INFO]   1 informes ejecutivos en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260531_173740
+2026-05-31 17:37:41,547 [INFO] =======================================================
+2026-05-31 17:37:41,548 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_v3_20260531_173740.xlsx
+2026-05-31 17:37:41,548 [INFO]   Total:          535 filas
+2026-05-31 17:37:41,548 [INFO]   Estado del servicio (TODAS las OTs):
+2026-05-31 17:37:41,549 [INFO]     OK: 505
+2026-05-31 17:37:41,550 [INFO]     REDUCED_ROBUSTNESS: 6
+2026-05-31 17:37:41,550 [INFO]     INTERRUPTED: 4
+2026-05-31 17:37:41,551 [INFO]     SWITCHED_OFF: 10
+2026-05-31 17:37:41,551 [INFO]     DESCONOCIDO: 10
+2026-05-31 17:37:41,552 [INFO]   Sin_Senal_ONT (DEGRADED+INTERRUPTED): 4 filas
+2026-05-31 17:37:41,552 [INFO]   TAU_Detalle:    4 filas
+2026-05-31 17:37:41,552 [INFO]   Cache loc:      792 ONTs
+2026-05-31 17:37:41,552 [INFO] Proceso finalizado v3

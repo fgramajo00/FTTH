@@ -1,0 +1,26 @@
+2026-05-19 20:42:53,015 [INFO] ============================================================
+2026-05-19 20:42:53,015 [INFO] Envío de mails via Outlook COM
+2026-05-19 20:42:53,015 [INFO] Fecha hoy: 19/05/2026 20:42
+2026-05-19 20:42:53,015 [INFO] ============================================================
+2026-05-19 20:42:53,017 [INFO] MVP activo → supervisor: 'FEDERICO GRAMAJO'
+2026-05-19 20:42:56,721 [INFO] Outlook conectado como: Federico Gramajo
+2026-05-19 20:42:56,721 [INFO] Archivos en carpeta: 1
+2026-05-19 20:42:56,725 [INFO]   [HOY] mail_FEDERICO_GRAMAJO_20260519_204243.eml (sup=FEDERICO GRAMAJO)
+2026-05-19 20:42:56,728 [INFO] 
+2026-05-19 20:42:56,728 [INFO] Filtro fecha HOY: 1/1 (0 descartados por nombre de archivo)
+2026-05-19 20:42:56,728 [INFO] Filtro MVP ('FEDERICO GRAMAJO'): 1/1
+2026-05-19 20:42:56,728 [INFO] 
+2026-05-19 20:42:56,730 [INFO] A enviar: 1 archivo(s)
+2026-05-19 20:42:56,730 [INFO]   → mail_FEDERICO_GRAMAJO_20260519_204243.eml
+2026-05-19 20:42:56,730 [INFO] 
+2026-05-19 20:42:56,730 [INFO] 
+2026-05-19 20:42:56,730 [INFO] Procesando: mail_FEDERICO_GRAMAJO_20260519_204243.eml
+2026-05-19 20:42:58,318 [INFO]   ✅ Enviado: mail_FEDERICO_GRAMAJO_20260519_204243.eml
+2026-05-19 20:42:58,318 [INFO]      → FGramajo@teco.com.ar
+2026-05-19 20:42:58,318 [INFO]      CC: HJAcuna@teco.com.ar
+2026-05-19 20:42:58,365 [INFO]      movido a enviados/mail_FEDERICO_GRAMAJO_20260519_204243.eml
+2026-05-19 20:43:00,368 [INFO] 
+2026-05-19 20:43:00,369 [INFO] ============================================================
+2026-05-19 20:43:00,369 [INFO] Enviados: 1 | Errores: 0
+2026-05-19 20:43:00,369 [INFO] Log: C:\Dx_pipeline\trash\enviar_mails_20260519_204253.log
+2026-05-19 20:43:00,371 [INFO] ============================================================

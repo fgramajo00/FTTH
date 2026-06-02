@@ -1,0 +1,110 @@
+2026-05-23 02:42:18,669 [INFO] =======================================================
+2026-05-23 02:42:18,669 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-23 02:42:18,671 [INFO] Región Tucumán | 23/05/2026 02:42
+2026-05-23 02:42:18,671 [INFO] =======================================================
+2026-05-23 02:42:18,673 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-23 02:42:18,673 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-23 02:42:18,673 [INFO] Etapas a correr: [1, 2, 3, 4, 5, 6]
+2026-05-23 02:42:18,673 [INFO] Corrida ID: 20260523_024218
+2026-05-23 02:42:18,673 [INFO] 
+=======================================================
+2026-05-23 02:42:18,673 [INFO] ETAPA 1 — INSUMOS
+2026-05-23 02:42:18,680 [INFO] =======================================================
+2026-05-23 02:42:18,683 [INFO]   Corriendo: descargar_insumos.py 
+2026-05-23 02:44:52,522 [INFO]   Corriendo: procesar_unificado.py 
+2026-05-23 02:50:57,742 [INFO]   ✅ Etapa 1 OK (519s)
+2026-05-23 02:50:57,742 [INFO] 
+=======================================================
+2026-05-23 02:50:57,742 [INFO] ETAPA 2 — SALESFORCE
+2026-05-23 02:50:57,742 [INFO] =======================================================
+2026-05-23 02:51:02,978 [INFO]   Edge abierto → https://telecomcrm.lightning.force.com
+2026-05-23 02:51:02,978 [INFO]   Edge abierto → logueate a Salesforce
+2026-05-23 02:51:03,400 [INFO]   Esperando login Salesforce (detección automática)...
+2026-05-23 02:53:09,695 [ERROR]   ❌ Timeout esperando login Salesforce: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: Unable to receive message from renderer
+  (Session info: MicrosoftEdge=148.0.3967.83); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	msedgedriver!GetHandleVerifier [0x7ff7d167e305+e0f5]
+	msedgedriver!GetHandleVerifier [0x7ff7d167e364+e154]
+	msedgedriver!GetHandleVerifier [0x7ff7d19f8c2a+388a1a]
+	msedgedriver!(No symbol) [0x7ff7d139d997]
+	msedgedriver!(No symbol) [0x7ff7d139d735]
+	msedgedriver!(No symbol) [0x7ff7d139b831]
+	msedgedriver!(No symbol) [0x7ff7d139c08f]
+	msedgedriver!(No symbol) [0x7ff7d13a6850]
+	msedgedriver!(No symbol) [0x7ff7d13b79ed]
+	msedgedriver!(No symbol) [0x7ff7d13bd7da]
+	msedgedriver!(No symbol) [0x7ff7d139ca28]
+	msedgedriver!(No symbol) [0x7ff7d139c73e]
+	msedgedriver!(No symbol) [0x7ff7d13b745d]
+	msedgedriver!(No symbol) [0x7ff7d142effb]
+	msedgedriver!(No symbol) [0x7ff7d13ea2ec]
+	msedgedriver!(No symbol) [0x7ff7d13e9546]
+	msedgedriver!(No symbol) [0x7ff7d13ea113]
+	msedgedriver!(No symbol) [0x7ff7d14b2519]
+	msedgedriver!(No symbol) [0x7ff7d14aec93]
+	msedgedriver!(No symbol) [0x7ff7d14bf182]
+	msedgedriver!GetHandleVerifier [0x7ff7d169aad8+2a8c8]
+	msedgedriver!GetHandleVerifier [0x7ff7d16a3366+33156]
+	msedgedriver!GetHandleVerifier [0x7ff7d1685794+15584]
+	msedgedriver!GetHandleVerifier [0x7ff7d16858b5+156a5]
+	msedgedriver!GetHandleVerifier [0x7ff7d1672bd3+29c3]
+	KERNEL32!BaseThreadInitThunk [0x7ffee54de957+17]
+	ntdll!RtlUserThreadStart [0x7ffee700427c+2c]
+
+2026-05-23 02:53:11,715 [WARNING]   Login no detectado — continuando igual
+2026-05-23 02:53:11,717 [INFO]   Corriendo: completar_seriales_sf.py 
+2026-05-23 02:54:36,620 [INFO]   Edge cerrado
+2026-05-23 02:54:36,622 [INFO]   ✅ Etapa 2 OK (219s)
+2026-05-23 02:54:36,628 [INFO] 
+=======================================================
+2026-05-23 02:54:36,636 [INFO] ETAPA 3 — BASE DE DATOS
+2026-05-23 02:54:36,637 [INFO] =======================================================
+2026-05-23 02:54:36,639 [INFO]   Corriendo: db_loader.py 
+2026-05-23 02:54:41,049 [INFO]   ✅ Etapa 3 OK (4s)
+2026-05-23 02:54:41,049 [INFO] 
+=======================================================
+2026-05-23 02:54:41,056 [INFO] ETAPA 4 — TAU
+2026-05-23 02:54:41,056 [INFO] =======================================================
+2026-05-23 02:54:41,056 [INFO]   tau_problematicas_v3.py maneja el login de TAU internamente.
+2026-05-23 02:54:41,057 [INFO]   Escaneá el QR cuando Edge se abra solo.
+2026-05-23 02:54:41,057 [INFO]   Corriendo: tau_problematicas_v3.py 
+2026-05-23 03:12:10,291 [INFO]   Cargando lecturas TAU a pipeline.db...
+2026-05-23 03:12:10,293 [INFO]   Corriendo: db_loader.py --solo-tau
+2026-05-23 03:12:15,249 [INFO]   ✅ Etapa 4 OK (1054s)
+2026-05-23 03:12:15,249 [INFO] 
+=======================================================
+2026-05-23 03:12:15,249 [INFO] ETAPA 5 — ALERTAS
+2026-05-23 03:12:15,249 [INFO] =======================================================
+2026-05-23 03:12:15,360 [INFO]   7 alertas generadas
+2026-05-23 03:12:15,362 [INFO]     ⚠ [infraestructura] OLT MUS401: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-23 03:12:15,364 [INFO]     ⚠ [infraestructura] OLT BUAR01: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-23 03:12:15,368 [INFO]     ⚠ [infraestructura] OLT YERN01: 3 de 3 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-23 03:12:15,368 [INFO]     ℹ [cliente] Cliente DNI 70234451: 13 OTs en 60 días — problema estructural, no del técnico
+2026-05-23 03:12:15,368 [INFO]     ℹ [cliente] Cliente DNI 67542808: 7 OTs en 60 días — problema estructural, no del técnico
+2026-05-23 03:12:15,368 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-23 03:12:15,370 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 22 vs 95 semana anterior (-77%)
+2026-05-23 03:12:15,370 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-23 03:12:15,373 [INFO] 
+=======================================================
+2026-05-23 03:12:15,375 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-23 03:12:15,375 [INFO] =======================================================
+2026-05-23 03:12:15,376 [INFO]   Generando informes por supervisor...
+2026-05-23 03:12:15,378 [INFO]   Corriendo: generar_informe.py 
+2026-05-23 03:12:18,019 [INFO]   Generando mails por supervisor...
+2026-05-23 03:12:18,023 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-23 03:12:21,782 [INFO]   ⏭  Envío de mails DESACTIVADO — abrir los .eml manualmente
+2026-05-23 03:12:21,782 [INFO]       Carpeta: datos/notificaciones/
+2026-05-23 03:12:21,782 [INFO]   Enviando resumen gerencial...
+2026-05-23 03:12:21,785 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-23 03:12:32,755 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-23 03:12:32,757 [INFO]   Consultando técnicos con casos activos...
+2026-05-23 03:12:33,078 [INFO]   1 técnicos con casos activos
+2026-05-23 03:12:34,276 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AJxvtR52A8cWWA4b70bdhAG"}}
+2026-05-23 03:12:34,287 [INFO]   WhatsApp: 0 enviados | 1 errores | 0 sin contacto
+2026-05-23 03:12:34,289 [INFO]   ✅ Etapa 6 OK (19s)
+2026-05-23 03:12:34,289 [INFO] 
+=======================================================
+2026-05-23 03:12:34,289 [INFO] Pipeline finalizado: 30.3 minutos
+2026-05-23 03:12:34,289 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260523_024218.log
+2026-05-23 03:12:34,289 [INFO] =======================================================

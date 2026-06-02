@@ -1,0 +1,54 @@
+2026-05-18 00:23:31,855 [INFO] =======================================================
+2026-05-18 00:23:31,855 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-18 00:23:31,856 [INFO] Región Tucumán | 18/05/2026 00:23
+2026-05-18 00:23:31,856 [INFO] *** MODO DRY-RUN — sin ejecución real ***
+2026-05-18 00:23:31,856 [INFO] =======================================================
+2026-05-18 00:23:31,859 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-18 00:23:31,860 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-18 00:23:31,860 [INFO] Etapas a correr: [4, 5, 6]
+2026-05-18 00:23:31,860 [INFO] Corrida ID: 20260518_002331
+2026-05-18 00:23:31,861 [INFO] 
+=======================================================
+2026-05-18 00:23:31,861 [INFO] ETAPA 4 — TAU
+2026-05-18 00:23:31,861 [INFO] =======================================================
+2026-05-18 00:23:31,864 [INFO]   Corriendo: tau_problematicas_v3.py 
+2026-05-18 00:23:31,864 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\tau_problematicas_v3.py
+2026-05-18 00:23:31,865 [INFO]   ✅ Etapa 4 OK (0s)
+2026-05-18 00:23:31,865 [INFO] 
+=======================================================
+2026-05-18 00:23:31,866 [INFO] ETAPA 5 — ALERTAS
+2026-05-18 00:23:31,866 [INFO] =======================================================
+2026-05-18 00:23:31,921 [INFO]   7 alertas generadas
+2026-05-18 00:23:31,921 [INFO]     ⚠ [infraestructura] OLT BUAR01: 19 de 19 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 00:23:31,921 [INFO]     ⚠ [infraestructura] OLT YERN01: 6 de 6 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 00:23:31,921 [INFO]     ⚠ [infraestructura] OLT MUS801: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 00:23:31,922 [INFO]     ℹ [cliente] Cliente DNI 70234451: 12 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 00:23:31,922 [INFO]     ℹ [cliente] Cliente DNI 67542808: 8 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 00:23:31,922 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 00:23:31,922 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 45 vs 326 semana anterior (-86%)
+2026-05-18 00:23:31,925 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-18 00:23:31,925 [INFO] 
+=======================================================
+2026-05-18 00:23:31,925 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-18 00:23:31,925 [INFO] =======================================================
+2026-05-18 00:23:31,926 [INFO]   Generando informes por supervisor...
+2026-05-18 00:23:31,926 [INFO]   Corriendo: generar_informe.py 
+2026-05-18 00:23:31,927 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\generar_informe.py
+2026-05-18 00:23:31,927 [INFO]   Generando mails por supervisor...
+2026-05-18 00:23:31,927 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-18 00:23:31,927 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\notificar_desfasados.py
+2026-05-18 00:23:31,928 [INFO]   Enviando mails a supervisores...
+2026-05-18 00:23:31,928 [INFO]   Corriendo: enviar_mails.py 
+2026-05-18 00:23:31,928 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\enviar_mails.py
+2026-05-18 00:23:31,928 [INFO]   Enviando resumen gerencial...
+2026-05-18 00:23:31,929 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-18 00:23:31,929 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\enviar_resumen_gerencial.py
+2026-05-18 00:23:31,929 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-18 00:23:31,929 [INFO]   Consultando técnicos con casos activos...
+2026-05-18 00:23:32,057 [INFO]   Sin casos activos para notificar
+2026-05-18 00:23:32,058 [INFO]   ✅ Etapa 6 OK (0s)
+2026-05-18 00:23:32,059 [INFO] 
+=======================================================
+2026-05-18 00:23:32,059 [INFO] Pipeline finalizado: 0.0 minutos
+2026-05-18 00:23:32,059 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260518_002331.log
+2026-05-18 00:23:32,059 [INFO] =======================================================

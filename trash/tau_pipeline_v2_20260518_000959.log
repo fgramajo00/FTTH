@@ -1,0 +1,7 @@
+2026-05-18 00:09:59,573 [INFO] =======================================================
+2026-05-18 00:09:59,573 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-18 00:09:59,573 [INFO] =======================================================
+2026-05-18 00:09:59,573 [INFO] Script dir: C:\Dx_pipeline
+2026-05-18 00:09:59,573 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-18 00:09:59,573 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-18 00:09:59,579 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...

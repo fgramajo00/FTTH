@@ -1,0 +1,13 @@
+2026-05-19 14:21:11,971 [INFO] ============================================================
+2026-05-19 14:21:11,971 [INFO] Envío automático de mails de notificación
+2026-05-19 14:21:11,972 [INFO] ============================================================
+2026-05-19 14:21:12,707 [INFO] [MVP] Filtro aplicado: 1/1 .eml (supervisor='FEDERICO GRAMAJO')
+2026-05-19 14:21:12,707 [INFO] A enviar: 1 archivos .eml:
+2026-05-19 14:21:12,708 [INFO]   mail_FEDERICO_GRAMAJO_20260519_142111.eml
+2026-05-19 14:21:12,708 [INFO] 
+Procesando: mail_FEDERICO_GRAMAJO_20260519_142111.eml
+2026-05-19 14:21:19,587 [INFO]   ✅ Enviado: mail_FEDERICO_GRAMAJO_20260519_142111.eml → FGramajo@personal.com.ar
+2026-05-19 14:21:19,773 [INFO]   Movido a: enviados/mail_FEDERICO_GRAMAJO_20260519_142111.eml
+2026-05-19 14:21:21,788 [INFO] ============================================================
+2026-05-19 14:21:21,788 [INFO] Enviados: 1  |  Errores: 0
+2026-05-19 14:21:21,789 [INFO] ============================================================

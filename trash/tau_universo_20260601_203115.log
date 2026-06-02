@@ -1,0 +1,1024 @@
+2026-06-01 20:31:15,708 [INFO] Script dir: C:\Dx_pipeline
+2026-06-01 20:31:15,708 [INFO] CWD actual: C:\Dx_pipeline
+2026-06-01 20:31:15,708 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-06-01 20:31:15,709 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-06-01 20:31:16,580 [INFO] Total filas: 2403 | Lotes de 50
+2026-06-01 20:31:16,592 [INFO] ==================================================
+2026-06-01 20:31:16,593 [INFO] Configuración activa:
+2026-06-01 20:31:16,593 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-06-01 20:31:16,593 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-06-01 20:31:16,594 [INFO]   SMTP:     smtp.gmail.com:587
+2026-06-01 20:31:16,594 [INFO]   WA modo:  PRUEBA
+2026-06-01 20:31:16,594 [INFO]   TAU delay:0.3s | lote:3s
+2026-06-01 20:31:16,594 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-06-01 20:31:16,596 [INFO] ==================================================
+2026-06-01 20:31:16,598 [INFO] TAU_UNIVERSO  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 491/2403 filas
+2026-06-01 20:31:16,610 [INFO] ONTs excluidas: 0 filtradas (4 en lista) — quedan 491
+2026-06-01 20:31:16,611 [INFO] Token en cache: expira en 19.6h  (legajo=u178516)
+2026-06-01 20:31:16,611 [INFO] Fase masiva con 3 workers paralelos (gpon/values OnDemand)...
+2026-06-01 20:31:32,310 [INFO] DEBUG gpon 485754435423B3B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:32,311 [INFO] DEBUG gpon 485754435423B3B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.49'
+2026-06-01 20:31:32,418 [INFO] DEBUG gpon 4857544302C205AD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:32,419 [INFO] DEBUG gpon 4857544302C205AD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.29'
+2026-06-01 20:31:32,525 [INFO] DEBUG gpon 485754436280F4AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:32,525 [INFO] DEBUG gpon 485754436280F4AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.42'
+2026-06-01 20:31:32,818 [INFO] DEBUG gpon 48575443C15828AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:32,819 [INFO] DEBUG gpon 48575443C15828AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.76'
+2026-06-01 20:31:32,891 [INFO] DEBUG gpon 48575443F5FF38AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:32,891 [INFO] DEBUG gpon 48575443F5FF38AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.74'
+2026-06-01 20:31:33,228 [INFO] DEBUG gpon 4857544373F5E3B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:33,229 [INFO] DEBUG gpon 4857544373F5E3B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.50'
+2026-06-01 20:31:33,313 [INFO] DEBUG gpon 534D425300465E8C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:33,313 [INFO] DEBUG gpon 534D425300465E8C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-06-01 20:31:33,615 [INFO] DEBUG gpon 48575443A7130CAE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:33,616 [INFO] DEBUG gpon 48575443A7130CAE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.82'
+2026-06-01 20:31:33,667 [INFO] DEBUG gpon 485754435E862FB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:33,669 [INFO] DEBUG gpon 48575443B155DDB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:33,669 [INFO] DEBUG gpon 485754435E862FB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.91'
+2026-06-01 20:31:33,669 [INFO] DEBUG gpon 48575443B155DDB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.42'
+2026-06-01 20:31:34,114 [INFO] DEBUG gpon 485754434E6F8AB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:34,114 [INFO] DEBUG gpon 485754434E6F8AB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.55'
+2026-06-01 20:31:34,226 [INFO] DEBUG gpon 414C434CB280045D: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:34,227 [INFO] DEBUG gpon 414C434CB280045D: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.99'
+2026-06-01 20:31:34,668 [INFO] DEBUG gpon 48575443542938B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:34,668 [INFO] DEBUG gpon 48575443542938B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.16'
+2026-06-01 20:31:35,081 [INFO] DEBUG gpon 485754435426F3B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:35,082 [INFO] DEBUG gpon 485754435426F3B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.63'
+2026-06-01 20:31:35,306 [INFO] DEBUG gpon 534D4253005D7731: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:35,307 [INFO] DEBUG gpon 534D4253005D7731: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.67'
+2026-06-01 20:31:35,722 [INFO] DEBUG gpon ALCLFBD9FBA6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:35,723 [INFO] DEBUG gpon ALCLFBD9FBA6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.89'
+2026-06-01 20:31:35,774 [INFO] DEBUG gpon 5445414E19303D34: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:35,775 [INFO] DEBUG gpon 5445414E19303D34: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.13'
+2026-06-01 20:31:36,007 [INFO] DEBUG gpon 48575443219771B4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:36,008 [INFO] DEBUG gpon 48575443219771B4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.84'
+2026-06-01 20:31:36,224 [INFO] DEBUG gpon 485754437C7A71AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:36,227 [INFO] DEBUG gpon 4857544361813EB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:36,227 [INFO] DEBUG gpon 485754437C7A71AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.59'
+2026-06-01 20:31:36,227 [INFO] DEBUG gpon 4857544361813EB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.13'
+2026-06-01 20:31:36,749 [INFO] DEBUG gpon 48575443B688DBAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:36,750 [INFO] DEBUG gpon 48575443B688DBAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.10'
+2026-06-01 20:31:37,236 [INFO] DEBUG gpon 48575443A713A7AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:37,236 [INFO] DEBUG gpon 48575443A713A7AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.07'
+2026-06-01 20:31:37,498 [INFO] DEBUG gpon 48575443542813B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:37,499 [INFO] DEBUG gpon 48575443542813B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.40'
+2026-06-01 20:31:37,775 [INFO] DEBUG gpon 48575443F673DDAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:37,776 [INFO] DEBUG gpon 48575443F673DDAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.91'
+2026-06-01 20:31:38,044 [INFO] DEBUG gpon 485754438E6615B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:38,045 [INFO] DEBUG gpon 485754438E6615B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.70'
+2026-06-01 20:31:38,210 [INFO] DEBUG gpon 48575443F95728AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:38,211 [INFO] DEBUG gpon 48575443F95728AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.66'
+2026-06-01 20:31:38,522 [INFO] DEBUG gpon 534D4253005D8561: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:38,522 [INFO] DEBUG gpon 534D4253005D8561: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.43'
+2026-06-01 20:31:38,986 [INFO] DEBUG gpon 485754435E8994B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:38,988 [INFO] DEBUG gpon 485754435E8994B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.42'
+2026-06-01 20:31:39,058 [INFO] DEBUG gpon 485754430D6926AD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:39,059 [INFO] DEBUG gpon 485754430D6926AD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.22'
+2026-06-01 20:31:39,352 [INFO] DEBUG gpon 4857544381E789A3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:39,354 [INFO] DEBUG gpon 4857544381E789A3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.46'
+2026-06-01 20:31:39,378 [INFO] DEBUG gpon ALCLB2B668FC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:39,380 [INFO] DEBUG gpon ALCLB2B668FC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.67'
+2026-06-01 20:31:39,384 [INFO] DEBUG gpon 414C434CB26BC252: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:39,384 [INFO] DEBUG gpon 414C434CB26BC252: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.86'
+2026-06-01 20:31:39,714 [INFO] DEBUG gpon 4857544328EE35B4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:39,715 [INFO] DEBUG gpon 4857544328EE35B4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-14.22'
+2026-06-01 20:31:39,789 [INFO] DEBUG gpon 48575443817283A3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:39,791 [INFO] DEBUG gpon 48575443817283A3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.44'
+2026-06-01 20:31:40,044 [INFO] DEBUG gpon 485754435552ADA3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:40,045 [INFO] DEBUG gpon 485754435552ADA3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.80'
+2026-06-01 20:31:40,153 [INFO] DEBUG gpon 534D42530014327D: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:40,153 [INFO] DEBUG gpon 534D42530014327D: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.08'
+2026-06-01 20:31:40,393 [INFO] DEBUG gpon 4857544354321DB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:40,393 [INFO] DEBUG gpon 4857544354321DB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.27'
+2026-06-01 20:31:40,458 [INFO] DEBUG gpon 48575443F32967AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:40,459 [INFO] DEBUG gpon 48575443F32967AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.23'
+2026-06-01 20:31:40,555 [INFO] DEBUG gpon 48575443542F99B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:40,556 [INFO] DEBUG gpon 48575443542F99B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.86'
+2026-06-01 20:31:40,790 [INFO] DEBUG gpon 48575443542A41B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:40,791 [INFO] DEBUG gpon 48575443542A41B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.23'
+2026-06-01 20:31:40,878 [INFO] DEBUG gpon 48575443E8CFE99E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:40,879 [INFO] DEBUG gpon 48575443E8CFE99E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.73'
+2026-06-01 20:31:41,211 [INFO] DEBUG gpon 4857544357A022AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:41,212 [INFO] DEBUG gpon 4857544357A022AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.48'
+2026-06-01 20:31:41,365 [INFO] DEBUG gpon 414C434CFBDA4EE6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:41,366 [INFO] DEBUG gpon 414C434CFBDA4EE6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.56'
+2026-06-01 20:31:41,527 [INFO] DEBUG gpon 48575443955700AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:41,527 [INFO] DEBUG gpon 48575443955700AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.13'
+2026-06-01 20:31:41,680 [INFO] DEBUG gpon 534D4253001410FE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:41,680 [INFO] DEBUG gpon 534D4253001410FE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.62'
+2026-06-01 20:31:42,660 [INFO] DEBUG gpon 48575443542B21B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:42,663 [INFO] DEBUG gpon 485754434F4B1A9B: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:42,664 [INFO] DEBUG gpon 48575443542B21B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt=''
+2026-06-01 20:31:42,664 [INFO] DEBUG gpon 485754434F4B1A9B: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.44'
+2026-06-01 20:31:42,911 [INFO] DEBUG gpon 48575443542C33B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:42,912 [INFO] DEBUG gpon 48575443542C33B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.04'
+2026-06-01 20:31:43,071 [INFO] DEBUG gpon 48575443F94DFAAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:43,071 [INFO] DEBUG gpon 48575443F94DFAAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:31:43,075 [INFO]   Progreso: 50/491 | ok: 47
+2026-06-01 20:31:43,090 [INFO] DEBUG gpon 414C434CFBDA24A4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:43,092 [INFO] DEBUG gpon 414C434CFBDA24A4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.55'
+2026-06-01 20:31:43,259 [INFO] DEBUG gpon 4857544378BA49B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:43,260 [INFO] DEBUG gpon 4857544378BA49B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.30'
+2026-06-01 20:31:43,450 [INFO] DEBUG gpon 414C434CB4952787: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:43,451 [INFO] DEBUG gpon 414C434CB4952787: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt=''
+2026-06-01 20:31:43,590 [INFO] DEBUG gpon 414C434CB262E862: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:43,591 [INFO] DEBUG gpon 414C434CB262E862: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-06-01 20:31:43,913 [INFO] DEBUG gpon 4857544334F33990: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:43,914 [INFO] DEBUG gpon 4857544334F33990: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.12'
+2026-06-01 20:31:44,459 [INFO] DEBUG gpon 414C434CFBDA4D69: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:44,459 [INFO] DEBUG gpon ALCLFBDA47A4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:44,459 [INFO] DEBUG gpon 414C434CB47B8820: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:44,459 [INFO] DEBUG gpon 414C434CFBDA4D69: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.15'
+2026-06-01 20:31:44,460 [INFO] DEBUG gpon ALCLFBDA47A4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-24.09'
+2026-06-01 20:31:44,460 [INFO] DEBUG gpon 414C434CB47B8820: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.48'
+2026-06-01 20:31:44,850 [INFO] DEBUG gpon 414C434CB4077F85: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:44,852 [INFO] DEBUG gpon 414C434CB4077F85: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.20'
+2026-06-01 20:31:44,886 [INFO] DEBUG gpon 534D425300113A2C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:44,887 [INFO] DEBUG gpon 534D425300113A2C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.66'
+2026-06-01 20:31:45,108 [INFO] DEBUG gpon 414C434CB2B68FFD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:45,109 [INFO] DEBUG gpon 414C434CB2B68FFD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:31:45,285 [INFO] DEBUG gpon 534D4253005D74EB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:45,285 [INFO] DEBUG gpon 534D4253005D74EB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.67'
+2026-06-01 20:31:45,293 [INFO] DEBUG gpon 4857544317B0E4AD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:45,294 [INFO] DEBUG gpon 4857544317B0E4AD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.28'
+2026-06-01 20:31:45,468 [INFO] DEBUG gpon 48575443618553B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:45,468 [INFO] DEBUG gpon 48575443618553B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.01'
+2026-06-01 20:31:45,662 [INFO] DEBUG gpon 485754439C5B79AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:45,662 [INFO] DEBUG gpon 485754438E6138B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:45,663 [INFO] DEBUG gpon 485754439C5B79AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.13'
+2026-06-01 20:31:45,664 [INFO] DEBUG gpon 485754438E6138B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.87'
+2026-06-01 20:31:47,029 [INFO] DEBUG gpon 48575443542A7DB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:47,030 [INFO] DEBUG gpon 48575443542A7DB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.60'
+2026-06-01 20:31:47,210 [INFO] DEBUG gpon 48575443106A5CB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:47,211 [INFO] DEBUG gpon 48575443106A5CB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.67'
+2026-06-01 20:31:47,397 [INFO] DEBUG gpon 48575443B67E099E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:47,399 [INFO] DEBUG gpon 48575443B67E099E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.24'
+2026-06-01 20:31:47,839 [INFO] DEBUG gpon 48575443B5D4EF9E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:47,842 [INFO] DEBUG gpon 48575443B5D4EF9E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.74'
+2026-06-01 20:31:47,990 [INFO] DEBUG gpon 48575443A56B91AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:47,991 [INFO] DEBUG gpon 48575443A56B91AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.63'
+2026-06-01 20:31:48,004 [INFO] DEBUG gpon 48575443542E86B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:48,004 [INFO] DEBUG gpon 48575443542E86B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.87'
+2026-06-01 20:31:48,576 [INFO] DEBUG gpon ALCLB4793B0C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:48,577 [INFO] DEBUG gpon ALCLB4793B0C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.22'
+2026-06-01 20:31:48,814 [INFO] DEBUG gpon 4857544354256AB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:48,815 [INFO] DEBUG gpon 4857544354256AB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.60'
+2026-06-01 20:31:49,405 [INFO] DEBUG gpon ALCLB260C329: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:49,405 [INFO] DEBUG gpon ALCLB260C329: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.26'
+2026-06-01 20:31:49,943 [INFO] DEBUG gpon 5445414E19304CE3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:49,944 [INFO] DEBUG gpon 485754435427EBB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:49,944 [INFO] DEBUG gpon 5445414E19304CE3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.79'
+2026-06-01 20:31:49,946 [INFO] DEBUG gpon 485754435427EBB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.87'
+2026-06-01 20:31:50,548 [INFO] DEBUG gpon 534D4253002465AB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:50,549 [INFO] DEBUG gpon 534D4253002465AB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.97'
+2026-06-01 20:31:51,063 [INFO] DEBUG gpon ALCLB26644F4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:51,064 [INFO] DEBUG gpon 48575443542CB2B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:51,064 [INFO] DEBUG gpon ALCLB26644F4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.81'
+2026-06-01 20:31:51,065 [INFO] DEBUG gpon 48575443542CB2B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.30'
+2026-06-01 20:31:51,210 [INFO] DEBUG gpon 48575443C14286AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:51,210 [INFO] DEBUG gpon 48575443C14286AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.44'
+2026-06-01 20:31:51,468 [INFO] DEBUG gpon 4857544354306DB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:51,469 [INFO] DEBUG gpon 4857544354306DB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.13'
+2026-06-01 20:31:51,653 [INFO] DEBUG gpon 48575443543014B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:51,654 [INFO] DEBUG gpon 48575443543014B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.56'
+2026-06-01 20:31:51,863 [INFO] DEBUG gpon 4857544354A109B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:51,863 [INFO] DEBUG gpon 4857544354A109B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.87'
+2026-06-01 20:31:52,292 [INFO] DEBUG gpon 48575443A71379AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:52,292 [INFO] DEBUG gpon 48575443A71379AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.77'
+2026-06-01 20:31:52,824 [INFO] DEBUG gpon 534D425300140282: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:52,826 [INFO] DEBUG gpon 534D425300140282: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.00'
+2026-06-01 20:31:52,836 [INFO] DEBUG gpon 485754435C0CCDB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:52,837 [INFO] DEBUG gpon 485754435C0CCDB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.07'
+2026-06-01 20:31:53,323 [INFO] DEBUG gpon 485754435425E6B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:53,324 [INFO] DEBUG gpon 485754435425E6B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.80'
+2026-06-01 20:31:53,506 [INFO] DEBUG gpon 48575443617091B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:53,508 [INFO] DEBUG gpon 48575443617091B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.67'
+2026-06-01 20:31:53,547 [INFO] DEBUG gpon ALCLB2A38F0C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:53,548 [INFO] DEBUG gpon ALCLB2A38F0C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-24.09'
+2026-06-01 20:31:53,949 [INFO] DEBUG gpon 4857544308DEAFAD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:53,951 [INFO] DEBUG gpon 4857544308DEAFAD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.22'
+2026-06-01 20:31:53,989 [INFO] DEBUG gpon 414C434CB2A379D2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:53,990 [INFO] DEBUG gpon 414C434CB2A379D2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.76'
+2026-06-01 20:31:54,757 [INFO] DEBUG gpon 485754434F46FA9B: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:54,758 [INFO] DEBUG gpon 485754434F46FA9B: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.20'
+2026-06-01 20:31:54,775 [INFO] DEBUG gpon 48575443542AC4B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:54,776 [INFO] DEBUG gpon 48575443542AC4B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.44'
+2026-06-01 20:31:55,118 [INFO] DEBUG gpon 414C434CFBDA7C39: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:55,119 [INFO] DEBUG gpon 414C434CFBDA7C39: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.54'
+2026-06-01 20:31:55,161 [INFO] DEBUG gpon 5445414E19290425: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:55,161 [INFO] DEBUG gpon 5445414E19290425: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.46'
+2026-06-01 20:31:55,378 [INFO] DEBUG gpon 485754434DFED4B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:55,379 [INFO] DEBUG gpon 485754434DFED4B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.24'
+2026-06-01 20:31:55,436 [INFO] DEBUG gpon 4857544354332BB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:55,438 [INFO] DEBUG gpon 4857544354332BB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.91'
+2026-06-01 20:31:55,492 [INFO] DEBUG gpon ALCLB2B69474: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:55,492 [INFO] DEBUG gpon ALCLB2B69474: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.64'
+2026-06-01 20:31:55,732 [INFO] DEBUG gpon 48575443542927B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:55,732 [INFO] DEBUG gpon 48575443542927B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.53'
+2026-06-01 20:31:55,736 [INFO]   Progreso: 100/491 | ok: 95
+2026-06-01 20:31:55,756 [INFO] DEBUG gpon 4857544378DF99B5: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:55,757 [INFO] DEBUG gpon 4857544378DF99B5: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.14'
+2026-06-01 20:31:56,025 [INFO] DEBUG gpon 414C434CB40AF260: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:56,026 [INFO] DEBUG gpon 414C434CB40AF260: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.75'
+2026-06-01 20:31:56,523 [INFO] DEBUG gpon 4857544391C021AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:56,523 [INFO] DEBUG gpon 4857544391C021AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.74'
+2026-06-01 20:31:56,588 [INFO] DEBUG gpon 5445414E20258335: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:56,588 [INFO] DEBUG gpon 5445414E20258335: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.66'
+2026-06-01 20:31:57,017 [INFO] DEBUG gpon 4857544378E560B5: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:57,018 [INFO] DEBUG gpon 48575443C02CFDAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:57,018 [INFO] DEBUG gpon 4857544378E560B5: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.28'
+2026-06-01 20:31:57,019 [INFO] DEBUG gpon 48575443C02CFDAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.91'
+2026-06-01 20:31:57,413 [INFO] DEBUG gpon 48575443542AC7B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:57,413 [INFO] DEBUG gpon 4857544356ECD9B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:57,413 [INFO] DEBUG gpon 48575443542AC7B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.84'
+2026-06-01 20:31:57,413 [INFO] DEBUG gpon 4857544356ECD9B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt=''
+2026-06-01 20:31:57,461 [INFO] DEBUG gpon 48575443951CA5AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:57,462 [INFO] DEBUG gpon 48575443951CA5AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.00'
+2026-06-01 20:31:57,822 [INFO] DEBUG gpon 485754439C302AAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:57,823 [INFO] DEBUG gpon 485754439C302AAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.47'
+2026-06-01 20:31:57,938 [INFO] DEBUG gpon 414C434CFBDA2F8B: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:57,940 [INFO] DEBUG gpon 414C434CFBDA2F8B: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-14.15'
+2026-06-01 20:31:57,957 [INFO] DEBUG gpon 414C434CB26BE1B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:57,958 [INFO] DEBUG gpon 414C434CB26BE1B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.12'
+2026-06-01 20:31:58,349 [INFO] DEBUG gpon 48575443542D21B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:58,351 [INFO] DEBUG gpon 48575443542D21B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.54'
+2026-06-01 20:31:58,429 [INFO] DEBUG gpon 485754439C2C8AAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:58,430 [INFO] DEBUG gpon 485754439C2C8AAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.21'
+2026-06-01 20:31:58,458 [INFO] DEBUG gpon 485754433C76EFA3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:58,459 [INFO] DEBUG gpon 485754433C76EFA3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.57'
+2026-06-01 20:31:58,798 [INFO] DEBUG gpon ALCLB407865F: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:58,799 [INFO] DEBUG gpon ALCLB407865F: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.57'
+2026-06-01 20:31:58,967 [INFO] DEBUG gpon ALCLB4793D69: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:58,969 [INFO] DEBUG gpon ALCLB4793D69: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.97'
+2026-06-01 20:31:59,271 [INFO] DEBUG gpon 485754435E91B0B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:59,272 [INFO] DEBUG gpon 485754435E91B0B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.54'
+2026-06-01 20:31:59,474 [INFO] DEBUG gpon 48575443294549B4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:59,474 [INFO] DEBUG gpon 48575443294549B4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.57'
+2026-06-01 20:31:59,691 [INFO] DEBUG gpon 5445414E19301B63: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:59,692 [INFO] DEBUG gpon 5445414E19301B63: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-14.44'
+2026-06-01 20:31:59,763 [INFO] DEBUG gpon 48575443542B62B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:59,765 [INFO] DEBUG gpon 48575443542B62B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.75'
+2026-06-01 20:31:59,940 [INFO] DEBUG gpon 48575443B5D8499E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:31:59,942 [INFO] DEBUG gpon 48575443B5D8499E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.24'
+2026-06-01 20:32:00,498 [INFO] DEBUG gpon 485754437D4B8CA3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:00,499 [INFO] DEBUG gpon 485754437D4B8CA3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.77'
+2026-06-01 20:32:00,581 [INFO] DEBUG gpon 485754435B5737B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:00,582 [INFO] DEBUG gpon 485754435B5737B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.36'
+2026-06-01 20:32:00,760 [INFO] DEBUG gpon ALCLB4953454: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:00,761 [INFO] DEBUG gpon ALCLB4953454: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.85'
+2026-06-01 20:32:00,958 [INFO] DEBUG gpon 4857544395D9C2B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:00,960 [INFO] DEBUG gpon 485754435424EEB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:00,961 [INFO] DEBUG gpon 4857544395D9C2B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.28'
+2026-06-01 20:32:00,961 [INFO] DEBUG gpon 485754435424EEB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.14'
+2026-06-01 20:32:01,096 [INFO] DEBUG gpon 534D4253005DCCAA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:01,097 [INFO] DEBUG gpon 534D4253005DCCAA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.66'
+2026-06-01 20:32:02,320 [INFO] DEBUG gpon 48575443542AAEB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:02,321 [INFO] DEBUG gpon 48575443542AAEB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.41'
+2026-06-01 20:32:02,328 [INFO] DEBUG gpon 414C434CFBDA30C1: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:02,334 [INFO] DEBUG gpon 414C434CFBDA30C1: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-24.94'
+2026-06-01 20:32:02,353 [INFO] DEBUG gpon ALCLB2610545: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:02,353 [INFO] DEBUG gpon ALCLB2610545: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.51'
+2026-06-01 20:32:02,670 [INFO] DEBUG gpon 48575443F95B6CAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:02,670 [INFO] DEBUG gpon 48575443F95B6CAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.61'
+2026-06-01 20:32:02,744 [INFO] DEBUG gpon 48575443F5AC48B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:02,744 [INFO] DEBUG gpon 48575443F5AC48B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.74'
+2026-06-01 20:32:02,972 [INFO] DEBUG gpon 4857544354245EB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:02,972 [INFO] DEBUG gpon 4857544354245EB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.24'
+2026-06-01 20:32:03,076 [INFO] DEBUG gpon 48575443F951B7AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:03,076 [INFO] DEBUG gpon 48575443F951B7AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.16'
+2026-06-01 20:32:03,303 [INFO] DEBUG gpon 485754439613F6B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:03,304 [INFO] DEBUG gpon 485754439613F6B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.54'
+2026-06-01 20:32:03,391 [INFO] DEBUG gpon 485754435436E2B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:03,391 [INFO] DEBUG gpon 485754435436E2B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-24.43'
+2026-06-01 20:32:03,673 [INFO] DEBUG gpon 4857544378C95CB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:03,674 [INFO] DEBUG gpon 4857544378C95CB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.42'
+2026-06-01 20:32:03,742 [INFO] DEBUG gpon 48575443F330F7AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:03,743 [INFO] DEBUG gpon 48575443F330F7AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.74'
+2026-06-01 20:32:04,003 [INFO] DEBUG gpon 48575443542644B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:04,003 [INFO] DEBUG gpon 48575443542644B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.87'
+2026-06-01 20:32:04,017 [INFO] DEBUG gpon 48575443E53845AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:04,017 [INFO] DEBUG gpon 48575443E53845AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.54'
+2026-06-01 20:32:04,055 [INFO] DEBUG gpon 534D4253001E7732: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:04,055 [INFO] DEBUG gpon 534D4253001E7732: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.40'
+2026-06-01 20:32:04,363 [INFO] DEBUG gpon 5445414E1930135A: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:04,363 [INFO] DEBUG gpon 5445414E1930135A: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.20'
+2026-06-01 20:32:04,373 [INFO] DEBUG gpon 48575443542666B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:04,374 [INFO] DEBUG gpon 48575443542666B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.76'
+2026-06-01 20:32:04,732 [INFO] DEBUG gpon 4857544357A7C6AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:04,732 [INFO] DEBUG gpon 4857544357A7C6AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.70'
+2026-06-01 20:32:04,737 [INFO] DEBUG gpon 485754437BDD88B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:04,738 [INFO] DEBUG gpon 485754437BDD88B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.36'
+2026-06-01 20:32:05,145 [INFO] DEBUG gpon 414C434CFBDA22C7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:05,146 [INFO] DEBUG gpon 414C434CFBDA22C7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.36'
+2026-06-01 20:32:05,440 [INFO] DEBUG gpon 48575443C54B32B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:05,440 [INFO] DEBUG gpon 48575443C54B32B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.83'
+2026-06-01 20:32:05,523 [INFO] DEBUG gpon 48575443628723AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:05,524 [INFO] DEBUG gpon 48575443628723AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.12'
+2026-06-01 20:32:05,769 [INFO] DEBUG gpon 48575443C554B7B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:05,769 [INFO] DEBUG gpon 48575443C554B7B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.30'
+2026-06-01 20:32:05,775 [INFO]   Progreso: 150/491 | ok: 144
+2026-06-01 20:32:05,832 [INFO] DEBUG gpon 534D4253005DDDB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:05,832 [INFO] DEBUG gpon 534D4253005DDDB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.55'
+2026-06-01 20:32:05,951 [INFO] DEBUG gpon 48575443F58E3BB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:05,951 [INFO] DEBUG gpon 48575443F58E3BB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.45'
+2026-06-01 20:32:06,125 [INFO] DEBUG gpon 485754435426D3B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,126 [INFO] DEBUG gpon 485754435426D3B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.78'
+2026-06-01 20:32:06,161 [INFO] DEBUG gpon 48575443985459B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,162 [INFO] DEBUG gpon 48575443985459B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.13'
+2026-06-01 20:32:06,243 [INFO] DEBUG gpon 485754431596B1AB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,243 [INFO] DEBUG gpon 485754431596B1AB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.66'
+2026-06-01 20:32:06,475 [INFO] DEBUG gpon 534D4253001E7792: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,475 [INFO] DEBUG gpon 534D4253001E7792: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.29'
+2026-06-01 20:32:06,507 [INFO] DEBUG gpon 4857544329247AB4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,508 [INFO] DEBUG gpon 4857544329247AB4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.30'
+2026-06-01 20:32:06,542 [INFO] DEBUG gpon 48575443B6880DAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,542 [INFO] DEBUG gpon 48575443B6880DAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.50'
+2026-06-01 20:32:06,777 [INFO] DEBUG gpon 48575443542DFEB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,778 [INFO] DEBUG gpon 48575443542DFEB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-24.31'
+2026-06-01 20:32:06,856 [INFO] DEBUG gpon 5445414E192909E9: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,857 [INFO] DEBUG gpon 5445414E192909E9: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.00'
+2026-06-01 20:32:06,862 [INFO] DEBUG gpon 48575443574E72AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:06,862 [INFO] DEBUG gpon 48575443574E72AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.30'
+2026-06-01 20:32:07,078 [INFO] DEBUG gpon 4857544357B398AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:07,079 [INFO] DEBUG gpon 4857544357B398AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.32'
+2026-06-01 20:32:07,160 [INFO] DEBUG gpon 4857544381AD08B5: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:07,160 [INFO] DEBUG gpon 4857544381AD08B5: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.25'
+2026-06-01 20:32:07,404 [INFO] DEBUG gpon ALCLFBD9F09B: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:07,405 [INFO] DEBUG gpon ALCLFBD9F09B: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.91'
+2026-06-01 20:32:07,486 [INFO] DEBUG gpon 48575443542C20B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:07,487 [INFO] DEBUG gpon 48575443542C20B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.63'
+2026-06-01 20:32:07,842 [INFO] DEBUG gpon ALCLB28000E4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:07,842 [INFO] DEBUG gpon ALCLB28000E4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.74'
+2026-06-01 20:32:08,049 [INFO] DEBUG gpon 48575443A55DACB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:08,050 [INFO] DEBUG gpon 48575443A55DACB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.59'
+2026-06-01 20:32:08,099 [INFO] DEBUG gpon 48575443F602C3AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:08,101 [INFO] DEBUG gpon 48575443F602C3AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.80'
+2026-06-01 20:32:08,175 [INFO] DEBUG gpon ALCLB40AF0E4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:08,175 [INFO] DEBUG gpon ALCLB40AF0E4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.30'
+2026-06-01 20:32:08,755 [INFO] DEBUG gpon 414C434CB4921291: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:08,756 [INFO] DEBUG gpon 414C434CB4075D5C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:08,756 [INFO] DEBUG gpon 414C434CB4921291: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.40'
+2026-06-01 20:32:08,756 [INFO] DEBUG gpon 414C434CB4075D5C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.17'
+2026-06-01 20:32:08,857 [INFO] DEBUG gpon 485754435A342CA3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:08,857 [INFO] DEBUG gpon 485754435A342CA3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:32:09,201 [INFO] DEBUG gpon 48575443C12822AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:09,202 [INFO] DEBUG gpon 48575443C12822AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.38'
+2026-06-01 20:32:09,212 [INFO] DEBUG gpon ALCLB40B04C1: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:09,213 [INFO] DEBUG gpon ALCLB40B04C1: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.86'
+2026-06-01 20:32:09,346 [INFO] DEBUG gpon 48575443C22FD6AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:09,347 [INFO] DEBUG gpon 48575443C22FD6AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.19'
+2026-06-01 20:32:09,808 [INFO] DEBUG gpon 48575443D858B9AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:09,809 [INFO] DEBUG gpon 48575443D858B9AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.54'
+2026-06-01 20:32:09,825 [INFO] DEBUG gpon 534D425300142E04: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:09,825 [INFO] DEBUG gpon 534D425300142E04: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.79'
+2026-06-01 20:32:09,870 [INFO] DEBUG gpon 4857544366FB40AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:09,870 [INFO] DEBUG gpon 4857544366FB40AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.30'
+2026-06-01 20:32:10,334 [INFO] DEBUG gpon 485754437C42A0AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:10,335 [INFO] DEBUG gpon 485754437C42A0AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.42'
+2026-06-01 20:32:10,345 [INFO] DEBUG gpon 485754435E94D4B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:10,346 [INFO] DEBUG gpon 485754435E94D4B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.74'
+2026-06-01 20:32:10,434 [INFO] DEBUG gpon 485754437A2FA0AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:10,435 [INFO] DEBUG gpon 485754437A2FA0AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.29'
+2026-06-01 20:32:11,234 [INFO] DEBUG gpon 485754435427B4B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:11,235 [INFO] DEBUG gpon 485754435427B4B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.11'
+2026-06-01 20:32:11,247 [INFO] DEBUG gpon 485754436165ADB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:11,248 [INFO] DEBUG gpon 485754436165ADB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.32'
+2026-06-01 20:32:11,535 [INFO] DEBUG gpon 48575443C01D42AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:11,536 [INFO] DEBUG gpon 48575443C01D42AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.52'
+2026-06-01 20:32:12,281 [INFO] DEBUG gpon 485754435428E8B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:12,282 [INFO] DEBUG gpon 485754437BE687B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:12,283 [INFO] DEBUG gpon 485754435428E8B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.17'
+2026-06-01 20:32:12,284 [INFO] DEBUG gpon 485754437BE687B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.57'
+2026-06-01 20:32:12,311 [INFO] DEBUG gpon 485754435428F6B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:12,311 [INFO] DEBUG gpon 485754435428F6B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.24'
+2026-06-01 20:32:13,202 [INFO] DEBUG gpon 48575443C532C6B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:13,205 [INFO] DEBUG gpon 48575443EE07C1AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:13,205 [INFO] DEBUG gpon 48575443C532C6B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.72'
+2026-06-01 20:32:13,205 [INFO] DEBUG gpon 48575443EE07C1AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.74'
+2026-06-01 20:32:13,220 [INFO] DEBUG gpon 4857544328F53CB4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:13,220 [INFO] DEBUG gpon 4857544328F53CB4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.51'
+2026-06-01 20:32:13,708 [INFO] DEBUG gpon 48575443F58F32B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:13,709 [INFO] DEBUG gpon 414C434CFBDA2CA7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:13,709 [INFO] DEBUG gpon 48575443F58F32B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.10'
+2026-06-01 20:32:13,709 [INFO] DEBUG gpon 414C434CFBDA2CA7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.14'
+2026-06-01 20:32:14,059 [INFO] DEBUG gpon 485754437BFD24B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:14,060 [INFO] DEBUG gpon 485754437BFD24B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.60'
+2026-06-01 20:32:14,065 [INFO] DEBUG gpon 48575443542341B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:14,066 [INFO] DEBUG gpon 48575443542341B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.05'
+2026-06-01 20:32:14,446 [INFO] DEBUG gpon 485754437BE24EB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:14,447 [INFO] DEBUG gpon 485754437BE24EB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.75'
+2026-06-01 20:32:14,458 [INFO] DEBUG gpon 485754437CB654AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:14,459 [INFO] DEBUG gpon 485754437CB654AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.08'
+2026-06-01 20:32:14,757 [INFO] DEBUG gpon 48575443F3279CAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:14,759 [INFO] DEBUG gpon 48575443F3279CAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.87'
+2026-06-01 20:32:15,359 [INFO] DEBUG gpon 414C434CB2B692FE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:15,360 [INFO] DEBUG gpon 414C434CB2B692FE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.54'
+2026-06-01 20:32:15,659 [INFO] DEBUG gpon 534D42530014361E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:15,659 [INFO] DEBUG gpon 534D42530014361E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.80'
+2026-06-01 20:32:15,686 [INFO] DEBUG gpon 48575443F5A94EB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:15,687 [INFO] DEBUG gpon 48575443F5A94EB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt=''
+2026-06-01 20:32:15,690 [INFO]   Progreso: 200/491 | ok: 193
+2026-06-01 20:32:15,954 [INFO] DEBUG gpon ALCLB2B6695E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:15,955 [INFO] DEBUG gpon ALCLB2B6695E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.39'
+2026-06-01 20:32:16,011 [INFO] DEBUG gpon 48575443A55F2BB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:16,011 [INFO] DEBUG gpon 48575443A55F2BB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.35'
+2026-06-01 20:32:16,069 [INFO] DEBUG gpon 48575443A56E00AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:16,069 [INFO] DEBUG gpon 48575443A56E00AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.96'
+2026-06-01 20:32:16,487 [INFO] DEBUG gpon 48575443F91BF7AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:16,488 [INFO] DEBUG gpon 48575443F91BF7AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt=''
+2026-06-01 20:32:16,732 [INFO] DEBUG gpon 485754437BF28AB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:16,734 [INFO] DEBUG gpon 485754437BF28AB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.10'
+2026-06-01 20:32:17,607 [INFO] DEBUG gpon 534D4253005DEA5E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:17,607 [INFO] DEBUG gpon 534D4253005DEA5E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.36'
+2026-06-01 20:32:32,963 [INFO] DEBUG gpon 48575443DF7F53B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:32,964 [INFO] DEBUG gpon 48575443DF7F53B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.54'
+2026-06-01 20:32:33,056 [INFO] DEBUG gpon 414C434CB495C90C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:33,057 [INFO] DEBUG gpon 414C434CB495C90C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.41'
+2026-06-01 20:32:33,169 [INFO] DEBUG gpon 48575443542BB6B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:33,171 [INFO] DEBUG gpon 48575443542BB6B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.05'
+2026-06-01 20:32:34,160 [INFO] DEBUG gpon 485754436754D4AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:34,161 [INFO] DEBUG gpon 485754436754D4AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.24'
+2026-06-01 20:32:34,355 [INFO] DEBUG gpon 534D4253004A8FAB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:34,356 [INFO] DEBUG gpon 534D4253004A8FAB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.12'
+2026-06-01 20:32:34,541 [INFO] DEBUG gpon 485754437BF8AAB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:34,542 [INFO] DEBUG gpon 485754437BF8AAB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:32:34,795 [INFO] DEBUG gpon ALCLB260E3E8: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:34,796 [INFO] DEBUG gpon ALCLB260E3E8: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.43'
+2026-06-01 20:32:34,870 [INFO] DEBUG gpon 485754439F5B1DA3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:34,870 [INFO] DEBUG gpon 485754439F5B1DA3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.44'
+2026-06-01 20:32:35,140 [INFO] DEBUG gpon 48575443F94C3AAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:35,141 [INFO] DEBUG gpon 48575443F94C3AAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.69'
+2026-06-01 20:32:35,167 [INFO] DEBUG gpon 485754437ECA98AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:35,167 [INFO] DEBUG gpon 485754437ECA98AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.79'
+2026-06-01 20:32:35,403 [INFO] DEBUG gpon 5445414E20257AF7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:35,403 [INFO] DEBUG gpon 5445414E20257AF7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.34'
+2026-06-01 20:32:36,057 [INFO] DEBUG gpon 414C434CB40765B4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:36,057 [INFO] DEBUG gpon 485754438E5F1EB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:36,057 [INFO] DEBUG gpon 414C434CB40765B4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.78'
+2026-06-01 20:32:36,058 [INFO] DEBUG gpon 485754438E5F1EB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.94'
+2026-06-01 20:32:51,290 [INFO] DEBUG gpon 485754437BF5CEB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:51,291 [INFO] DEBUG gpon 485754437BF5CEB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.60'
+2026-06-01 20:32:51,395 [INFO] DEBUG gpon ALCLFBDA2362: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:51,396 [INFO] DEBUG gpon 48575443F94178AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:51,397 [INFO] DEBUG gpon ALCLFBDA2362: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt=''
+2026-06-01 20:32:51,397 [INFO] DEBUG gpon 48575443F94178AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.04'
+2026-06-01 20:32:51,724 [INFO] DEBUG gpon 48575443B58F0DB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:51,724 [INFO] DEBUG gpon 48575443B58F0DB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.19'
+2026-06-01 20:32:51,741 [INFO] DEBUG gpon 48575443F9534BAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:51,742 [INFO] DEBUG gpon 48575443F9534BAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.54'
+2026-06-01 20:32:51,769 [INFO] DEBUG gpon 485754437BDEC7B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:51,769 [INFO] DEBUG gpon 485754437BDEC7B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.22'
+2026-06-01 20:32:52,087 [INFO] DEBUG gpon 414C434CB495516D: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:52,089 [INFO] DEBUG gpon 414C434CB495516D: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.03'
+2026-06-01 20:32:52,126 [INFO] DEBUG gpon 48575443D83D3EAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:52,127 [INFO] DEBUG gpon 48575443D83D3EAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.59'
+2026-06-01 20:32:52,149 [INFO] DEBUG gpon 485754437BE00EB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:52,149 [INFO] DEBUG gpon 485754437BE00EB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.90'
+2026-06-01 20:32:52,421 [INFO] DEBUG gpon 48575443CFD574AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:52,423 [INFO] DEBUG gpon 48575443CFD574AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.01'
+2026-06-01 20:32:52,434 [INFO] DEBUG gpon 48575443817232A3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:52,435 [INFO] DEBUG gpon 48575443817232A3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.79'
+2026-06-01 20:32:52,466 [INFO] DEBUG gpon 4857544363E23AAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:52,467 [INFO] DEBUG gpon 4857544363E23AAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.07'
+2026-06-01 20:32:52,785 [INFO] DEBUG gpon 485754437BE754B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:52,785 [INFO] DEBUG gpon 485754437BE754B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.17'
+2026-06-01 20:32:53,778 [INFO] DEBUG gpon 48575443DF7E28B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:53,778 [INFO] DEBUG gpon 48575443DF7E28B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.99'
+2026-06-01 20:32:53,910 [INFO] DEBUG gpon 485754437BDE41B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:53,912 [INFO] DEBUG gpon 485754437BDE41B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.61'
+2026-06-01 20:32:53,934 [INFO] DEBUG gpon 48575443C157F9AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:53,935 [INFO] DEBUG gpon 48575443C157F9AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.74'
+2026-06-01 20:32:54,502 [INFO] DEBUG gpon 48575443A1C203B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:54,503 [INFO] DEBUG gpon 48575443A1C203B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.50'
+2026-06-01 20:32:54,545 [INFO] DEBUG gpon 485754437BF9C1B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:54,545 [INFO] DEBUG gpon 485754437BF9C1B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.14'
+2026-06-01 20:32:54,808 [INFO] DEBUG gpon 485754437BFCC0B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:54,809 [INFO] DEBUG gpon 485754437BFCC0B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-06-01 20:32:55,219 [INFO] DEBUG gpon 48575443F9DCDEAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:55,222 [INFO] DEBUG gpon 485754431082B8B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:55,222 [INFO] DEBUG gpon 48575443F9DCDEAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.37'
+2026-06-01 20:32:55,222 [INFO] DEBUG gpon 485754431082B8B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.22'
+2026-06-01 20:32:55,322 [INFO] DEBUG gpon 48575443124A37AB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:55,322 [INFO] DEBUG gpon 48575443124A37AB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:32:55,935 [INFO] DEBUG gpon ALCLB4935B5A: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:55,936 [INFO] DEBUG gpon ALCLB4935B5A: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.35'
+2026-06-01 20:32:55,982 [INFO] DEBUG gpon 485754437BFE5FB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:55,982 [INFO] DEBUG gpon 485754437BFE5FB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.52'
+2026-06-01 20:32:55,997 [INFO] DEBUG gpon ALCLB40AEF1E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:55,998 [INFO] DEBUG gpon ALCLB40AEF1E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.92'
+2026-06-01 20:32:56,595 [INFO] DEBUG gpon 48575443DF18F8B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:56,596 [INFO] DEBUG gpon 48575443548D3AB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:56,596 [INFO] DEBUG gpon 48575443DF18F8B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.01'
+2026-06-01 20:32:56,597 [INFO] DEBUG gpon 48575443548D3AB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.06'
+2026-06-01 20:32:56,720 [INFO] DEBUG gpon 485754437BE8BEB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:56,721 [INFO] DEBUG gpon 485754437BE8BEB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.01'
+2026-06-01 20:32:56,961 [INFO] DEBUG gpon 485754437BED0DB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:56,962 [INFO] DEBUG gpon 485754437BED0DB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.67'
+2026-06-01 20:32:57,913 [INFO] DEBUG gpon 414C434CFBDA11FB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:57,913 [INFO] DEBUG gpon 414C434CB4077385: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:57,914 [INFO] DEBUG gpon 414C434CFBDA11FB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.00'
+2026-06-01 20:32:57,915 [INFO] DEBUG gpon 414C434CB4077385: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.87'
+2026-06-01 20:32:57,925 [INFO]   Progreso: 250/491 | ok: 240
+2026-06-01 20:32:58,544 [INFO] DEBUG gpon 485754439223409C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:58,545 [INFO] DEBUG gpon 485754439223409C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.75'
+2026-06-01 20:32:58,651 [INFO] DEBUG gpon 48575443A55BFEB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:58,652 [INFO] DEBUG gpon 48575443A55BFEB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.28'
+2026-06-01 20:32:58,913 [INFO] DEBUG gpon 485754437BEA7DB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:58,915 [INFO] DEBUG gpon 485754437BEA7DB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.32'
+2026-06-01 20:32:59,147 [INFO] DEBUG gpon 485754437BED0DB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:59,148 [INFO] DEBUG gpon 485754437BED0DB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.59'
+2026-06-01 20:32:59,499 [INFO] DEBUG gpon ALCLB415EB18: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:59,499 [INFO] DEBUG gpon ALCLB415EB18: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.21'
+2026-06-01 20:32:59,663 [INFO] DEBUG gpon 48575443EE176EAE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:32:59,664 [INFO] DEBUG gpon 48575443EE176EAE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.55'
+2026-06-01 20:33:00,306 [INFO] DEBUG gpon 414C434CB261E00C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:00,307 [INFO] DEBUG gpon 414C434CB261E00C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.81'
+2026-06-01 20:33:00,345 [INFO] DEBUG gpon 48575443BC5FA8AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:00,346 [INFO] DEBUG gpon 48575443BC5FA8AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.10'
+2026-06-01 20:33:00,378 [INFO] DEBUG gpon ALCLB26BBFDD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:00,379 [INFO] DEBUG gpon ALCLB26BBFDD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.50'
+2026-06-01 20:33:00,807 [INFO] DEBUG gpon 485754437D555AAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:00,808 [INFO] DEBUG gpon 485754437D555AAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.98'
+2026-06-01 20:33:00,823 [INFO] DEBUG gpon 485754437BF223B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:00,825 [INFO] DEBUG gpon 485754437BF223B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.73'
+2026-06-01 20:33:01,868 [INFO] DEBUG gpon 4857544378DB62B5: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:01,870 [INFO] DEBUG gpon 4857544378DB62B5: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.62'
+2026-06-01 20:33:02,150 [INFO] DEBUG gpon 485754435436F8B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:02,152 [INFO] DEBUG gpon 485754435436F8B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.35'
+2026-06-01 20:33:02,228 [INFO] DEBUG gpon 414C434CB2664788: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:02,229 [INFO] DEBUG gpon 414C434CB2664788: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-06-01 20:33:02,296 [INFO] DEBUG gpon 48575443F90F08AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:02,296 [INFO] DEBUG gpon 48575443F90F08AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.50'
+2026-06-01 20:33:02,505 [INFO] DEBUG gpon 48575443A71DB4AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:02,506 [INFO] DEBUG gpon 48575443A71DB4AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.21'
+2026-06-01 20:33:02,672 [INFO] DEBUG gpon ALCLFBE5151D: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:02,673 [INFO] DEBUG gpon ALCLFBE5151D: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.48'
+2026-06-01 20:33:02,742 [INFO] DEBUG gpon 414C434CB43A96DA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:02,742 [INFO] DEBUG gpon 414C434CB43A96DA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.18'
+2026-06-01 20:33:02,892 [INFO] DEBUG gpon 48575443E8D6BB9E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:02,892 [INFO] DEBUG gpon 48575443E8D6BB9E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.75'
+2026-06-01 20:33:03,005 [INFO] DEBUG gpon 485754437BEB91B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:03,006 [INFO] DEBUG gpon 485754437BEB91B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.84'
+2026-06-01 20:33:03,054 [INFO] DEBUG gpon 485754437BECEEB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:03,055 [INFO] DEBUG gpon 485754437BECEEB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.06'
+2026-06-01 20:33:03,319 [INFO] DEBUG gpon 485754437BF46AB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:03,320 [INFO] DEBUG gpon 485754437BF46AB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.18'
+2026-06-01 20:33:03,371 [INFO] DEBUG gpon 48575443B1434FB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:03,372 [INFO] DEBUG gpon 48575443B1434FB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.18'
+2026-06-01 20:33:03,642 [INFO] DEBUG gpon 534D4253002B99B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:03,643 [INFO] DEBUG gpon 534D4253002B99B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.27'
+2026-06-01 20:33:03,698 [INFO] DEBUG gpon 48575443542FFEB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:03,699 [INFO] DEBUG gpon 48575443542FFEB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.32'
+2026-06-01 20:33:03,995 [INFO] DEBUG gpon 4857544385C72C9C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:03,995 [INFO] DEBUG gpon 4857544385C72C9C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.09'
+2026-06-01 20:33:04,018 [INFO] DEBUG gpon 48575443453680AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:04,019 [INFO] DEBUG gpon 48575443453680AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.84'
+2026-06-01 20:33:04,039 [INFO] DEBUG gpon 414C434CB43A96DA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:04,039 [INFO] DEBUG gpon 414C434CB43A96DA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.18'
+2026-06-01 20:33:04,385 [INFO] DEBUG gpon 485754438E61DFB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:04,386 [INFO] DEBUG gpon 485754438E61DFB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.71'
+2026-06-01 20:33:04,756 [INFO] DEBUG gpon 534D4253001431A8: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:04,757 [INFO] DEBUG gpon 534D4253001431A8: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.18'
+2026-06-01 20:33:05,110 [INFO] DEBUG gpon 48575443A55296B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:05,111 [INFO] DEBUG gpon 485754437BFD61B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:05,111 [INFO] DEBUG gpon 48575443984F79B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:05,111 [INFO] DEBUG gpon 48575443A55296B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.08'
+2026-06-01 20:33:05,112 [INFO] DEBUG gpon 485754437BFD61B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.38'
+2026-06-01 20:33:05,112 [INFO] DEBUG gpon 48575443984F79B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:33:05,466 [INFO] DEBUG gpon 485754433630FFB7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:05,467 [INFO] DEBUG gpon 485754433630FFB7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.63'
+2026-06-01 20:33:05,475 [INFO] DEBUG gpon 414C434CFBDA4A56: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:05,477 [INFO] DEBUG gpon 414C434CFBDA4A56: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.37'
+2026-06-01 20:33:05,597 [INFO] DEBUG gpon ALCLB262E294: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:05,598 [INFO] DEBUG gpon ALCLB262E294: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.01'
+2026-06-01 20:33:06,106 [INFO] DEBUG gpon 485754435E94F9B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:06,108 [INFO] DEBUG gpon 485754435E94F9B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.67'
+2026-06-01 20:33:06,125 [INFO] DEBUG gpon 485754437BED45B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:06,125 [INFO] DEBUG gpon 485754437BED45B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.27'
+2026-06-01 20:33:06,372 [INFO] DEBUG gpon 414C434CFBFEAFF6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:06,372 [INFO] DEBUG gpon 414C434CFBFEAFF6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.31'
+2026-06-01 20:33:07,137 [INFO] DEBUG gpon 485754437BDDD4B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:07,139 [INFO] DEBUG gpon 485754437BDDD4B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.74'
+2026-06-01 20:33:07,548 [INFO] DEBUG gpon 4857544395E58EB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:07,549 [INFO] DEBUG gpon 4857544395E58EB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-14.75'
+2026-06-01 20:33:07,569 [INFO] DEBUG gpon 48575443B5D5069E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:07,570 [INFO] DEBUG gpon 48575443B5D5069E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.24'
+2026-06-01 20:33:07,825 [INFO] DEBUG gpon 485754437BDF1AB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:07,826 [INFO] DEBUG gpon 485754437BDF1AB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.66'
+2026-06-01 20:33:08,071 [INFO] DEBUG gpon 485754437BE464B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:08,071 [INFO] DEBUG gpon 485754437BE464B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.70'
+2026-06-01 20:33:08,088 [INFO] DEBUG gpon 485754437BE4BCB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:08,088 [INFO] DEBUG gpon 485754437BE4BCB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.92'
+2026-06-01 20:33:08,290 [INFO] DEBUG gpon 414C434CB261DD26: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:08,291 [INFO] DEBUG gpon 414C434CB261DD26: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.25'
+2026-06-01 20:33:08,830 [INFO] DEBUG gpon 48575443352DA1B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:08,831 [INFO] DEBUG gpon 48575443352DA1B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.29'
+2026-06-01 20:33:09,310 [INFO] DEBUG gpon ALCLB49536BF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:09,311 [INFO] DEBUG gpon ALCLB49536BF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.22'
+2026-06-01 20:33:09,361 [INFO] DEBUG gpon 48575443C13589AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:09,361 [INFO] DEBUG gpon 48575443C13589AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.31'
+2026-06-01 20:33:10,173 [INFO] DEBUG gpon 485754435C33C3B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:10,174 [INFO] DEBUG gpon 485754435C33C3B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.42'
+2026-06-01 20:33:10,177 [INFO] DEBUG gpon 485754435434E8B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:10,181 [INFO] DEBUG gpon 485754435434E8B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.82'
+2026-06-01 20:33:10,182 [INFO]   Progreso: 300/491 | ok: 289
+2026-06-01 20:33:10,330 [INFO] DEBUG gpon 485754436165ADB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:10,330 [INFO] DEBUG gpon 485754436165ADB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.32'
+2026-06-01 20:33:10,989 [INFO] DEBUG gpon 48575443DF736EB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:10,990 [INFO] DEBUG gpon 48575443DF3366B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:10,990 [INFO] DEBUG gpon 48575443DF736EB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.21'
+2026-06-01 20:33:10,990 [INFO] DEBUG gpon 48575443DF3366B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.61'
+2026-06-01 20:33:11,611 [INFO] DEBUG gpon 414C434CB260C4D9: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:11,612 [INFO] DEBUG gpon 414C434CB260C4D9: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:33:11,874 [INFO] DEBUG gpon 5445414E19303FA8: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:11,875 [INFO] DEBUG gpon 5445414E19303FA8: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.82'
+2026-06-01 20:33:12,553 [INFO] DEBUG gpon 485754437BDF8FB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:12,554 [INFO] DEBUG gpon 485754437BDF8FB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.93'
+2026-06-01 20:33:12,700 [INFO] DEBUG gpon 48575443E8C7AA9E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:12,702 [INFO] DEBUG gpon 48575443E8C7AA9E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.10'
+2026-06-01 20:33:12,958 [INFO] DEBUG gpon 485754437BF75EB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:12,959 [INFO] DEBUG gpon 485754437BF75EB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.02'
+2026-06-01 20:33:13,053 [INFO] DEBUG gpon 4857544358F583AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:13,053 [INFO] DEBUG gpon 4857544358F583AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.99'
+2026-06-01 20:33:13,277 [INFO] DEBUG gpon 485754436890E7AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:13,278 [INFO] DEBUG gpon 485754436890E7AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.57'
+2026-06-01 20:33:13,284 [INFO] DEBUG gpon 48575443554B79A3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:13,289 [INFO] DEBUG gpon 48575443554B79A3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.22'
+2026-06-01 20:33:13,375 [INFO] DEBUG gpon 534D425300142B6B: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:13,375 [INFO] DEBUG gpon 534D425300142B6B: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.91'
+2026-06-01 20:33:13,755 [INFO] DEBUG gpon 414C434CFBDA5AD8: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:13,759 [INFO] DEBUG gpon 48575443C01AEEAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:13,760 [INFO] DEBUG gpon 414C434CFBDA5AD8: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.18'
+2026-06-01 20:33:13,763 [INFO] DEBUG gpon 48575443C01AEEAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.98'
+2026-06-01 20:33:13,764 [INFO] DEBUG gpon ALCLB4793D70: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:13,770 [INFO] DEBUG gpon ALCLB4793D70: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.95'
+2026-06-01 20:33:14,093 [INFO] DEBUG gpon 414C434CB262CAA9: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:14,093 [INFO] DEBUG gpon 414C434CB262CAA9: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.35'
+2026-06-01 20:33:14,113 [INFO] DEBUG gpon 48575443F6BE72AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:14,113 [INFO] DEBUG gpon 48575443F6BE72AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.47'
+2026-06-01 20:33:14,148 [INFO] DEBUG gpon 48575443C12D4CAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:14,149 [INFO] DEBUG gpon 48575443C12D4CAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.57'
+2026-06-01 20:33:14,433 [INFO] DEBUG gpon 48575443EE1773AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:14,433 [INFO] DEBUG gpon 48575443EE1773AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.09'
+2026-06-01 20:33:14,764 [INFO] DEBUG gpon 48575443453457AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:14,765 [INFO] DEBUG gpon 48575443453457AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.16'
+2026-06-01 20:33:15,275 [INFO] DEBUG gpon 5445414E193034F7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:15,276 [INFO] DEBUG gpon 5445414E193034F7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.50'
+2026-06-01 20:33:15,309 [INFO] DEBUG gpon ALCLB2A38457: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:15,309 [INFO] DEBUG gpon ALCLB2A38457: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.21'
+2026-06-01 20:33:15,627 [INFO] DEBUG gpon 414C434CB4794813: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:15,627 [INFO] DEBUG gpon 414C434CB4794813: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.23'
+2026-06-01 20:33:15,688 [INFO] DEBUG gpon ALCLB4955318: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:15,689 [INFO] DEBUG gpon ALCLB4955318: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.61'
+2026-06-01 20:33:15,911 [INFO] DEBUG gpon 48575443F938E7AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:15,912 [INFO] DEBUG gpon 48575443F938E7AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.70'
+2026-06-01 20:33:16,070 [INFO] DEBUG gpon ALCLB48F6854: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:16,071 [INFO] DEBUG gpon ALCLB48F6854: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.55'
+2026-06-01 20:33:16,123 [INFO] DEBUG gpon ALCLB261FB2F: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:16,123 [INFO] DEBUG gpon ALCLB261FB2F: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.77'
+2026-06-01 20:33:16,394 [INFO] DEBUG gpon 485754437D45B3AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:16,395 [INFO] DEBUG gpon 485754437D45B3AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.77'
+2026-06-01 20:33:16,579 [INFO] DEBUG gpon 48575443105F57B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:16,580 [INFO] DEBUG gpon 48575443105F57B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.07'
+2026-06-01 20:33:17,067 [INFO] DEBUG gpon 48575443124900AB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:17,068 [INFO] DEBUG gpon 48575443124900AB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.27'
+2026-06-01 20:33:17,341 [INFO] DEBUG gpon ALCLB261F318: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:17,343 [INFO] DEBUG gpon ALCLB261F318: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-14.88'
+2026-06-01 20:33:17,505 [INFO] DEBUG gpon 5445414E19302E5D: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:17,506 [INFO] DEBUG gpon 5445414E19302E5D: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.04'
+2026-06-01 20:33:17,651 [INFO] DEBUG gpon 4857544357B0E7AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:17,651 [INFO] DEBUG gpon 4857544357B0E7AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.92'
+2026-06-01 20:33:17,886 [INFO] DEBUG gpon 48575443594678AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:17,887 [INFO] DEBUG gpon 48575443594678AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.93'
+2026-06-01 20:33:18,109 [INFO] DEBUG gpon ALCLB4952C41: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:18,111 [INFO] DEBUG gpon ALCLB4952C41: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.17'
+2026-06-01 20:33:18,305 [INFO] DEBUG gpon ALCLB4076B90: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:18,305 [INFO] DEBUG gpon ALCLB4076B90: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.50'
+2026-06-01 20:33:18,584 [INFO] DEBUG gpon 4857544362742AAA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:18,585 [INFO] DEBUG gpon 4857544362742AAA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.35'
+2026-06-01 20:33:18,714 [INFO] DEBUG gpon 48575443E0E5E9AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:18,714 [INFO] DEBUG gpon 48575443E0E5E9AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.10'
+2026-06-01 20:33:19,005 [INFO] DEBUG gpon 534D425300142B6B: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:19,006 [INFO] DEBUG gpon 534D425300142B6B: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.91'
+2026-06-01 20:33:19,089 [INFO] DEBUG gpon 48575443DF75EAB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:19,089 [INFO] DEBUG gpon 48575443DF75EAB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.77'
+2026-06-01 20:33:19,512 [INFO] DEBUG gpon 48575443C54844B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:19,512 [INFO] DEBUG gpon 48575443C54844B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.42'
+2026-06-01 20:33:19,618 [INFO] DEBUG gpon 485754438061F4A3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:19,619 [INFO] DEBUG gpon 485754438061F4A3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.91'
+2026-06-01 20:33:19,875 [INFO] DEBUG gpon 48575443A5467DB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:19,877 [INFO] DEBUG gpon 48575443A5467DB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.84'
+2026-06-01 20:33:19,922 [INFO] DEBUG gpon 48575443885606B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:19,923 [INFO] DEBUG gpon 48575443885606B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.75'
+2026-06-01 20:33:20,014 [INFO] DEBUG gpon 485754439C571AAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:20,015 [INFO] DEBUG gpon 485754439C571AAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-25.68'
+2026-06-01 20:33:20,256 [INFO] DEBUG gpon 485754437C1949AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:20,260 [INFO] DEBUG gpon 414C434CB262F6F0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:20,261 [INFO] DEBUG gpon 485754437C1949AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.81'
+2026-06-01 20:33:20,262 [INFO] DEBUG gpon 414C434CB262F6F0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.95'
+2026-06-01 20:33:20,353 [INFO] DEBUG gpon 485754431586A2AB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:20,353 [INFO] DEBUG gpon 485754431586A2AB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.38'
+2026-06-01 20:33:21,401 [INFO] DEBUG gpon 48575443542E11B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:21,402 [INFO] DEBUG gpon 48575443542E11B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.42'
+2026-06-01 20:33:21,405 [INFO]   Progreso: 350/491 | ok: 339
+2026-06-01 20:33:21,541 [INFO] DEBUG gpon 414C434CFBD9D5B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:21,541 [INFO] DEBUG gpon 414C434CFBD9D5B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.94'
+2026-06-01 20:33:22,060 [INFO] DEBUG gpon 48575443F910B2AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:22,061 [INFO] DEBUG gpon 48575443F910B2AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.49'
+2026-06-01 20:33:22,257 [INFO] DEBUG gpon 4857544381E785A3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:22,257 [INFO] DEBUG gpon 4857544381E785A3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.08'
+2026-06-01 20:33:22,462 [INFO] DEBUG gpon ALCLB260F926: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:22,463 [INFO] DEBUG gpon ALCLB260F926: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.59'
+2026-06-01 20:33:22,765 [INFO] DEBUG gpon 414C434CFBDA0DB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:22,766 [INFO] DEBUG gpon 414C434CFBDA0DB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.65'
+2026-06-01 20:33:22,908 [INFO] DEBUG gpon 48575443F7FC9BB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:22,909 [INFO] DEBUG gpon 48575443F7FC9BB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.24'
+2026-06-01 20:33:23,256 [INFO] DEBUG gpon 48575443549EA2B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:23,257 [INFO] DEBUG gpon 48575443549EA2B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-24.82'
+2026-06-01 20:33:23,300 [INFO] DEBUG gpon 48575443B66406AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:23,300 [INFO] DEBUG gpon 48575443B66406AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.75'
+2026-06-01 20:33:23,418 [INFO] DEBUG gpon 48575443A71DA7AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:23,419 [INFO] DEBUG gpon 48575443A71DA7AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.68'
+2026-06-01 20:33:23,779 [INFO] DEBUG gpon 4857544373FD4EB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:23,780 [INFO] DEBUG gpon 4857544373FD4EB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.79'
+2026-06-01 20:33:23,894 [INFO] DEBUG gpon 48575443618164B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:23,894 [INFO] DEBUG gpon 48575443618164B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.25'
+2026-06-01 20:33:24,356 [INFO] DEBUG gpon 534D4253001400A2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:24,357 [INFO] DEBUG gpon 534D4253001400A2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.58'
+2026-06-01 20:33:24,541 [INFO] DEBUG gpon 48575443C04D4FAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:24,542 [INFO] DEBUG gpon 48575443C04D4FAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.80'
+2026-06-01 20:33:24,709 [INFO] DEBUG gpon 48575443F5AD02B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:24,709 [INFO] DEBUG gpon 48575443F5AD02B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.01'
+2026-06-01 20:33:24,788 [INFO] DEBUG gpon 4857544317AD7BAD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:24,789 [INFO] DEBUG gpon 4857544317AD7BAD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.54'
+2026-06-01 20:33:24,853 [INFO] DEBUG gpon ALCLB4795CD3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:24,853 [INFO] DEBUG gpon ALCLB4795CD3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.41'
+2026-06-01 20:33:25,120 [INFO] DEBUG gpon 48575443C161A5AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:25,121 [INFO] DEBUG gpon 48575443C161A5AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.82'
+2026-06-01 20:33:25,159 [INFO] DEBUG gpon 485754435873CBAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:25,160 [INFO] DEBUG gpon 485754435873CBAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.01'
+2026-06-01 20:33:25,457 [INFO] DEBUG gpon 414C434CB4077EFF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:25,458 [INFO] DEBUG gpon 414C434CB4077EFF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.36'
+2026-06-01 20:33:25,470 [INFO] DEBUG gpon 534D42530045739F: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:25,471 [INFO] DEBUG gpon 534D42530045739F: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.55'
+2026-06-01 20:33:25,899 [INFO] DEBUG gpon 48575443616BBAB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:25,901 [INFO] DEBUG gpon 48575443616BBAB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.45'
+2026-06-01 20:33:25,914 [INFO] DEBUG gpon 48575443593287AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:25,916 [INFO] DEBUG gpon 48575443593287AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.97'
+2026-06-01 20:33:26,336 [INFO] DEBUG gpon 4857544363B2909C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:26,337 [INFO] DEBUG gpon 4857544363B2909C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.19'
+2026-06-01 20:33:27,423 [INFO] DEBUG gpon 48575443A56AC3AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:27,424 [INFO] DEBUG gpon 48575443A56AC3AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.67'
+2026-06-01 20:33:27,490 [INFO] DEBUG gpon 414C434CFBDA2D54: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:27,490 [INFO] DEBUG gpon 414C434CFBDA2D54: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-13.94'
+2026-06-01 20:33:27,989 [INFO] DEBUG gpon ALCLB49533EE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:27,990 [INFO] DEBUG gpon ALCLB49533EE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.18'
+2026-06-01 20:33:28,044 [INFO] DEBUG gpon 414C434CB2B690D8: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:28,044 [INFO] DEBUG gpon 414C434CB2B690D8: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.28'
+2026-06-01 20:33:28,232 [INFO] DEBUG gpon ALCLB479869B: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:28,233 [INFO] DEBUG gpon ALCLB479869B: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.80'
+2026-06-01 20:33:28,539 [INFO] DEBUG gpon ALCLFBFEBBF0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:28,539 [INFO] DEBUG gpon ALCLFBFEBBF0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.66'
+2026-06-01 20:33:28,583 [INFO] DEBUG gpon 48575443157ADBAB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:28,584 [INFO] DEBUG gpon 48575443157ADBAB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.17'
+2026-06-01 20:33:28,919 [INFO] DEBUG gpon 48575443353A5BB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:28,920 [INFO] DEBUG gpon 48575443353A5BB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.38'
+2026-06-01 20:33:28,946 [INFO] DEBUG gpon 48575443F6BE48AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:28,947 [INFO] DEBUG gpon 48575443F6BE48AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.32'
+2026-06-01 20:33:29,558 [INFO] DEBUG gpon 48575443F804C2B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:29,558 [INFO] DEBUG gpon 48575443F804C2B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.91'
+2026-06-01 20:33:30,253 [INFO] DEBUG gpon 4857544358728FAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:30,254 [INFO] DEBUG gpon 4857544358728FAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.13'
+2026-06-01 20:33:30,618 [INFO] DEBUG gpon 48575443292818B4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:30,620 [INFO] DEBUG gpon 48575443292818B4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.07'
+2026-06-01 20:33:31,004 [INFO] DEBUG gpon 485754439C58EBAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:31,005 [INFO] DEBUG gpon 485754439C58EBAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.70'
+2026-06-01 20:33:31,108 [INFO] DEBUG gpon 48575443C4A4D7AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:31,109 [INFO] DEBUG gpon 48575443C4A4D7AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.25'
+2026-06-01 20:33:31,123 [INFO] DEBUG gpon 48575443575412AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:31,124 [INFO] DEBUG gpon 48575443575412AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.68'
+2026-06-01 20:33:31,711 [INFO] DEBUG gpon ALCLB47B78CD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:31,712 [INFO] DEBUG gpon ALCLB47B78CD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.28'
+2026-06-01 20:33:32,252 [INFO] DEBUG gpon 48575443D24FBBB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:32,253 [INFO] DEBUG gpon 48575443D24FBBB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.07'
+2026-06-01 20:33:32,457 [INFO] DEBUG gpon 48575443292C7CB4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:32,458 [INFO] DEBUG gpon 48575443292C7CB4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.64'
+2026-06-01 20:33:32,582 [INFO] DEBUG gpon 414C434CFBE530C0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:32,582 [INFO] DEBUG gpon 414C434CFBE530C0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.04'
+2026-06-01 20:33:34,762 [INFO] DEBUG gpon 485754434971BEAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:34,763 [INFO] DEBUG gpon 485754434971BEAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.21'
+2026-06-01 20:33:34,777 [INFO] DEBUG gpon ALCLB47949D6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:34,779 [INFO] DEBUG gpon ALCLB47949D6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.74'
+2026-06-01 20:33:35,912 [INFO] DEBUG gpon 48575443E47956AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:35,916 [INFO] DEBUG gpon 48575443618131B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:35,916 [INFO] DEBUG gpon 48575443E47956AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.31'
+2026-06-01 20:33:35,917 [INFO] DEBUG gpon 48575443618131B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.36'
+2026-06-01 20:33:36,718 [INFO] DEBUG gpon 485754437B3114AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:36,719 [INFO] DEBUG gpon 485754437B3114AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.13'
+2026-06-01 20:33:36,890 [INFO] DEBUG gpon 48575443EE1B90AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:36,891 [INFO] DEBUG gpon 48575443EE1B90AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.87'
+2026-06-01 20:33:37,193 [INFO] DEBUG gpon 4857544378DC84B5: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:37,194 [INFO] DEBUG gpon 4857544378DC84B5: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.21'
+2026-06-01 20:33:38,486 [INFO] DEBUG gpon 534D4253005DE8FA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:38,486 [INFO] DEBUG gpon 534D4253005DE8FA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.36'
+2026-06-01 20:33:38,489 [INFO] DEBUG gpon 48575443156796AB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:38,491 [INFO]   Progreso: 400/491 | ok: 389
+2026-06-01 20:33:38,491 [INFO] DEBUG gpon 48575443156796AB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-25.09'
+2026-06-01 20:33:38,560 [INFO] DEBUG gpon 5445414E19303E87: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:38,560 [INFO] DEBUG gpon 5445414E19303E87: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.83'
+2026-06-01 20:33:39,984 [INFO] DEBUG gpon 4857544368E79EAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:39,986 [INFO] DEBUG gpon 4857544368E79EAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.96'
+2026-06-01 20:33:40,055 [INFO] DEBUG gpon 534D4253001E73B8: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:40,055 [INFO] DEBUG gpon 534D4253001E73B8: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.43'
+2026-06-01 20:33:40,065 [INFO] DEBUG gpon 48575443F95B04AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:40,065 [INFO] DEBUG gpon 48575443F95B04AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-06-01 20:33:40,403 [INFO] DEBUG gpon 48575443592757AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:40,404 [INFO] DEBUG gpon 48575443592757AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt=''
+2026-06-01 20:33:40,421 [INFO] DEBUG gpon 48575443F3279CAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:40,422 [INFO] DEBUG gpon 48575443F3279CAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.87'
+2026-06-01 20:33:40,482 [INFO] DEBUG gpon 48575443B1509AB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:40,483 [INFO] DEBUG gpon 48575443B1509AB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.91'
+2026-06-01 20:33:40,736 [INFO] DEBUG gpon ALCLB47B58EA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:40,737 [INFO] DEBUG gpon 48575443294914B4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:40,737 [INFO] DEBUG gpon ALCLB47B58EA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.35'
+2026-06-01 20:33:40,737 [INFO] DEBUG gpon 48575443294914B4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.28'
+2026-06-01 20:33:40,783 [INFO] DEBUG gpon 48575443591BA0AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:40,784 [INFO] DEBUG gpon 48575443591BA0AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.32'
+2026-06-01 20:33:41,118 [INFO] DEBUG gpon 414C434CB261DCAD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:41,119 [INFO] DEBUG gpon 414C434CB261DCAD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.74'
+2026-06-01 20:33:41,158 [INFO] DEBUG gpon 48575443B5A276B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:41,158 [INFO] DEBUG gpon 48575443B5A276B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.02'
+2026-06-01 20:33:41,231 [INFO] DEBUG gpon ALCLB262CBB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:41,231 [INFO] DEBUG gpon ALCLB262CBB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.86'
+2026-06-01 20:33:41,418 [INFO] DEBUG gpon 48575443812204A3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:41,421 [INFO] DEBUG gpon 48575443812204A3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.94'
+2026-06-01 20:33:42,472 [INFO] DEBUG gpon 48575443A710F0AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:42,473 [INFO] DEBUG gpon 48575443A710F0AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.10'
+2026-06-01 20:33:42,506 [INFO] DEBUG gpon 4857544361E4C2AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:42,507 [INFO] DEBUG gpon 4857544361E4C2AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.29'
+2026-06-01 20:33:42,765 [INFO] DEBUG gpon 485754436270CEAA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:42,766 [INFO] DEBUG gpon 485754436270CEAA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.32'
+2026-06-01 20:33:43,871 [INFO] DEBUG gpon 414C434CB47957D2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:43,872 [INFO] DEBUG gpon 414C434CB47957D2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.31'
+2026-06-01 20:33:43,951 [INFO] DEBUG gpon 485754435E9A6DB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:43,951 [INFO] DEBUG gpon 485754435E9A6DB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.27'
+2026-06-01 20:33:44,032 [INFO] DEBUG gpon 485754438E65F3B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:44,032 [INFO] DEBUG gpon 485754438E65F3B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-26.19'
+2026-06-01 20:33:44,650 [INFO] DEBUG gpon 48575443291846B4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:44,652 [INFO] DEBUG gpon 48575443291846B4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.27'
+2026-06-01 20:33:44,666 [INFO] DEBUG gpon 48575443983F07B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:44,666 [INFO] DEBUG gpon 48575443983F07B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.74'
+2026-06-01 20:33:45,679 [INFO] DEBUG gpon 48575443F6643AAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:45,680 [INFO] DEBUG gpon 48575443F6643AAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.53'
+2026-06-01 20:33:45,898 [INFO] DEBUG gpon 48575443542840B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:45,899 [INFO] DEBUG gpon 48575443542840B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.86'
+2026-06-01 20:33:46,941 [INFO] DEBUG gpon 48575443F6053FAE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:46,942 [INFO] DEBUG gpon 48575443F6053FAE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:33:47,129 [INFO] DEBUG gpon 414C434CFBE52D70: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:47,131 [INFO] DEBUG gpon 414C434CFBE52D70: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.49'
+2026-06-01 20:33:47,823 [INFO] DEBUG gpon 414C434CB40B0692: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:33:47,823 [INFO] DEBUG gpon 414C434CB40B0692: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.87'
+2026-06-01 20:34:03,173 [INFO] DEBUG gpon 48575443D1AD54AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:03,174 [INFO] DEBUG gpon 48575443D1AD54AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.93'
+2026-06-01 20:34:03,304 [INFO] DEBUG gpon 48575443F816CBB2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:03,305 [INFO] DEBUG gpon 48575443F816CBB2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.67'
+2026-06-01 20:34:03,414 [INFO] DEBUG gpon 485754436240F2AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:03,415 [INFO] DEBUG gpon 485754436240F2AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.54'
+2026-06-01 20:34:03,703 [INFO] DEBUG gpon 48575443D24294B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:03,704 [INFO] DEBUG gpon 48575443D24294B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.76'
+2026-06-01 20:34:03,904 [INFO] DEBUG gpon 48575443F5AD37B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:03,904 [INFO] DEBUG gpon 48575443F5AD37B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.49'
+2026-06-01 20:34:04,017 [INFO] DEBUG gpon 414C434CB4077FE5: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:04,017 [INFO] DEBUG gpon 414C434CB4077FE5: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.37'
+2026-06-01 20:34:04,193 [INFO] DEBUG gpon 534D425300456D73: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:04,194 [INFO] DEBUG gpon 534D425300456D73: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.08'
+2026-06-01 20:34:04,372 [INFO] DEBUG gpon 414C434CB40B1392: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:04,372 [INFO] DEBUG gpon 414C434CB40B1392: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.37'
+2026-06-01 20:34:04,535 [INFO] DEBUG gpon 414C434CB2B69346: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:04,536 [INFO] DEBUG gpon 414C434CB2B69346: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.87'
+2026-06-01 20:34:04,724 [INFO] DEBUG gpon 48575443616B23B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:04,725 [INFO] DEBUG gpon 48575443616B23B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.57'
+2026-06-01 20:34:05,553 [INFO] DEBUG gpon 48575443C1EF89B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:05,553 [INFO] DEBUG gpon 48575443C1EF89B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.55'
+2026-06-01 20:34:05,757 [INFO] DEBUG gpon 48575443A71401AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:05,758 [INFO] DEBUG gpon 48575443A71401AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.44'
+2026-06-01 20:34:06,154 [INFO] DEBUG gpon 534D425300142B06: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:06,155 [INFO] DEBUG gpon 534D425300142B06: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.91'
+2026-06-01 20:34:06,282 [INFO] DEBUG gpon 48575443549D07B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:06,284 [INFO] DEBUG gpon 48575443549D07B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.63'
+2026-06-01 20:34:06,469 [INFO] DEBUG gpon 48575443157DECAB: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:06,469 [INFO] DEBUG gpon 48575443157DECAB: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.60'
+2026-06-01 20:34:06,533 [INFO] DEBUG gpon 4857544395C6A5B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:06,534 [INFO] DEBUG gpon 4857544395C6A5B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.43'
+2026-06-01 20:34:06,671 [INFO] DEBUG gpon 485754436182D8B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:06,672 [INFO] DEBUG gpon 485754436182D8B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.93'
+2026-06-01 20:34:06,928 [INFO] DEBUG gpon 48575443A1CAD8B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:06,929 [INFO] DEBUG gpon 48575443A1CAD8B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-14.66'
+2026-06-01 20:34:07,000 [INFO] DEBUG gpon 414C434CFBFEBF24: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:07,000 [INFO] DEBUG gpon 414C434CFBFEBF24: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.30'
+2026-06-01 20:34:07,355 [INFO] DEBUG gpon 4857544368DB63AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:07,356 [INFO] DEBUG gpon 4857544368DB63AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.07'
+2026-06-01 20:34:07,467 [INFO] DEBUG gpon 48575443E48520AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:07,468 [INFO] DEBUG gpon 48575443E48520AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.66'
+2026-06-01 20:34:07,692 [INFO] DEBUG gpon 485754437BF434B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:07,694 [INFO] DEBUG gpon 485754437BF434B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.00'
+2026-06-01 20:34:07,701 [INFO]   Progreso: 450/491 | ok: 437
+2026-06-01 20:34:07,706 [INFO] DEBUG gpon 5445414E1930417F: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:07,707 [INFO] DEBUG gpon 5445414E1930417F: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.79'
+2026-06-01 20:34:07,796 [INFO] DEBUG gpon 48575443A71733AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:07,796 [INFO] DEBUG gpon 48575443A71733AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.77'
+2026-06-01 20:34:08,017 [INFO] DEBUG gpon 48575443984DA3B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,018 [INFO] DEBUG gpon 48575443984DA3B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.89'
+2026-06-01 20:34:08,124 [INFO] DEBUG gpon 4857544310764BB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,124 [INFO] DEBUG gpon 4857544310764BB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.36'
+2026-06-01 20:34:08,153 [INFO] DEBUG gpon 48575443F4B733AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,153 [INFO] DEBUG gpon 48575443F4B733AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-14.05'
+2026-06-01 20:34:08,365 [INFO] DEBUG gpon 48575443F9416AAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,366 [INFO] DEBUG gpon 48575443F9416AAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.06'
+2026-06-01 20:34:08,458 [INFO] DEBUG gpon 48575443369D91B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,460 [INFO] DEBUG gpon 48575443369D91B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.27'
+2026-06-01 20:34:08,505 [INFO] DEBUG gpon 534D425300263136: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,506 [INFO] DEBUG gpon 534D425300263136: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.28'
+2026-06-01 20:34:08,730 [INFO] DEBUG gpon 414C434CB261FE78: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,732 [INFO] DEBUG gpon 414C434CB261FE78: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.65'
+2026-06-01 20:34:08,822 [INFO] DEBUG gpon 414C434CFBDA512C: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,822 [INFO] DEBUG gpon 414C434CFBDA512C: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.44'
+2026-06-01 20:34:08,827 [INFO] DEBUG gpon 414C434CB260F6E3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:08,828 [INFO] DEBUG gpon 414C434CB260F6E3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.31'
+2026-06-01 20:34:09,115 [INFO] DEBUG gpon 4857544357B2DEAF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:09,116 [INFO] DEBUG gpon 4857544357B2DEAF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.61'
+2026-06-01 20:34:09,187 [INFO] DEBUG gpon 485754438E6300B6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:09,188 [INFO] DEBUG gpon 485754438E6300B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.33'
+2026-06-01 20:34:09,205 [INFO] DEBUG gpon 48575443885A2BB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:09,205 [INFO] DEBUG gpon 48575443885A2BB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.39'
+2026-06-01 20:34:09,402 [INFO] DEBUG gpon ALCLB4934FE4: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:09,402 [INFO] DEBUG gpon ALCLB4934FE4: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.59'
+2026-06-01 20:34:09,540 [INFO] DEBUG gpon 48575443071312AD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:09,540 [INFO] DEBUG gpon 48575443071312AD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.01'
+2026-06-01 20:34:09,570 [INFO] DEBUG gpon 48575443CAEF2BB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:09,570 [INFO] DEBUG gpon 48575443CAEF2BB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.86'
+2026-06-01 20:34:09,753 [INFO] DEBUG gpon 534D4253005D745E: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:09,754 [INFO] DEBUG gpon 534D4253005D745E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.48'
+2026-06-01 20:34:09,870 [INFO] DEBUG gpon 48575443628234AA: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:09,870 [INFO] DEBUG gpon 48575443628234AA: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:34:10,064 [INFO] DEBUG gpon 485754438E631FB6: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:10,065 [INFO] DEBUG gpon 485754438E631FB6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.46'
+2026-06-01 20:34:10,162 [INFO] DEBUG gpon 4857544373EBCAB0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:10,162 [INFO] DEBUG gpon 4857544373EBCAB0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.70'
+2026-06-01 20:34:10,405 [INFO] DEBUG gpon 5445414E20255BEE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:10,406 [INFO] DEBUG gpon 5445414E20255BEE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.59'
+2026-06-01 20:34:10,868 [INFO] DEBUG gpon 48575443542660B7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:10,877 [INFO] DEBUG gpon 48575443542660B7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.48'
+2026-06-01 20:34:11,469 [INFO] DEBUG gpon 534D4253004A8595: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:11,471 [INFO] DEBUG gpon 534D4253004A8595: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.14'
+2026-06-01 20:34:11,605 [INFO] DEBUG gpon 48575443107A4FB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:11,605 [INFO] DEBUG gpon 48575443107A4FB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-23.28'
+2026-06-01 20:34:11,958 [INFO] DEBUG gpon ALCLB47B67E7: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:11,959 [INFO] DEBUG gpon ALCLB47B67E7: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.83'
+2026-06-01 20:34:12,796 [INFO] DEBUG gpon 4857544301ABECAD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:12,797 [INFO] DEBUG gpon 4857544301ABECAD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.38'
+2026-06-01 20:34:12,938 [INFO] DEBUG gpon 48575443A54B31B2: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:12,939 [INFO] DEBUG gpon 48575443A54B31B2: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-18.12'
+2026-06-01 20:34:13,100 [INFO] DEBUG gpon 414C434CFBE52E90: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:13,100 [INFO] DEBUG gpon 414C434CFBE52E90: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-22.29'
+2026-06-01 20:34:13,251 [INFO] DEBUG gpon 48575443B67B6AAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:13,252 [INFO] DEBUG gpon 48575443B67B6AAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.45'
+2026-06-01 20:34:13,952 [INFO] DEBUG gpon 48575443F67495AF: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:13,953 [INFO] DEBUG gpon 48575443F67495AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.12'
+2026-06-01 20:34:14,254 [INFO] DEBUG gpon 485754431EFCF0AD: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:14,254 [INFO] DEBUG gpon 485754431EFCF0AD: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.82'
+2026-06-01 20:34:14,311 [INFO] DEBUG gpon ALCLB47B761F: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:14,312 [INFO] DEBUG gpon ALCLB47B761F: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-15.76'
+2026-06-01 20:34:14,363 [INFO] DEBUG gpon 48575443B67D07AC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:14,363 [INFO] DEBUG gpon 48575443B67D07AC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.35'
+2026-06-01 20:34:14,661 [INFO] DEBUG gpon 4857544373D9C6B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:14,662 [INFO] DEBUG gpon 4857544373D9C6B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-16.48'
+2026-06-01 20:34:14,675 [INFO] DEBUG gpon 485754435EA842B3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:14,676 [INFO] DEBUG gpon 485754435EA842B3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt=''
+2026-06-01 20:34:14,769 [INFO] DEBUG gpon 48575443C5505CB3: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:14,769 [INFO] DEBUG gpon 48575443C5505CB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-20.60'
+2026-06-01 20:34:15,019 [INFO] DEBUG gpon 4857544373EC19B0: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:15,020 [INFO] DEBUG gpon 4857544373EC19B0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-19.17'
+2026-06-01 20:34:15,030 [INFO] DEBUG gpon 48575443F5F3B3AE: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:15,030 [INFO] DEBUG gpon 48575443F5F3B3AE: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.36'
+2026-06-01 20:34:15,118 [INFO] DEBUG gpon 4857544349729DAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:15,119 [INFO] DEBUG gpon 4857544349729DAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-21.80'
+2026-06-01 20:34:15,352 [INFO] DEBUG gpon 4857544349835BAC: status=200, keys=['error', 'data', 'message']
+2026-06-01 20:34:15,354 [INFO] DEBUG gpon 4857544349835BAC: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='-17.19'
+2026-06-01 20:34:15,360 [INFO]   Progreso: 491/491 | ok: 477
+2026-06-01 20:34:15,372 [INFO] Fase masiva: 0 ok | 0 no-data | 0 error | 1 sin-ONT | total 491
+2026-06-01 20:34:15,385 [INFO] Filtrados (tau_rxOnt problemático): 6
+2026-06-01 20:34:15,387 [INFO]     NaN: 5
+2026-06-01 20:34:15,387 [INFO]     Sin ONT: 1
+2026-06-01 20:34:15,388 [INFO] Generando Resumen_por_Tecnico...
+2026-06-01 20:34:15,405 [INFO]   Técnicos en resumen: 9
+2026-06-01 20:34:15,680 [INFO] Generando Excels por supervisor...
+2026-06-01 20:34:15,700 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (9 técnicos, 0 a verificar)
+2026-06-01 20:34:15,700 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\universo_20260601_203415
+2026-06-01 20:34:15,700 [INFO] ==================================================
+2026-06-01 20:34:15,702 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_universo_20260601_203415.xlsx
+2026-06-01 20:34:15,702 [INFO]   Total:          491 filas
+2026-06-01 20:34:15,702 [INFO]   Sin_Senal_ONT:  6 filas (sin detalle — ver tau_problematicas.py)
+2026-06-01 20:34:15,702 [INFO]   Resumen:        9 técnicos
+2026-06-01 20:34:15,703 [INFO] NOTA: Para detalle de estado ONT (DEGRADED/INTERRUPTED) corré tau_problematicas.py
+2026-06-01 20:34:15,703 [INFO] Proceso finalizado

@@ -1,0 +1,36 @@
+2026-05-20 22:02:52,665 [INFO] ============================================================
+2026-05-20 22:02:52,665 [INFO] Notificación de desfasados — inicio
+2026-05-20 22:02:52,665 [INFO] Datos dir: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-20 22:02:52,665 [INFO] ============================================================
+2026-05-20 22:02:52,668 [INFO] Último análisis encontrado: final_con_tau_v3_20260520_220246.xlsx
+2026-05-20 22:02:52,682 [INFO] Contactos cargados: 11 técnicos
+2026-05-20 22:02:52,724 [INFO] Hoja 'TAU_Detalle': 1 filas
+2026-05-20 22:02:52,726 [INFO] Imputables (DEGRADED + INTERRUPTED): 1
+2026-05-20 22:02:52,802 [INFO] Casos ML (ALTO, últimos 7 días): 249
+2026-05-20 22:02:52,805 [INFO] Casos ML limitados al top 20 por probabilidad
+2026-05-20 22:02:52,807 [INFO] Fusión de casos:
+2026-05-20 22:02:52,809 [INFO]   Solo TAU:    1
+2026-05-20 22:02:52,809 [INFO]   Solo ML:     20
+2026-05-20 22:02:52,809 [INFO]   TAU + ML:    0
+2026-05-20 22:02:52,809 [INFO] Total casos a procesar: 21
+2026-05-20 22:02:52,816 [INFO] Casos nuevos: 15  |  Persistentes: 6
+2026-05-20 22:02:52,816 [INFO] Lógica: se notifican TODOS los casos activos hasta resolución
+2026-05-20 22:02:52,816 [INFO] [EXCLUIDAS] 0 ONTs filtradas de notificaciones
+2026-05-20 22:02:52,816 [INFO] [MVP] Notificaciones limitadas a: ['FEDERICO GRAMAJO']
+2026-05-20 22:02:52,825 [INFO] 
+==================================================
+2026-05-20 22:02:52,825 [INFO] Supervisor: FEDERICO GRAMAJO  (7 casos: 1 nuevos, 6 persistentes)
+2026-05-20 22:02:52,886 [INFO]   → whatsapp_FEDERICO_GRAMAJO_20260520_220252.xlsx  (6 técnicos)
+2026-05-20 22:02:52,913 [INFO]   Adjuntando informe ejecutivo: informe_FEDERICO_GRAMAJO.xlsx
+2026-05-20 22:02:52,927 [INFO]   → mail_FEDERICO_GRAMAJO_20260520_220252.eml  (con 3 adjunto(s)) → FGramajo@teco.com.ar (cc: HJAcuna@teco.com.ar)
+2026-05-20 22:02:52,929 [INFO] Historial actualizado: 30 casos notificados acumulados
+2026-05-20 22:02:52,929 [INFO] 
+============================================================
+2026-05-20 22:02:52,929 [INFO] Notificaciones generadas en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\notificaciones
+2026-05-20 22:02:52,929 [INFO]   FEDERICO GRAMAJO: 6 técnicos OK / 7 casos → whatsapp_FEDERICO_GRAMAJO_20260520_220252.xlsx
+2026-05-20 22:02:52,929 [INFO]   Casos marcados como notificados: 7
+2026-05-20 22:02:52,931 [INFO] 
+2026-05-20 22:02:52,932 [INFO] PRÓXIMOS PASOS:
+2026-05-20 22:02:52,932 [INFO]   1. Correr enviar_mails.py para enviar los .eml generados
+2026-05-20 22:02:52,932 [INFO]   2. Los .eml están en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\notificaciones
+2026-05-20 22:02:52,932 [INFO] ============================================================

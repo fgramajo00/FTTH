@@ -1,0 +1,36 @@
+12:54:15 | INFO    | ════════════════════════════════════════════════════════════
+12:54:15 | INFO    | PERFILADOR DE TÉCNICOS v1.0
+12:54:15 | INFO    | Corrida: 2026-05-29T12:54:15
+12:54:15 | INFO    | ════════════════════════════════════════════════════════════
+12:54:15 | INFO    | Modo MVP — supervisor: FEDERICO GRAMAJO
+12:54:15 | INFO    | ✅ Tablas del perfilador verificadas
+12:54:15 | INFO    | ── Cargando datos ──
+12:54:15 | INFO    |    Excluidas 5 OTs por ont_excluidas
+12:54:15 | INFO    | ✅ Datos: 2555 OTs, 5867 lecturas TAU, 2490 seriales
+12:54:15 | INFO    | ── Calculando checkpoints por OT ──
+12:54:21 | INFO    | ✅ Detalle OT: 2548 OTs con checkpoints
+12:54:21 | INFO    | ── Detectando alertas tempranas ──
+12:54:21 | INFO    |    Sin alertas tempranas
+12:54:21 | INFO    | ── Analizando infraestructura ──
+12:54:21 | INFO    |    Sin alertas de infraestructura
+12:54:21 | INFO    | ── Detectando clientes en ciclo ──
+12:54:22 | INFO    |    Sin clientes en ciclo
+12:54:22 | INFO    | ── Calculando perfil por técnico ──
+12:54:24 | INFO    | ✅ Perfil: 12 técnicos procesados
+12:54:24 | INFO    | ── Guardando en DB ──
+12:54:24 | INFO    |    ✅ perfil_tecnicos: 12 filas → DB
+12:54:25 | INFO    |    ✅ perfil_detalle_ot: 2548 filas → DB
+12:54:25 | INFO    | ── Exportando ──
+12:54:25 | INFO    | ✅ JSON exportado: C:\Dx_pipeline\datos\perfilador\perfil_20260529.json
+12:54:25 | INFO    | ✅ Excel exportado: C:\Dx_pipeline\datos\perfilador\perfil_20260529.xlsx
+12:54:25 | INFO    | ════════════════════════════════════════════════════════════
+12:54:25 | INFO    | RESUMEN
+12:54:25 | INFO    |   Técnicos:         12
+12:54:25 | INFO    |   OTs detalladas:   2548
+12:54:25 | INFO    |   Alertas tempra:   0
+12:54:25 | INFO    |   Infra (ports):    0
+12:54:25 | INFO    |   Clientes ciclo:   0
+12:54:25 | INFO    |   JSON: C:\Dx_pipeline\datos\perfilador\perfil_20260529.json
+12:54:25 | INFO    |   Excel: C:\Dx_pipeline\datos\perfilador\perfil_20260529.xlsx
+12:54:25 | INFO    | ════════════════════════════════════════════════════════════
+12:54:25 | INFO    | ✅ Perfilador completado

@@ -1,0 +1,50 @@
+2026-05-18 00:16:33,261 [INFO] =======================================================
+2026-05-18 00:16:33,261 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-18 00:16:33,261 [INFO] =======================================================
+2026-05-18 00:16:33,261 [INFO] Script dir: C:\Dx_pipeline
+2026-05-18 00:16:33,261 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-18 00:16:33,262 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-18 00:16:33,262 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-18 00:16:33,450 [INFO] Total filas: 2
+2026-05-18 00:16:33,459 [INFO] ==================================================
+2026-05-18 00:16:33,459 [INFO] Configuración activa:
+2026-05-18 00:16:33,459 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-18 00:16:33,460 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-18 00:16:33,460 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-18 00:16:33,460 [INFO]   WA modo:  PRUEBA
+2026-05-18 00:16:33,460 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-18 00:16:33,461 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-18 00:16:33,461 [INFO] ==================================================
+2026-05-18 00:16:33,466 [INFO] TAU  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 1/2 filas
+2026-05-18 00:16:33,467 [INFO] Cache de localización: 0 ONTs conocidas
+2026-05-18 00:16:33,471 [INFO] Delta: 1 nuevas + 0 en cache = 1 total
+2026-05-18 00:16:33,471 [INFO] Sin token válido en cache — relogueando...
+2026-05-18 00:16:33,471 [INFO] Abriendo Edge para capturar token...
+2026-05-18 00:17:10,820 [INFO] Login detectado
+2026-05-18 00:17:15,822 [INFO] Estrategia 1: captura via CDP Network...
+2026-05-18 00:17:20,009 [INFO] Token capturado via CDP Network logs
+2026-05-18 00:17:20,009 [INFO] Token capturado (454 chars, expira en 20.0h  (legajo=u178516))
+2026-05-18 00:17:20,012 [INFO] Token cacheado en C:\Dx_pipeline\tau_token.txt
+2026-05-18 00:17:25,585 [INFO] Fase LOCALIZAR: 1 ONTs (LastMetricsByOnt)
+2026-05-18 00:17:26,600 [INFO] Fase LOCALIZAR: 1/1 localizadas con OLT
+2026-05-18 00:17:26,609 [INFO] Cache actualizado: 1 ONTs
+2026-05-18 00:17:26,630 [INFO] Fase ESTADO: consultando metricsGrid en 1 puerto(s)...
+2026-05-18 00:17:30,082 [INFO] Fase ESTADO completada. Distribución:
+2026-05-18 00:17:30,082 [INFO]     OK: 1
+2026-05-18 00:17:30,099 [INFO] Fase RESCATE: 0 candidatas — nada que rescatar
+2026-05-18 00:17:30,106 [INFO] Filtradas (DEGRADED + INTERRUPTED): 0 de 1
+2026-05-18 00:17:30,115 [INFO] Generando Resumen_por_Tecnico...
+2026-05-18 00:17:30,198 [INFO]   Técnicos en resumen: 1
+2026-05-18 00:17:30,246 [INFO] Generando Excels por supervisor...
+2026-05-18 00:17:30,280 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (1 técnicos, 0 a verificar)
+2026-05-18 00:17:30,280 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\analisis_v3_20260518_001730
+2026-05-18 00:17:30,384 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-18 00:17:30,384 [INFO]   1 informes ejecutivos en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260518_001730
+2026-05-18 00:17:30,386 [INFO] =======================================================
+2026-05-18 00:17:30,386 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_v3_20260518_001730.xlsx
+2026-05-18 00:17:30,387 [INFO]   Total:          1 filas
+2026-05-18 00:17:30,387 [INFO]   Estado del servicio (TODAS las OTs):
+2026-05-18 00:17:30,388 [INFO]     OK: 1
+2026-05-18 00:17:30,389 [INFO]   Sin_Senal_ONT (DEGRADED+INTERRUPTED): 0 filas
+2026-05-18 00:17:30,389 [INFO]   Cache loc:      1 ONTs
+2026-05-18 00:17:30,389 [INFO] Proceso finalizado v3

@@ -1,0 +1,25 @@
+2026-05-18 00:10:01,113 [INFO] ============================================================
+2026-05-18 00:10:01,113 [INFO] generar_informe — TAU + ML
+2026-05-18 00:10:01,113 [INFO] ============================================================
+2026-05-18 00:10:01,120 [INFO] Leyendo TAU: final_con_tau_v3_20260518_000741.xlsx
+2026-05-18 00:10:01,148 [INFO]   Resumen: 7 técnicos | OTs TAU imputables: 0
+2026-05-18 00:10:01,148 [INFO] 
+Generando informe: CLAUDIO MACIEL MEDINA
+2026-05-18 00:10:01,519 [INFO]   ML ALTO limitado al top 20
+2026-05-18 00:10:01,519 [INFO]   Predicciones ML ALTO para CLAUDIO MACIEL MEDINA: 20
+2026-05-18 00:10:01,750 [INFO]   → informe_CLAUDIO_MACIEL_MEDINA.xlsx
+2026-05-18 00:10:01,750 [INFO] 
+Generando informe: FEDERICO GRAMAJO
+2026-05-18 00:10:01,869 [INFO]   ML ALTO limitado al top 20
+2026-05-18 00:10:01,871 [INFO]   Predicciones ML ALTO para FEDERICO GRAMAJO: 20
+2026-05-18 00:10:02,093 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-18 00:10:02,093 [INFO] 
+Generando informe: LUCAS EZEQUIEL FEMENIAS
+2026-05-18 00:10:02,183 [INFO]   ML ALTO limitado al top 20
+2026-05-18 00:10:02,183 [INFO]   Predicciones ML ALTO para LUCAS EZEQUIEL FEMENIAS: 20
+2026-05-18 00:10:02,555 [INFO]   → informe_LUCAS_EZEQUIEL_FEMENIAS.xlsx
+2026-05-18 00:10:02,555 [INFO] 
+============================================================
+2026-05-18 00:10:02,557 [INFO] Informes generados: 3
+2026-05-18 00:10:02,557 [INFO] Carpeta: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260518_001001
+2026-05-18 00:10:02,559 [INFO] ============================================================

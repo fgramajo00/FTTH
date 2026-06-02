@@ -1,0 +1,44 @@
+2026-05-19 13:53:43,338 [INFO] =======================================================
+2026-05-19 13:53:43,338 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-19 13:53:43,339 [INFO] Región Tucumán | 19/05/2026 13:53
+2026-05-19 13:53:43,340 [INFO] =======================================================
+2026-05-19 13:53:43,345 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-19 13:53:43,346 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-19 13:53:43,346 [INFO] Etapas a correr: [5, 6]
+2026-05-19 13:53:43,346 [INFO] Corrida ID: 20260519_135343
+2026-05-19 13:53:43,346 [INFO] 
+=======================================================
+2026-05-19 13:53:43,347 [INFO] ETAPA 5 — ALERTAS
+2026-05-19 13:53:43,347 [INFO] =======================================================
+2026-05-19 13:53:43,437 [INFO]   7 alertas generadas
+2026-05-19 13:53:43,439 [INFO]     ⚠ [infraestructura] OLT BUAR01: 22 de 22 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-19 13:53:43,439 [INFO]     ⚠ [infraestructura] OLT YERN01: 9 de 9 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-19 13:53:43,439 [INFO]     ⚠ [infraestructura] OLT VLU701: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-19 13:53:43,439 [INFO]     ℹ [cliente] Cliente DNI 70234451: 13 OTs en 60 días — problema estructural, no del técnico
+2026-05-19 13:53:43,439 [INFO]     ℹ [cliente] Cliente DNI 67542808: 8 OTs en 60 días — problema estructural, no del técnico
+2026-05-19 13:53:43,440 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-19 13:53:43,440 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 62 vs 153 semana anterior (-59%)
+2026-05-19 13:53:43,443 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-19 13:53:43,443 [INFO] 
+=======================================================
+2026-05-19 13:53:43,443 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-19 13:53:43,443 [INFO] =======================================================
+2026-05-19 13:53:43,444 [INFO]   Generando informes por supervisor...
+2026-05-19 13:53:43,445 [INFO]   Corriendo: generar_informe.py 
+2026-05-19 13:53:46,188 [INFO]   Generando mails por supervisor...
+2026-05-19 13:53:46,189 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-19 13:53:48,073 [INFO]   Enviando mails a supervisores...
+2026-05-19 13:53:48,074 [INFO]   Corriendo: enviar_mails.py 
+2026-05-19 13:54:00,087 [INFO]   Enviando resumen gerencial...
+2026-05-19 13:54:00,091 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-19 13:54:02,703 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-19 13:54:02,706 [INFO]   Consultando técnicos con casos activos...
+2026-05-19 13:54:03,189 [INFO]   1 técnicos con casos activos
+2026-05-19 13:54:04,952 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AZqQhnBWeFR5SyzaGCZ-sbN"}}
+2026-05-19 13:54:04,956 [INFO]   WhatsApp: 0 enviados | 1 errores | 0 sin contacto
+2026-05-19 13:54:04,958 [INFO]   ✅ Etapa 6 OK (22s)
+2026-05-19 13:54:04,958 [INFO] 
+=======================================================
+2026-05-19 13:54:04,958 [INFO] Pipeline finalizado: 0.4 minutos
+2026-05-19 13:54:04,958 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260519_135343.log
+2026-05-19 13:54:04,959 [INFO] =======================================================

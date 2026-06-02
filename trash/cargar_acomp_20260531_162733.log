@@ -1,0 +1,19 @@
+2026-05-31 16:27:33,944 [INFO] ============================================================
+2026-05-31 16:27:33,944 [INFO] Carga de acompañamientos — Pipeline FTTH Tucumán
+2026-05-31 16:27:33,945 [INFO] ============================================================
+2026-05-31 16:27:33,945 [INFO]   Config cargado desde: C:\Dx_db\config.json
+2026-05-31 16:27:33,947 [INFO] Leyendo: Registro de Acompañamiento Técnico FTTH.xlsx
+2026-05-31 16:27:34,328 [INFO]   5 respuestas encontradas
+2026-05-31 16:27:34,329 [INFO]   Columnas: ['Id', 'Hora de inicio', 'Hora de finalización', 'Correo electrónico', 'Nombre', 'Supervisor que registra:', 'Tecnico acompañado:', 'Fecha del acompañamiento:\xa0', 'Tipo de intervencion:\xa0', '¿La intervención tiene OT asociada?\n', 'Número/s de OT o codcaso (separados por coma si son varios)', 'Serial de la ONT', '¿Qué aspectos se trabajaron?', 'Observación adicional (opcional', 'Evaluación del técnico en la intervención']
+2026-05-31 16:27:34,335 [INFO]   Columnas mapeadas por nombre: 15
+2026-05-31 16:27:34,339 [INFO]   [TEST] 2026-05-24 | OPCIÓN 1 | acompañamiento | cal=3 | áreas=["Armado de conectores / pulido"]
+2026-05-31 16:27:34,340 [INFO]   [TEST] 2026-05-30 | MAXIMILIANO ALBORNOZ | acompañamiento | cal=4 | áreas=["Tendido de fibra / radio de curvatura"]
+2026-05-31 16:27:34,340 [INFO]   [TEST] 2026-05-30 | SEBASTIAN IBAÑEZ | capacitacion | cal=3 | áreas=["Armado de conectores / pulido"]
+2026-05-31 16:27:34,341 [INFO] ============================================================
+2026-05-31 16:27:34,341 [INFO] [MODO TEST — nada se escribió a la DB]
+2026-05-31 16:27:34,341 [INFO]   Nuevas:     3
+2026-05-31 16:27:34,341 [INFO]   Duplicadas: 2
+2026-05-31 16:27:34,342 [INFO]   Inválidas:  0
+2026-05-31 16:27:34,342 [INFO]   Errores:    0
+2026-05-31 16:27:34,342 [INFO] ============================================================
+2026-05-31 16:27:34,342 [INFO] ✅ Test OK — datos válidos, listos para cargar sin --test

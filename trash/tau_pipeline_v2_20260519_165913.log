@@ -1,0 +1,85 @@
+2026-05-19 16:59:13,086 [INFO] =======================================================
+2026-05-19 16:59:13,086 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-19 16:59:13,086 [INFO] =======================================================
+2026-05-19 16:59:13,087 [INFO] Script dir: C:\Dx_pipeline
+2026-05-19 16:59:13,087 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-19 16:59:13,087 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-19 16:59:13,089 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-19 16:59:13,781 [INFO] Total filas: 1849
+2026-05-19 16:59:13,785 [INFO] ==================================================
+2026-05-19 16:59:13,786 [INFO] Configuración activa:
+2026-05-19 16:59:13,786 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-19 16:59:13,786 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-19 16:59:13,786 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-19 16:59:13,787 [INFO]   WA modo:  PRUEBA
+2026-05-19 16:59:13,787 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-19 16:59:13,787 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-19 16:59:13,787 [INFO] ==================================================
+2026-05-19 16:59:13,791 [INFO] TAU  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 407/1849 filas
+2026-05-19 16:59:13,803 [INFO] ONTs excluidas: 2 filtradas (4 en lista) — quedan 405
+2026-05-19 16:59:13,808 [INFO] Cache de localización: 475 ONTs conocidas
+2026-05-19 16:59:13,810 [INFO] Delta: 16 nuevas + 389 en cache = 405 total
+2026-05-19 16:59:13,812 [INFO] Token en cache: expira en 15.2h  (legajo=u178516)
+2026-05-19 16:59:13,812 [INFO] Fase LOCALIZAR: 16 ONTs (LastMetricsByOnt)
+2026-05-19 16:59:23,141 [INFO] Fase LOCALIZAR: 0/16 localizadas con OLT
+2026-05-19 16:59:23,152 [INFO] Cache actualizado: 475 ONTs
+2026-05-19 16:59:23,271 [INFO] Fase ESTADO: consultando metricsGrid en 359 puerto(s)...
+2026-05-19 17:00:11,877 [INFO]   [20/359] puertos consultados
+2026-05-19 17:01:30,307 [INFO]   [40/359] puertos consultados
+2026-05-19 17:02:30,018 [INFO]   [60/359] puertos consultados
+2026-05-19 17:03:33,077 [INFO]   [80/359] puertos consultados
+2026-05-19 17:04:31,976 [INFO]   [100/359] puertos consultados
+2026-05-19 17:05:36,205 [INFO]   [120/359] puertos consultados
+2026-05-19 17:06:44,736 [INFO]   [140/359] puertos consultados
+2026-05-19 17:07:58,754 [INFO]   [160/359] puertos consultados
+2026-05-19 17:09:08,612 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-19 17:09:59,070 [INFO]   [180/359] puertos consultados
+2026-05-19 17:10:29,387 [WARNING] metricsGrid vacío para ARTTVLU0OLI005/11/11
+2026-05-19 17:10:45,770 [INFO]   [200/359] puertos consultados
+2026-05-19 17:11:34,520 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-19 17:12:09,301 [INFO]   [220/359] puertos consultados
+2026-05-19 17:12:35,689 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-19 17:13:35,829 [INFO]   [240/359] puertos consultados
+2026-05-19 17:14:33,466 [INFO]   [260/359] puertos consultados
+2026-05-19 17:15:40,476 [INFO]   [280/359] puertos consultados
+2026-05-19 17:16:48,698 [INFO]   [300/359] puertos consultados
+2026-05-19 17:17:52,290 [INFO]   [320/359] puertos consultados
+2026-05-19 17:19:02,768 [INFO]   [340/359] puertos consultados
+2026-05-19 17:20:02,194 [INFO] Fase ESTADO completada. Distribución:
+2026-05-19 17:20:02,198 [INFO]     OK: 378
+2026-05-19 17:20:02,199 [INFO]     DESCONOCIDO: 17
+2026-05-19 17:20:02,199 [INFO]     UNKNOW: 5
+2026-05-19 17:20:02,199 [INFO]     REDUCED_ROBUSTNESS: 4
+2026-05-19 17:20:02,199 [INFO]     SWITCHED_OFF: 1
+2026-05-19 17:20:02,318 [INFO] Fase RESCATE: 14 ONTs en cache de inalcanzables (skip)
+2026-05-19 17:20:02,319 [INFO] Fase RESCATE: 6 ONTs → gpon/values (timeout=5s, max_retry=1)
+2026-05-19 17:20:07,545 [ERROR] ONT 4857544356D867B7 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-19 17:20:13,011 [ERROR] ONT 48575443542A8EB7 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-19 17:20:18,477 [ERROR] ONT 4857544356BB4AB7 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-19 17:20:23,933 [ERROR] ONT 48575443542A41B7 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-19 17:20:29,401 [ERROR] ONT 48575443542C33B7 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-19 17:20:34,909 [ERROR] ONT 48575443542927B7 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-19 17:20:35,221 [INFO]   6 ONTs agregadas a cache de inalcanzables (no se reintentarán por 7 días)
+2026-05-19 17:20:35,265 [INFO] Fase RESCATE completada: 0 reclasificadas de 6
+2026-05-19 17:20:35,266 [INFO]   UNKNOW: 5
+2026-05-19 17:20:35,267 [INFO]   DESCONOCIDO: 1
+2026-05-19 17:20:35,285 [INFO] Filtradas (DEGRADED + INTERRUPTED): 0 de 405
+2026-05-19 17:20:35,336 [INFO] Generando Resumen_por_Tecnico...
+2026-05-19 17:20:35,455 [INFO]   Técnicos en resumen: 10
+2026-05-19 17:20:36,043 [INFO] Generando Excels por supervisor...
+2026-05-19 17:20:36,068 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (10 técnicos, 0 a verificar)
+2026-05-19 17:20:36,069 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\analisis_v3_20260519_172035
+2026-05-19 17:20:36,239 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-19 17:20:36,239 [INFO]   1 informes ejecutivos en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260519_172035
+2026-05-19 17:20:36,242 [INFO] =======================================================
+2026-05-19 17:20:36,243 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_v3_20260519_172035.xlsx
+2026-05-19 17:20:36,243 [INFO]   Total:          405 filas
+2026-05-19 17:20:36,243 [INFO]   Estado del servicio (TODAS las OTs):
+2026-05-19 17:20:36,244 [INFO]     OK: 378
+2026-05-19 17:20:36,245 [INFO]     REDUCED_ROBUSTNESS: 4
+2026-05-19 17:20:36,245 [INFO]     SWITCHED_OFF: 1
+2026-05-19 17:20:36,245 [INFO]     UNKNOW: 5
+2026-05-19 17:20:36,246 [INFO]     DESCONOCIDO: 17
+2026-05-19 17:20:36,246 [INFO]   Sin_Senal_ONT (DEGRADED+INTERRUPTED): 0 filas
+2026-05-19 17:20:36,247 [INFO]   Cache loc:      475 ONTs
+2026-05-19 17:20:36,247 [INFO] Proceso finalizado v3

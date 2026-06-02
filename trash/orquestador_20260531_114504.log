@@ -1,0 +1,39 @@
+2026-05-31 11:45:04,277 [INFO] =======================================================
+2026-05-31 11:45:04,277 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-31 11:45:04,277 [INFO] Región Tucumán | 31/05/2026 11:45
+2026-05-31 11:45:04,278 [INFO] =======================================================
+2026-05-31 11:45:04,284 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-31 11:45:04,284 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-31 11:45:04,284 [INFO] Etapas a correr: [1, 2, 3, 4, 5, 6]
+2026-05-31 11:45:04,285 [INFO] Corrida ID: 20260531_114504
+2026-05-31 11:45:04,285 [INFO] 
+=======================================================
+2026-05-31 11:45:04,285 [INFO] ETAPA 1 — INSUMOS
+2026-05-31 11:45:04,285 [INFO] =======================================================
+2026-05-31 11:45:04,289 [INFO]   Corriendo: descargar_insumos.py 
+2026-05-31 11:49:32,155 [INFO]   Corriendo: procesar_unificado.py 
+2026-05-31 11:58:29,546 [INFO]   ✅ Etapa 1 OK (805s)
+2026-05-31 11:58:29,551 [INFO] 
+=======================================================
+2026-05-31 11:58:29,552 [INFO] ETAPA 2 — SALESFORCE
+2026-05-31 11:58:29,552 [INFO] =======================================================
+2026-05-31 11:58:34,817 [INFO]   Edge abierto → https://telecomcrm.lightning.force.com
+2026-05-31 11:58:34,819 [INFO]   Edge abierto → logueate a Salesforce
+2026-05-31 11:58:35,703 [INFO]   Esperando login Salesforce (detección automática)...
+2026-05-31 11:59:15,348 [INFO]   ✅ Login Salesforce detectado
+2026-05-31 11:59:17,378 [INFO]   Corriendo: completar_seriales_sf.py 
+2026-05-31 12:00:18,237 [INFO]   Edge cerrado
+2026-05-31 12:00:18,257 [INFO]   ✅ Etapa 2 OK (109s)
+2026-05-31 12:00:18,258 [INFO] 
+=======================================================
+2026-05-31 12:00:18,258 [INFO] ETAPA 3 — BASE DE DATOS
+2026-05-31 12:00:18,259 [INFO] =======================================================
+2026-05-31 12:00:18,263 [INFO]   Corriendo: db_loader.py 
+2026-05-31 12:00:19,312 [ERROR]   db_loader.py terminó con código 1
+2026-05-31 12:00:19,314 [ERROR]   ❌ Etapa 3 FALLÓ — abortando
+2026-05-31 12:00:19,314 [ERROR] ❌ Pipeline abortado en Etapa 3
+2026-05-31 12:00:19,315 [INFO] 
+=======================================================
+2026-05-31 12:00:19,315 [INFO] Pipeline finalizado: 15.3 minutos
+2026-05-31 12:00:19,316 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260531_114504.log
+2026-05-31 12:00:19,316 [INFO] =======================================================

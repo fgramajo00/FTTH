@@ -1,0 +1,55 @@
+2026-05-18 00:15:25,654 [INFO] =======================================================
+2026-05-18 00:15:25,655 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-18 00:15:25,655 [INFO] Región Tucumán | 18/05/2026 00:15
+2026-05-18 00:15:25,655 [INFO] =======================================================
+2026-05-18 00:15:25,659 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-18 00:15:25,660 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-18 00:15:25,660 [INFO] Etapas a correr: [4, 5, 6]
+2026-05-18 00:15:25,660 [INFO] Corrida ID: 20260518_001525
+2026-05-18 00:15:25,661 [INFO] 
+=======================================================
+2026-05-18 00:15:25,661 [INFO] ETAPA 4 — TAU
+2026-05-18 00:15:25,661 [INFO] =======================================================
+2026-05-18 00:15:30,866 [INFO]   Edge abierto → https://tau-bff.telecom.com.ar
+2026-05-18 00:15:30,866 [INFO]   Edge abierto → logueate a TAU (escaneá el QR)
+2026-05-18 00:15:30,866 [INFO]   Esperando 60 segundos para el login...
+2026-05-18 00:16:30,868 [INFO]   Continuando — tau_problematicas_v3 capturará el token
+2026-05-18 00:16:30,871 [INFO]   Corriendo: tau_problematicas_v3.py 
+2026-05-18 00:17:30,818 [INFO]   Edge cerrado
+2026-05-18 00:17:30,818 [INFO]   Corriendo: db_loader.py --solo-tau
+2026-05-18 00:17:33,851 [INFO]   ✅ Etapa 4 OK (128s)
+2026-05-18 00:17:33,851 [INFO] 
+=======================================================
+2026-05-18 00:17:33,852 [INFO] ETAPA 5 — ALERTAS
+2026-05-18 00:17:33,852 [INFO] =======================================================
+2026-05-18 00:17:33,939 [INFO]   7 alertas generadas
+2026-05-18 00:17:33,940 [INFO]     ⚠ [infraestructura] OLT BUAR01: 19 de 19 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 00:17:33,940 [INFO]     ⚠ [infraestructura] OLT YERN01: 6 de 6 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 00:17:33,940 [INFO]     ⚠ [infraestructura] OLT MUS801: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 00:17:33,940 [INFO]     ℹ [cliente] Cliente DNI 70234451: 12 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 00:17:33,941 [INFO]     ℹ [cliente] Cliente DNI 67542808: 8 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 00:17:33,941 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 00:17:33,941 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 45 vs 326 semana anterior (-86%)
+2026-05-18 00:17:33,944 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-18 00:17:33,944 [INFO] 
+=======================================================
+2026-05-18 00:17:33,944 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-18 00:17:33,944 [INFO] =======================================================
+2026-05-18 00:17:33,946 [INFO]   Generando informes por supervisor...
+2026-05-18 00:17:33,948 [INFO]   Corriendo: generar_informe.py 
+2026-05-18 00:17:35,820 [INFO]   Generando mails por supervisor...
+2026-05-18 00:17:35,822 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-18 00:17:37,234 [ERROR]   notificar_desfasados.py terminó con código 1
+2026-05-18 00:17:37,234 [INFO]   Enviando mails a supervisores...
+2026-05-18 00:17:37,235 [INFO]   Corriendo: enviar_mails.py 
+2026-05-18 00:17:37,451 [INFO]   Enviando resumen gerencial...
+2026-05-18 00:17:37,453 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-18 00:17:45,258 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-18 00:17:45,259 [INFO]   Consultando técnicos con casos activos...
+2026-05-18 00:17:45,569 [INFO]   Sin casos activos para notificar
+2026-05-18 00:17:45,570 [WARNING]   ⚠ Etapa 6 con errores: ['notificar_desfasados.py']
+2026-05-18 00:17:45,571 [INFO] 
+=======================================================
+2026-05-18 00:17:45,571 [INFO] Pipeline finalizado: 2.3 minutos
+2026-05-18 00:17:45,572 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260518_001525.log
+2026-05-18 00:17:45,572 [INFO] =======================================================

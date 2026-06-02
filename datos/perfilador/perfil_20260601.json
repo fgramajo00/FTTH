@@ -1,0 +1,335 @@
+{
+  "corrida": "2026-06-01T20:34:18",
+  "supervisor": "FEDERICO GRAMAJO",
+  "fecha_generacion": "2026-06-01",
+  "resumen": {
+    "total_tecnicos": 12,
+    "total_ots_analizadas": 2581,
+    "alertas_tempranas_alto": 1,
+    "alertas_tempranas_medio": 0,
+    "ports_infraestructura": 0,
+    "clientes_en_ciclo": 0
+  },
+  "tecnicos": [
+    {
+      "tecnico": "ADRIAN JUAREZ,61LTD002",
+      "ots_totales": 329,
+      "curva_salud": {
+        "dia_1": 0.95,
+        "dia_7": 1.0,
+        "dia_14": 1.0,
+        "dia_21": 1.0,
+        "dia_30": 0.9677
+      },
+      "tasa_falla": {
+        "30d": 0.0435,
+        "60d": 0.0263,
+        "90d": 0.03
+      },
+      "delta_tasa_30d": 0.0172,
+      "aceleracion": 0.0122,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "AMADO HORACIO SILVA,61COD004",
+      "ots_totales": 1,
+      "curva_salud": {
+        "dia_1": NaN,
+        "dia_7": NaN,
+        "dia_14": NaN,
+        "dia_21": 1.0,
+        "dia_30": 1.0
+      },
+      "tasa_falla": {
+        "30d": NaN,
+        "60d": 0.0,
+        "90d": 0.0
+      },
+      "delta_tasa_30d": NaN,
+      "aceleracion": NaN,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "EDGARDO NICOLAS RAMIREZ,61LTD022",
+      "ots_totales": 285,
+      "curva_salud": {
+        "dia_1": 0.9,
+        "dia_7": 0.9394,
+        "dia_14": 0.9333,
+        "dia_21": 1.0,
+        "dia_30": 1.0
+      },
+      "tasa_falla": {
+        "30d": 0.25,
+        "60d": 0.0548,
+        "90d": 0.043
+      },
+      "delta_tasa_30d": 0.1952,
+      "aceleracion": -0.0029,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "EDUARDO NICOLAS GARCIA,61LTD028",
+      "ots_totales": 303,
+      "curva_salud": {
+        "dia_1": 0.9474,
+        "dia_7": 1.0,
+        "dia_14": 1.0,
+        "dia_21": 1.0,
+        "dia_30": 0.9545
+      },
+      "tasa_falla": {
+        "30d": 0.1429,
+        "60d": 0.0429,
+        "90d": 0.0341
+      },
+      "delta_tasa_30d": 0.1,
+      "aceleracion": -0.0012,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 1,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "GONZALO DANIEL MEDINA,61LTD016",
+      "ots_totales": 17,
+      "curva_salud": {
+        "dia_1": 1.0,
+        "dia_7": 0.5,
+        "dia_14": NaN,
+        "dia_21": 0.0,
+        "dia_30": NaN
+      },
+      "tasa_falla": {
+        "30d": 0.2,
+        "60d": 0.1667,
+        "90d": 0.1667
+      },
+      "delta_tasa_30d": 0.0333,
+      "aceleracion": -0.0167,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "HECTOR LUCIANO BASUALDO,61LTD041",
+      "ots_totales": 325,
+      "curva_salud": {
+        "dia_1": 1.0,
+        "dia_7": 0.9375,
+        "dia_14": 0.9118,
+        "dia_21": 0.9189,
+        "dia_30": 0.931
+      },
+      "tasa_falla": {
+        "30d": 0.3,
+        "60d": 0.1236,
+        "90d": 0.1019
+      },
+      "delta_tasa_30d": 0.1764,
+      "aceleracion": -0.004,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "JOSE DAVID EL GANDUR,61LTD036",
+      "ots_totales": 175,
+      "curva_salud": {
+        "dia_1": NaN,
+        "dia_7": 1.0,
+        "dia_14": 1.0,
+        "dia_21": 1.0,
+        "dia_30": 1.0
+      },
+      "tasa_falla": {
+        "30d": NaN,
+        "60d": 0.0,
+        "90d": 0.0
+      },
+      "delta_tasa_30d": NaN,
+      "aceleracion": NaN,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "LUIS DANIEL PALMERI,61LTD026",
+      "ots_totales": 178,
+      "curva_salud": {
+        "dia_1": 1.0,
+        "dia_7": 1.0,
+        "dia_14": 1.0,
+        "dia_21": NaN,
+        "dia_30": 0.9286
+      },
+      "tasa_falla": {
+        "30d": 0.0,
+        "60d": 0.0357,
+        "90d": 0.0444
+      },
+      "delta_tasa_30d": -0.0357,
+      "aceleracion": -0.0045,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "MARIO PAOLO VERA,61LTD030",
+      "ots_totales": 229,
+      "curva_salud": {
+        "dia_1": 1.0,
+        "dia_7": 0.0,
+        "dia_14": 1.0,
+        "dia_21": 0.9677,
+        "dia_30": 1.0
+      },
+      "tasa_falla": {
+        "30d": 0.15,
+        "60d": 0.0577,
+        "90d": 0.0353
+      },
+      "delta_tasa_30d": 0.0923,
+      "aceleracion": -0.0032,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "MAURO EXEQUIEL FALCON,61LTD042",
+      "ots_totales": 150,
+      "curva_salud": {
+        "dia_1": NaN,
+        "dia_7": NaN,
+        "dia_14": NaN,
+        "dia_21": 1.0,
+        "dia_30": 1.0
+      },
+      "tasa_falla": {
+        "30d": NaN,
+        "60d": 0.0,
+        "90d": 0.0
+      },
+      "delta_tasa_30d": NaN,
+      "aceleracion": NaN,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "SEBASTIAN JOSE IBANEZ,61LTD034",
+      "ots_totales": 189,
+      "curva_salud": {
+        "dia_1": NaN,
+        "dia_7": NaN,
+        "dia_14": 0.9333,
+        "dia_21": 1.0,
+        "dia_30": 1.0
+      },
+      "tasa_falla": {
+        "30d": 1.0,
+        "60d": 0.0625,
+        "90d": 0.0256
+      },
+      "delta_tasa_30d": 0.9375,
+      "aceleracion": NaN,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    },
+    {
+      "tecnico": "WALTER MAXIMILIANO ALBORNOZ,61LTD035",
+      "ots_totales": 400,
+      "curva_salud": {
+        "dia_1": 0.9286,
+        "dia_7": 0.975,
+        "dia_14": 0.9512,
+        "dia_21": 0.973,
+        "dia_30": 1.0
+      },
+      "tasa_falla": {
+        "30d": 0.125,
+        "60d": 0.0505,
+        "90d": 0.0382
+      },
+      "delta_tasa_30d": 0.0745,
+      "aceleracion": -0.002,
+      "desglose_tipo": {
+        "services": null,
+        "instalacion": null,
+        "reparacion": null
+      },
+      "onts_riesgo_alto": 0,
+      "onts_riesgo_medio": 0
+    }
+  ],
+  "alertas_tempranas": [
+    {
+      "serial_number": "534D4253001E7792",
+      "codcaso": "461702844",
+      "tecnico": "EDUARDO NICOLAS GARCIA,61LTD028",
+      "fecha_cierre": "2026-05-13 19:18:52",
+      "dias_desde_cierre": 19,
+      "rx_ont_actual": -30.0,
+      "rx_ont_anterior": -24.56,
+      "estado_actual": "REDUCED_ROBUSTNESS",
+      "riesgo": "alto",
+      "motivo_riesgo": "rx_vs_paf_cayendo",
+      "pendiente_rx": -5.44,
+      "olt": null,
+      "slot": NaN,
+      "port": NaN
+    }
+  ],
+  "alertas_infraestructura": [],
+  "clientes_ciclo": []
+}

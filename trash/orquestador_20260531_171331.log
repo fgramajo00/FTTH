@@ -1,0 +1,65 @@
+2026-05-31 17:13:31,067 [INFO] =======================================================
+2026-05-31 17:13:31,067 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-31 17:13:31,067 [INFO] Región Tucumán | 31/05/2026 17:13
+2026-05-31 17:13:31,067 [INFO] =======================================================
+2026-05-31 17:13:31,071 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-31 17:13:31,072 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-31 17:13:31,072 [INFO] Etapas a correr: [4, 5, 6]
+2026-05-31 17:13:31,072 [INFO] Corrida ID: 20260531_171331
+2026-05-31 17:13:31,072 [INFO] 
+=======================================================
+2026-05-31 17:13:31,072 [INFO] ETAPA 4 — TAU
+2026-05-31 17:13:31,072 [INFO] =======================================================
+2026-05-31 17:13:31,073 [INFO]   tau_problematicas_v3.py maneja el login de TAU internamente.
+2026-05-31 17:13:31,073 [INFO]   Escaneá el QR cuando Edge se abra solo.
+2026-05-31 17:13:31,074 [INFO]   Corriendo: tau_problematicas_v3.py 
+2026-05-31 17:37:41,921 [INFO]   Cargando lecturas TAU a pipeline.db...
+2026-05-31 17:37:41,933 [INFO]   Corriendo: db_loader.py --solo-tau
+2026-05-31 17:37:45,027 [INFO]   Corriendo perfilador_tecnicos.py...
+2026-05-31 17:37:45,028 [INFO]   Corriendo: perfilador_tecnicos.py 
+2026-05-31 17:37:59,081 [INFO]   ✅ Perfilador completado
+2026-05-31 17:37:59,082 [INFO]   Midiendo impacto de intervenciones...
+2026-05-31 17:37:59,083 [INFO]   Corriendo: medir_impacto.py 
+2026-05-31 17:37:59,317 [INFO]   ✅ Impacto de intervenciones evaluado
+2026-05-31 17:37:59,325 [INFO]   ✅ Etapa 4 OK (1468s)
+2026-05-31 17:37:59,326 [INFO] 
+=======================================================
+2026-05-31 17:37:59,327 [INFO] ETAPA 5 — ALERTAS
+2026-05-31 17:37:59,327 [INFO] =======================================================
+2026-05-31 17:37:59,479 [INFO]   5 alertas generadas
+2026-05-31 17:37:59,481 [INFO]     ⚠ [infraestructura] OLT MUS401: 4 de 5 ONTs INTERRUPTED (80%) — posible problema de infraestructura
+2026-05-31 17:37:59,482 [INFO]     ℹ [cliente] Cliente DNI 70234451: 13 OTs en 60 días — problema estructural, no del técnico
+2026-05-31 17:37:59,482 [INFO]     ℹ [cliente] Cliente DNI 67542808: 7 OTs en 60 días — problema estructural, no del técnico
+2026-05-31 17:37:59,485 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-31 17:37:59,486 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 9 vs 29 semana anterior (-69%)
+2026-05-31 17:37:59,492 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-31 17:37:59,493 [INFO] 
+=======================================================
+2026-05-31 17:37:59,493 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-31 17:37:59,494 [INFO] =======================================================
+2026-05-31 17:37:59,496 [INFO]   Generando informes por supervisor...
+2026-05-31 17:37:59,498 [INFO]   Corriendo: generar_informe.py 
+2026-05-31 17:38:02,772 [INFO]   Generando mails por supervisor...
+2026-05-31 17:38:02,773 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-31 17:38:04,275 [INFO]   ⏭  Envío de mails DESACTIVADO — abrir los .eml manualmente
+2026-05-31 17:38:04,275 [INFO]       Carpeta: datos/notificaciones/
+2026-05-31 17:38:04,275 [INFO]   Generando análisis de calidad (Agente Claude)...
+2026-05-31 17:38:04,276 [INFO]   Corriendo: agente_claude.py 
+2026-05-31 17:38:04,871 [INFO]   ✅ Análisis de calidad generado
+2026-05-31 17:38:04,871 [INFO]   Enviando resumen gerencial...
+2026-05-31 17:38:04,872 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-31 17:38:05,232 [ERROR]   enviar_resumen_gerencial.py terminó con código 1
+2026-05-31 17:38:05,232 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-31 17:38:05,235 [INFO]   Consultando técnicos con casos activos...
+2026-05-31 17:38:05,496 [INFO]   4 técnicos con casos activos
+2026-05-31 17:38:06,546 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"A7LBryQbLlLCZ1ekIfwvF4l"}}
+2026-05-31 17:38:07,099 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AoAOWYSlGEyNWCi7TgAqjYZ"}}
+2026-05-31 17:38:07,689 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"A8ZdhCapb6vM5xNOQIhn1KI"}}
+2026-05-31 17:38:08,239 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"Ayn78CckzsoMf4typFdUhTa"}}
+2026-05-31 17:38:08,241 [INFO]   WhatsApp: 0 enviados | 4 errores | 0 sin contacto
+2026-05-31 17:38:08,243 [WARNING]   ⚠ Etapa 6 con errores: ['enviar_resumen_gerencial.py']
+2026-05-31 17:38:08,243 [INFO] 
+=======================================================
+2026-05-31 17:38:08,243 [INFO] Pipeline finalizado: 24.6 minutos
+2026-05-31 17:38:08,244 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260531_171331.log
+2026-05-31 17:38:08,244 [INFO] =======================================================

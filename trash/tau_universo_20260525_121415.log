@@ -1,0 +1,44 @@
+2026-05-25 12:14:15,398 [INFO] Script dir: C:\Dx_pipeline
+2026-05-25 12:14:15,398 [INFO] CWD actual: C:\Dx_pipeline
+2026-05-25 12:14:15,398 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-25 12:14:15,400 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-25 12:14:15,667 [INFO] Total filas: 10 | Lotes de 50
+2026-05-25 12:14:15,672 [INFO] ==================================================
+2026-05-25 12:14:15,672 [INFO] Configuración activa:
+2026-05-25 12:14:15,677 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-25 12:14:15,678 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-25 12:14:15,678 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-25 12:14:15,679 [INFO]   WA modo:  PRUEBA
+2026-05-25 12:14:15,680 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-25 12:14:15,681 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-25 12:14:15,681 [INFO] ==================================================
+2026-05-25 12:14:15,686 [INFO] TAU_UNIVERSO  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 10/10 filas
+2026-05-25 12:14:15,733 [INFO] ONTs excluidas: 0 filtradas (4 en lista) — quedan 10
+2026-05-25 12:14:15,733 [INFO] Token en cache: expira en 4.9h  (legajo=u178516)
+2026-05-25 12:14:15,733 [INFO] Fase masiva con 5 workers paralelos...
+2026-05-25 12:14:30,006 [INFO] DEBUG 48575443AEB7B89E: metricsCards type=dict, len=N/A
+2026-05-25 12:14:38,321 [INFO] DEBUG 4857544378BCA5B6: metricsCards type=dict, len=N/A
+2026-05-25 12:14:39,811 [INFO] DEBUG 414C434CB40ADEC0: metricsCards type=dict, len=N/A
+2026-05-25 12:14:39,827 [INFO] DEBUG 4857544354A36EB3: metricsCards type=dict, len=N/A
+2026-05-25 12:14:39,829 [INFO] DEBUG 48575443C132C3AF: metricsCards type=dict, len=N/A
+2026-05-25 12:14:50,736 [INFO] DEBUG 4857544378C8F1B6: metricsCards type=dict, len=N/A
+2026-05-25 12:14:53,532 [INFO] DEBUG 534D4253005DE714: metricsCards type=dict, len=N/A
+2026-05-25 12:15:02,258 [INFO] DEBUG 48575443CFE217AF: metricsCards type=dict, len=N/A
+2026-05-25 12:15:02,326 [INFO] DEBUG 48575443E8D52C9E: metricsCards type=dict, len=N/A
+2026-05-25 12:15:03,475 [INFO] DEBUG ALCLB4796690: metricsCards type=dict, len=N/A
+2026-05-25 12:15:03,476 [INFO]   Progreso: 10/10 | ok: 0
+2026-05-25 12:15:03,482 [INFO] Fase masiva: 0 ok | 10 no-data | 0 error | 0 sin-ONT | total 10
+2026-05-25 12:15:03,492 [INFO] Filtrados (tau_rxOnt problemático): 10
+2026-05-25 12:15:03,496 [INFO]     No-data: 10
+2026-05-25 12:15:03,497 [INFO] Generando Resumen_por_Tecnico...
+2026-05-25 12:15:03,528 [INFO]   Técnicos en resumen: 6
+2026-05-25 12:15:03,593 [INFO] Generando Excels por supervisor...
+2026-05-25 12:15:03,609 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (6 técnicos, 0 a verificar)
+2026-05-25 12:15:03,610 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\universo_20260525_121503
+2026-05-25 12:15:03,611 [INFO] ==================================================
+2026-05-25 12:15:03,611 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_universo_20260525_121503.xlsx
+2026-05-25 12:15:03,611 [INFO]   Total:          10 filas
+2026-05-25 12:15:03,612 [INFO]   Sin_Senal_ONT:  10 filas (sin detalle — ver tau_problematicas.py)
+2026-05-25 12:15:03,612 [INFO]   Resumen:        6 técnicos
+2026-05-25 12:15:03,612 [INFO] NOTA: Para detalle de estado ONT (DEGRADED/INTERRUPTED) corré tau_problematicas.py
+2026-05-25 12:15:03,612 [INFO] Proceso finalizado

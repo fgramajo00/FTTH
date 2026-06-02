@@ -1,0 +1,20 @@
+2026-05-31 16:28:34,904 [INFO] ============================================================
+2026-05-31 16:28:34,904 [INFO] Carga de acompañamientos — Pipeline FTTH Tucumán
+2026-05-31 16:28:34,906 [INFO] ============================================================
+2026-05-31 16:28:34,911 [INFO] 
+Total de intervenciones registradas: 3
+2026-05-31 16:28:34,912 [INFO] 
+Por técnico:
+2026-05-31 16:28:34,912 [INFO]   MAXIMILIANO ALBORNOZ    1 intervenciones  cal_prom=4.0  (2026-05-30 → 2026-05-30)
+2026-05-31 16:28:34,912 [INFO]   OPCIÓN 1                1 intervenciones  cal_prom=3.0  (2026-05-24 → 2026-05-24)
+2026-05-31 16:28:34,913 [INFO]   SEBASTIAN IBAÑEZ        1 intervenciones  cal_prom=3.0  (2026-05-30 → 2026-05-30)
+2026-05-31 16:28:34,913 [INFO] 
+Por tipo:
+2026-05-31 16:28:34,913 [INFO]   acompañamiento               2
+2026-05-31 16:28:34,913 [INFO]   capacitacion                 1
+2026-05-31 16:28:34,914 [INFO] 
+Áreas más trabajadas:
+2026-05-31 16:28:34,914 [INFO]   Armado de conectores / pulido                         2
+2026-05-31 16:28:34,914 [INFO]   Tendido de fibra / radio de curvatura                 1
+2026-05-31 16:28:34,914 [INFO] 
+Con impacto evaluado por perfilador: 0/3

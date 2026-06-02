@@ -1,0 +1,49 @@
+2026-05-18 12:23:06,924 [INFO] =======================================================
+2026-05-18 12:23:06,925 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-18 12:23:06,926 [INFO] Región Tucumán | 18/05/2026 12:23
+2026-05-18 12:23:06,927 [INFO] =======================================================
+2026-05-18 12:23:06,931 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-18 12:23:06,931 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-18 12:23:06,932 [INFO] Etapas a correr: [5, 6]
+2026-05-18 12:23:06,932 [INFO] Corrida ID: 20260518_122306
+2026-05-18 12:23:06,932 [INFO] 
+=======================================================
+2026-05-18 12:23:06,933 [INFO] ETAPA 5 — ALERTAS
+2026-05-18 12:23:06,933 [INFO] =======================================================
+2026-05-18 12:23:07,034 [INFO]   7 alertas generadas
+2026-05-18 12:23:07,035 [INFO]     ⚠ [infraestructura] OLT BUAR01: 20 de 20 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 12:23:07,035 [INFO]     ⚠ [infraestructura] OLT YERN01: 8 de 8 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 12:23:07,035 [INFO]     ⚠ [infraestructura] OLT VLU701: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 12:23:07,035 [INFO]     ℹ [cliente] Cliente DNI 70234451: 12 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 12:23:07,036 [INFO]     ℹ [cliente] Cliente DNI 67542808: 8 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 12:23:07,036 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 12:23:07,036 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 57 vs 326 semana anterior (-83%)
+2026-05-18 12:23:07,038 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-18 12:23:07,040 [INFO] 
+=======================================================
+2026-05-18 12:23:07,040 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-18 12:23:07,040 [INFO] =======================================================
+2026-05-18 12:23:07,041 [INFO]   Generando informes por supervisor...
+2026-05-18 12:23:07,041 [INFO]   Corriendo: generar_informe.py 
+2026-05-18 12:23:09,593 [INFO]   Generando mails por supervisor...
+2026-05-18 12:23:09,594 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-18 12:23:11,694 [INFO]   Enviando mails a supervisores...
+2026-05-18 12:23:11,694 [INFO]   Corriendo: enviar_mails.py 
+2026-05-18 12:23:24,827 [INFO]   Enviando resumen gerencial...
+2026-05-18 12:23:24,828 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-18 12:23:25,852 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-18 12:23:25,853 [INFO]   Consultando técnicos con casos activos...
+2026-05-18 12:23:26,111 [INFO]   6 técnicos con casos activos
+2026-05-18 12:23:27,381 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AQMiLsIcpevbFUPsGIKmGov"}}
+2026-05-18 12:23:27,970 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AmD-GAxLsh-I14bvllMjMe7"}}
+2026-05-18 12:23:28,556 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AikaNpysx8w-0WZ6K8suwDt"}}
+2026-05-18 12:23:29,148 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AbLZuckT2KnjL9nXEetPDYn"}}
+2026-05-18 12:23:29,782 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AXHxkBrOtw_FmTwSwWg72YV"}}
+2026-05-18 12:23:30,384 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"A1Ob4n7yp4IzoS7ZCuvR1mp"}}
+2026-05-18 12:23:30,387 [INFO]   WhatsApp: 0 enviados | 6 errores | 0 sin contacto
+2026-05-18 12:23:30,390 [INFO]   ✅ Etapa 6 OK (23s)
+2026-05-18 12:23:30,391 [INFO] 
+=======================================================
+2026-05-18 12:23:30,391 [INFO] Pipeline finalizado: 0.4 minutos
+2026-05-18 12:23:30,391 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260518_122306.log
+2026-05-18 12:23:30,392 [INFO] =======================================================

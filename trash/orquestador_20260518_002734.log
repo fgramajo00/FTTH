@@ -1,0 +1,85 @@
+2026-05-18 00:27:34,373 [INFO] =======================================================
+2026-05-18 00:27:34,373 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-18 00:27:34,373 [INFO] Región Tucumán | 18/05/2026 00:27
+2026-05-18 00:27:34,373 [INFO] =======================================================
+2026-05-18 00:27:34,376 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-18 00:27:34,376 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-18 00:27:34,378 [INFO] Etapas a correr: [1, 2, 3, 4, 5, 6]
+2026-05-18 00:27:34,378 [INFO] Corrida ID: 20260518_002734
+2026-05-18 00:27:34,378 [INFO] 
+=======================================================
+2026-05-18 00:27:34,378 [INFO] ETAPA 1 — INSUMOS
+2026-05-18 00:27:34,378 [INFO] =======================================================
+2026-05-18 00:27:34,380 [INFO]   Corriendo: descargar_insumos.py 
+2026-05-18 00:29:28,713 [INFO]   Corriendo: procesar_unificado.py 
+2026-05-18 00:38:10,742 [INFO]   ✅ Etapa 1 OK (636s)
+2026-05-18 00:38:10,747 [INFO] 
+=======================================================
+2026-05-18 00:38:10,747 [INFO] ETAPA 2 — SALESFORCE
+2026-05-18 00:38:10,747 [INFO] =======================================================
+2026-05-18 00:38:16,011 [INFO]   Edge abierto → https://telecomcrm.lightning.force.com
+2026-05-18 00:38:16,012 [INFO]   Edge abierto → logueate a Salesforce
+2026-05-18 00:38:16,822 [INFO]   Esperando login Salesforce (detección automática)...
+2026-05-18 00:38:51,950 [INFO]   ✅ Login Salesforce detectado
+2026-05-18 00:38:53,967 [INFO]   Corriendo: completar_seriales_sf.py 
+2026-05-18 00:39:58,143 [INFO]   Edge cerrado
+2026-05-18 00:39:58,150 [INFO]   ✅ Etapa 2 OK (107s)
+2026-05-18 00:39:58,159 [INFO] 
+=======================================================
+2026-05-18 00:39:58,163 [INFO] ETAPA 3 — BASE DE DATOS
+2026-05-18 00:39:58,164 [INFO] =======================================================
+2026-05-18 00:39:58,172 [INFO]   Corriendo: db_loader.py 
+2026-05-18 00:40:02,731 [INFO]   ✅ Etapa 3 OK (5s)
+2026-05-18 00:40:02,732 [INFO] 
+=======================================================
+2026-05-18 00:40:02,732 [INFO] ETAPA 4 — TAU
+2026-05-18 00:40:02,733 [INFO] =======================================================
+2026-05-18 00:40:07,931 [INFO]   Edge abierto → https://tau-bff.telecom.com.ar
+2026-05-18 00:40:07,931 [INFO]   Edge abierto → logueate a TAU (escaneá el QR)
+2026-05-18 00:40:07,931 [INFO]   Esperando 60 segundos para el login...
+2026-05-18 00:41:07,933 [INFO]   Continuando — tau_problematicas_v3 capturará el token
+2026-05-18 00:41:07,936 [INFO]   Corriendo: tau_problematicas_v3.py 
+2026-05-18 01:14:16,581 [INFO]   Edge cerrado
+2026-05-18 01:14:16,588 [INFO]   Corriendo: db_loader.py --solo-tau
+2026-05-18 01:14:21,296 [INFO]   ✅ Etapa 4 OK (2059s)
+2026-05-18 01:14:21,297 [INFO] 
+=======================================================
+2026-05-18 01:14:21,298 [INFO] ETAPA 5 — ALERTAS
+2026-05-18 01:14:21,298 [INFO] =======================================================
+2026-05-18 01:14:21,404 [INFO]   7 alertas generadas
+2026-05-18 01:14:21,404 [INFO]     ⚠ [infraestructura] OLT BUAR01: 19 de 19 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 01:14:21,404 [INFO]     ⚠ [infraestructura] OLT YERN01: 7 de 7 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 01:14:21,405 [INFO]     ⚠ [infraestructura] OLT MUS801: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-18 01:14:21,405 [INFO]     ℹ [cliente] Cliente DNI 70234451: 12 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 01:14:21,405 [INFO]     ℹ [cliente] Cliente DNI 67542808: 8 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 01:14:21,406 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-18 01:14:21,406 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 51 vs 326 semana anterior (-84%)
+2026-05-18 01:14:21,411 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-18 01:14:21,412 [INFO] 
+=======================================================
+2026-05-18 01:14:21,412 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-18 01:14:21,412 [INFO] =======================================================
+2026-05-18 01:14:21,414 [INFO]   Generando informes por supervisor...
+2026-05-18 01:14:21,416 [INFO]   Corriendo: generar_informe.py 
+2026-05-18 01:14:24,574 [INFO]   Generando mails por supervisor...
+2026-05-18 01:14:24,578 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-18 01:14:26,718 [INFO]   Enviando mails a supervisores...
+2026-05-18 01:14:26,720 [INFO]   Corriendo: enviar_mails.py 
+2026-05-18 01:14:37,574 [INFO]   Enviando resumen gerencial...
+2026-05-18 01:14:37,578 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-18 01:14:38,350 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-18 01:14:38,350 [INFO]   Consultando técnicos con casos activos...
+2026-05-18 01:14:38,541 [INFO]   6 técnicos con casos activos
+2026-05-18 01:14:39,158 [ERROR]   ❌ WA excepción: HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v20.0/1100484763147515/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:1002)')))
+2026-05-18 01:14:39,448 [ERROR]   ❌ WA excepción: HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v20.0/1100484763147515/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:1002)')))
+2026-05-18 01:14:40,265 [ERROR]   ❌ WA excepción: HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v20.0/1100484763147515/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:1002)')))
+2026-05-18 01:14:40,506 [ERROR]   ❌ WA excepción: HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v20.0/1100484763147515/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:1002)')))
+2026-05-18 01:14:40,816 [ERROR]   ❌ WA excepción: HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v20.0/1100484763147515/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:1002)')))
+2026-05-18 01:14:41,146 [ERROR]   ❌ WA excepción: HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v20.0/1100484763147515/messages (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:1002)')))
+2026-05-18 01:14:41,146 [INFO]   WhatsApp: 0 enviados | 6 errores | 0 sin contacto
+2026-05-18 01:14:41,147 [INFO]   ✅ Etapa 6 OK (20s)
+2026-05-18 01:14:41,147 [INFO] 
+=======================================================
+2026-05-18 01:14:41,148 [INFO] Pipeline finalizado: 47.1 minutos
+2026-05-18 01:14:41,148 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260518_002734.log
+2026-05-18 01:14:41,148 [INFO] =======================================================

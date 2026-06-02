@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supervisión FTTH — Telecom Argentina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:        #080c14;
+    --bg2:       #0e1420;
+    --bg3:       #141c2c;
+    --border:    rgba(255,255,255,0.07);
+    --border2:   rgba(255,255,255,0.12);
+    --cyan:      #00d9ff;
+    --cyan-dim:  rgba(0,217,255,0.12);
+    --amber:     #ffad1f;
+    --amber-dim: rgba(255,173,31,0.12);
+    --green:     #10d98a;
+    --green-dim: rgba(16,217,138,0.12);
+    --red:       #ff3d5a;
+    --red-dim:   rgba(255,61,90,0.12);
+    --purple:    #a855f7;
+    --purple-dim:rgba(168,85,247,0.12);
+    --muted:     #4a5568;
+    --text:      #e2e8f0;
+    --text2:     #94a3b8;
+    --text3:     #4a5568;
+    --mono:      'JetBrains Mono', monospace;
+    --sans:      'Sora', sans-serif;
+    --r:         8px;
+  }
+
+  * { box-sizing:border-box; margin:0; padding:0; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  ::-webkit-scrollbar { width:5px; height:5px; }
+  ::-webkit-scrollbar-track { background:transparent; }
+  ::-webkit-scrollbar-thumb { background:var(--bg3); border-radius:3px; }
+
+  /* ====== HEADER ====== */
+  .header {
+    background: linear-gradient(180deg, rgba(0,217,255,0.05) 0%, transparent 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(20px);
+  }
+
+  .logo { display:flex; align-items:center; gap:12px; }
+  .logo-icon {
+    width:36px; height:36px;
+    background: linear-gradient(135deg, #0044aa, var(--cyan));
+    border-radius:8px;
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--mono); font-weight:700; font-size:13px; color:#fff;
+    flex-shrink:0;
+  }
+  .logo-text { line-height:1.2; }
+  .logo-title { font-size:14px; font-weight:700; letter-spacing:0.3px; }
+  .logo-sub   { font-size:11px; color:var(--text2); font-family:var(--mono); }
+  .header-right { display:flex; gap:10px; align-items:center; }
+  .hora { font-family:var(--mono); font-size:12px; color:var(--text2); }
+
+  .btn {
+    border:none; border-radius:6px; padding:8px 18px;
+    font-size:12px; font-weight:600; font-family:var(--sans);
+    cursor:pointer; transition:all 0.18s; letter-spacing:0.3px;
+  }
+  .btn-primary { background:linear-gradient(135deg, #0044aa, var(--cyan)); color:#fff; }
+  .btn-primary:hover { opacity:0.85; transform:translateY(-1px); }
+  .btn-primary:disabled { background:#1e293b; color:var(--muted); cursor:default; transform:none; }
+  .btn-danger  { background:var(--red-dim); color:var(--red); border:1px solid rgba(255,61,90,0.25); }
+  .btn-danger:hover { background:rgba(255,61,90,0.2); }
+  .btn-ghost   { background:transparent; border:1px solid var(--border2); color:var(--text2); }
+  .btn-ghost:hover { border-color:var(--cyan); color:var(--cyan); }
+  .btn-sm      { padding:5px 12px; font-size:11px; }
+  .btn-dl      { background:var(--green-dim); color:var(--green); border:1px solid rgba(16,217,138,0.25); }
+  .btn-dl:hover{ background:rgba(16,217,138,0.2); }
+
+  /* ====== LAYOUT ====== */
+  .container { max-width:1300px; margin:0 auto; padding:20px 24px; }
+  .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .gap    { margin-bottom:16px; }
+
+  /* ====== CARDS ====== */
+  .card { background:var(--bg2); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .card-header {
+    padding:12px 18px; border-bottom:1px solid var(--border);
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .card-title {
+    font-size:10px; font-weight:700; text-transform:uppercase;
+    letter-spacing:1.5px; color:var(--text2);
+  }
+  .card-body { padding:16px 18px; }
+
+  /* ====== MÉTRICAS ====== */
+  .metricas-grid {
+    display:grid; grid-template-columns:repeat(6,1fr);
+    gap:10px; margin-bottom:16px;
+  }
+  .metrica {
+    background:var(--bg2); border:1px solid var(--border);
+    border-radius:8px; padding:14px 12px; text-align:center;
+    transition: border-color .2s;
+  }
+  .metrica.clickable { cursor:pointer; }
+  .metrica.clickable:hover { border-color:var(--cyan); background:rgba(0,217,255,0.03); }
+  .metrica-val {
+    font-family:var(--mono); font-size:26px; font-weight:700;
+    line-height:1; color:var(--cyan);
+  }
+  .metrica-label {
+    font-size:9px; color:var(--text2); text-transform:uppercase;
+    letter-spacing:1.2px; margin-top:6px; font-weight:600;
+  }
+  .metrica-hint {
+    font-size:9px; color:var(--text3); margin-top:3px; font-family:var(--mono);
+  }
+
+  /* ====== PIPELINE ====== */
+  .etapa {
+    display:flex; align-items:center; gap:10px;
+    padding:8px 12px; border-radius:6px; margin-bottom:4px; transition:background 0.2s;
+  }
+  .etapa.corriendo { background:rgba(0,217,255,0.06); border:1px solid rgba(0,217,255,0.15); }
+  .etapa.ok        { background:transparent; }
+  .etapa.fallo     { background:var(--red-dim); border:1px solid rgba(255,61,90,0.2); }
+  .etapa.esperando { background:var(--amber-dim); border:1px solid rgba(255,173,31,0.2); }
+  .etapa.pendiente { background:transparent; }
+
+  .etapa-dot { width:10px; height:10px; border-radius:50%; flex-shrink:0; }
+  .dot-ok        { background:var(--green); box-shadow:0 0 6px var(--green); }
+  .dot-corriendo { background:var(--cyan);  animation:pulse 1.2s ease-in-out infinite; }
+  .dot-fallo     { background:var(--red);   box-shadow:0 0 6px var(--red); }
+  .dot-esperando { background:var(--amber); animation:pulse 1.2s ease-in-out infinite; }
+  .dot-pendiente { background:var(--muted); }
+  @keyframes pulse { 0%,100%{opacity:1}50%{opacity:0.3} }
+
+  .etapa-num    { font-family:var(--mono); font-size:11px; color:var(--text3); width:16px; text-align:right; }
+  .etapa-nombre { font-size:12px; font-weight:600; width:130px; color:var(--text); }
+  .etapa-desc   { font-size:11px; color:var(--text2); flex:1; }
+  .etapa-dur    { font-family:var(--mono); font-size:10px; color:var(--text3); text-align:right; }
+
+  .badge-login {
+    font-size:9px; padding:2px 7px; border-radius:3px;
+    background:var(--amber-dim); color:var(--amber);
+    font-weight:700; letter-spacing:0.5px;
+  }
+
+  /* ====== ML READINESS ====== */
+  .ml-barra-wrap { background:var(--bg3); border-radius:4px; height:8px; overflow:hidden; margin:10px 0; }
+  .ml-barra      { height:100%; background:linear-gradient(90deg, #0044aa, var(--cyan)); border-radius:4px; transition:width 0.6s ease; }
+  .ml-condicion  {
+    display:flex; justify-content:space-between; align-items:center;
+    padding:6px 0; border-bottom:1px solid var(--border); font-size:12px;
+  }
+  .ml-condicion:last-child { border-bottom:none; }
+  .ml-check { color:var(--green); font-size:13px; }
+  .ml-cross  { color:var(--muted); font-size:13px; }
+
+  /* ====== ONTs EXCLUIDAS ====== */
+  .tabla-excluidas { width:100%; border-collapse:collapse; font-size:11px; }
+  .tabla-excluidas th {
+    text-align:left; padding:6px 10px; font-size:9px;
+    text-transform:uppercase; letter-spacing:1px;
+    color:var(--text2); border-bottom:1px solid var(--border);
+  }
+  .tabla-excluidas td {
+    padding:7px 10px; border-bottom:1px solid var(--border);
+    color:var(--text); font-family:var(--mono); font-size:11px;
+  }
+  .tabla-excluidas tr:last-child td { border-bottom:none; }
+  .form-excluir { display:flex; gap:8px; margin-top:12px; }
+  .input {
+    flex:1; background:var(--bg3); border:1px solid var(--border2);
+    border-radius:6px; padding:8px 12px; font-size:12px;
+    font-family:var(--mono); color:var(--text); outline:none;
+  }
+  .input:focus { border-color:var(--cyan); }
+  .input::placeholder { color:var(--text3); }
+
+  /* ====== KPI REITERADOS ====== */
+  .kpi-summary { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:18px; }
+
+  .kpi-tabs-nav { display:flex; gap:2px; border-bottom:1px solid var(--border); margin-bottom:14px; }
+  .kpi-tab-btn {
+    padding:7px 16px; font-size:11px; font-weight:600; font-family:var(--sans);
+    color:var(--text2); background:transparent; border:none;
+    border-bottom:2px solid transparent; cursor:pointer;
+    letter-spacing:0.3px; transition:all .15s; margin-bottom:-1px;
+  }
+  .kpi-tab-btn:hover { color:var(--text); }
+  .kpi-tab-btn.active { color:var(--cyan); border-bottom-color:var(--cyan); }
+
+  .kpi-panel { display:none; }
+  .kpi-panel.active { display:block; }
+
+  .kpi-table { width:100%; border-collapse:collapse; font-size:11px; }
+  .kpi-table th {
+    text-align:left; padding:6px 10px; font-size:9px;
+    text-transform:uppercase; letter-spacing:1px; color:var(--text2);
+    border-bottom:1px solid var(--border); font-weight:600;
+  }
+  .kpi-table td {
+    padding:8px 10px; border-bottom:1px solid var(--border);
+    color:var(--text); vertical-align:middle;
+  }
+  .kpi-table tr:last-child td { border-bottom:none; }
+  .kpi-table tr:hover td { background:rgba(255,255,255,0.02); }
+
+  .kpi-pct-wrap  { display:flex; align-items:center; gap:8px; }
+  .kpi-pct-track { flex:1; height:4px; background:var(--bg3); border-radius:2px; overflow:hidden; }
+  .kpi-pct-fill  { height:100%; border-radius:2px; background:var(--cyan); transition:width .4s ease; }
+  .kpi-pct-fill.ok  { background:var(--green); }
+  .kpi-pct-fill.mal { background:var(--red); }
+  .kpi-pct-num      { font-family:var(--mono); font-size:11px; font-weight:600; min-width:42px; text-align:right; }
+  .kpi-pct-num.ok   { color:var(--green); }
+  .kpi-pct-num.mal  { color:var(--red); }
+
+  .badge-abierto {
+    display:inline-block; padding:2px 7px; border-radius:3px;
+    font-size:9px; font-weight:700; letter-spacing:.5px; text-transform:uppercase;
+    background:var(--green-dim); color:var(--green); border:1px solid rgba(16,217,138,.25);
+  }
+  .badge-cerrado {
+    display:inline-block; padding:2px 7px; border-radius:3px;
+    font-size:9px; font-weight:700; letter-spacing:.5px; text-transform:uppercase;
+    background:var(--bg3); color:var(--muted); border:1px solid var(--border);
+  }
+  .tec-name {
+    max-width:220px; overflow:hidden; text-overflow:ellipsis;
+    white-space:nowrap; font-family:var(--mono); font-size:11px;
+  }
+
+  /* ====== MISC ====== */
+  .empty { text-align:center; color:var(--text3); font-size:12px; padding:20px 0; }
+  .status-badge {
+    display:inline-flex; align-items:center; gap:5px;
+    font-size:10px; font-weight:700; letter-spacing:0.5px;
+    padding:3px 8px; border-radius:4px; text-transform:uppercase;
+  }
+  .status-ok        { background:var(--green-dim); color:var(--green); }
+  .status-fallo     { background:var(--red-dim);   color:var(--red); }
+  .status-corriendo { background:var(--cyan-dim);  color:var(--cyan); }
+  .status-idle      { background:var(--bg3);        color:var(--muted); }
+
+  /* ====== DESCARGA TOAST ====== */
+  #dl-toast {
+    position:fixed; bottom:24px; right:24px;
+    background:var(--green-dim); color:var(--green);
+    border:1px solid rgba(16,217,138,.3); border-radius:8px;
+    padding:10px 18px; font-size:12px; font-weight:600;
+    display:none; z-index:500; backdrop-filter:blur(10px);
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <div class="logo-icon">Dx</div>
+    <div class="logo-text">
+      <div class="logo-title">Supervisión Calidad FTTH</div>
+      <div class="logo-sub">Tucumán · pipeline v3.1</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <span class="hora" id="hora">--:--:--</span>
+    <span id="proximo-schedule" style="font-size:10px;color:var(--text3);font-family:var(--mono)">próximo: —</span>
+    <span id="pipeline-badge" class="status-badge status-idle">INACTIVO</span>
+    <button class="btn btn-danger btn-sm" id="btn-detener" onclick="detenerPipeline()" style="display:none">⬛ Detener</button>
+    <button class="btn btn-ghost btn-sm" onclick="abrirModalRun()">⚙ Opciones</button>
+    <button class="btn btn-primary" id="btn-run" onclick="ejecutarPipeline()">▶ Ejecutar Pipeline</button>
+  </div>
+</header>
+
+<!-- MODAL OPCIONES -->
+<div id="modal-run" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:200;align-items:center;justify-content:center">
+  <div style="background:var(--bg2);border:1px solid var(--border2);border-radius:12px;padding:24px;min-width:320px">
+    <div style="font-size:14px;font-weight:700;margin-bottom:16px">Opciones de ejecución</div>
+    <div style="margin-bottom:12px">
+      <label style="font-size:11px;color:var(--text2);display:block;margin-bottom:4px">Desde etapa:</label>
+      <select id="opt-desde" class="input" style="width:100%">
+        <option value="1">1 — Insumos (completo)</option>
+        <option value="2">2 — Salesforce</option>
+        <option value="3">3 — Base de datos</option>
+        <option value="4">4 — TAU</option>
+        <option value="5">5 — Alertas</option>
+        <option value="6">6 — Notificación</option>
+      </select>
+    </div>
+    <div style="margin-bottom:16px">
+      <label style="font-size:11px;color:var(--text2);display:block;margin-bottom:4px">
+        <input type="checkbox" id="opt-dryrun" style="margin-right:6px">
+        Dry-run (simular sin ejecutar)
+      </label>
+    </div>
+    <div style="display:flex;gap:8px">
+      <button class="btn btn-primary" style="flex:1" onclick="ejecutarConOpciones()">▶ Ejecutar</button>
+      <button class="btn btn-ghost" onclick="cerrarModal()">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST DESCARGA -->
+<div id="dl-toast">📥 Descargando archivo...</div>
+
+<div class="container">
+
+  <!-- MÉTRICAS -->
+  <div class="metricas-grid gap">
+    <div class="metrica">
+      <div class="metrica-val" id="m-total">—</div>
+      <div class="metrica-label">OTs Analizadas</div>
+      <div class="metrica-hint" id="m-fecha">—</div>
+    </div>
+    <div class="metrica" style="border-left:3px solid var(--green)">
+      <div class="metrica-val" style="color:var(--green)" id="m-ok">—</div>
+      <div class="metrica-label">OK</div>
+    </div>
+    <div class="metrica clickable" style="border-left:3px solid var(--red)" onclick="descargar('tau')" title="Clic para descargar análisis TAU">
+      <div class="metrica-val" style="color:var(--red)" id="m-interrupted">—</div>
+      <div class="metrica-label">Interrupted</div>
+      <div class="metrica-hint">↓ ver detalle</div>
+    </div>
+    <div class="metrica" style="border-left:3px solid var(--muted)">
+      <div class="metrica-val" style="color:var(--text2)" id="m-desconocido">—</div>
+      <div class="metrica-label">Desconocido</div>
+    </div>
+    <div class="metrica" style="border-left:3px solid var(--purple)">
+      <div class="metrica-val" style="color:var(--purple)" id="m-tecnicos">—</div>
+      <div class="metrica-label">Técnicos</div>
+    </div>
+    <div class="metrica clickable" style="border-left:3px solid var(--amber)" onclick="descargar('informe')" title="Clic para descargar informe">
+      <div class="metrica-val" style="color:var(--amber)" id="m-reit">—</div>
+      <div class="metrica-label">% Reit.</div>
+      <div class="metrica-hint">↓ ver informe</div>
+    </div>
+  </div>
+
+  <!-- PIPELINE + ML -->
+  <div class="grid-2 gap">
+
+    <!-- Pipeline -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">Pipeline</span>
+        <span id="corrida-id" style="font-family:var(--mono);font-size:10px;color:var(--text3)">—</span>
+      </div>
+      <div class="card-body" id="pipeline-etapas"></div>
+    </div>
+
+    <!-- ML Readiness -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">ML Readiness</span>
+        <span id="ml-pct" style="font-family:var(--mono);font-size:12px;color:var(--cyan)">0%</span>
+      </div>
+      <div class="card-body">
+        <div class="ml-barra-wrap">
+          <div class="ml-barra" id="ml-barra" style="width:0%"></div>
+        </div>
+        <div id="ml-condiciones"></div>
+        <div id="ml-mensaje" style="font-size:11px;color:var(--text2);margin-top:10px"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ONTs EXCLUIDAS + DESCARGAS -->
+  <div class="grid-2 gap">
+
+    <!-- ONTs Excluidas -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">ONTs Excluidas</span>
+        <span id="excluidas-count" style="font-family:var(--mono);font-size:10px;color:var(--text3)">0</span>
+      </div>
+      <div class="card-body" style="padding-bottom:10px">
+        <div id="tabla-excluidas-container" style="max-height:160px;overflow-y:auto">
+          <div class="empty">Sin exclusiones</div>
+        </div>
+        <div class="form-excluir">
+          <input class="input" id="input-serial" placeholder="Serial Number" maxlength="20">
+          <input class="input" id="input-motivo" placeholder="Motivo" maxlength="100">
+          <button class="btn btn-ghost btn-sm" onclick="agregarExcluida()">+ Agregar</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Descargas rápidas -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">Descargas</span>
+        <span style="font-size:10px;color:var(--text3)">archivos del día</span>
+      </div>
+      <div class="card-body" style="display:flex;flex-direction:column;gap:10px">
+        <button class="btn btn-dl" onclick="descargar('tau')" style="text-align:left;padding:12px 16px">
+          <div style="font-size:12px;font-weight:700">📊 Análisis TAU</div>
+          <div style="font-size:10px;opacity:.7;margin-top:2px">final_con_tau_v3_*.xlsx — estados ONT + INTERRUPTED</div>
+        </button>
+        <button class="btn btn-dl" onclick="descargar('informe')" style="text-align:left;padding:12px 16px">
+          <div style="font-size:12px;font-weight:700">📋 Informe Ejecutivo</div>
+          <div style="font-size:10px;opacity:.7;margin-top:2px">informe_FEDERICO_GRAMAJO.xlsx — resumen diario</div>
+        </button>
+        <button class="btn btn-dl" onclick="descargar('analisis')" style="text-align:left;padding:12px 16px">
+          <div style="font-size:12px;font-weight:700">🔍 Análisis Detallado</div>
+          <div style="font-size:10px;opacity:.7;margin-top:2px">analisis_FEDERICO_GRAMAJO.xlsx — por técnico</div>
+        </button>
+        <button class="btn btn-ghost btn-sm" onclick="descargar('whatsapp')" style="text-align:left">
+          📱 WhatsApp Excel — links por técnico
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- KPI REITERADOS -->
+  <div class="card gap">
+    <div class="card-header">
+      <span class="card-title">KPI Reiterados — Calidad FTTH</span>
+      <span id="kpi-updated" style="font-family:var(--mono);font-size:10px;color:var(--text3)">—</span>
+    </div>
+    <div class="card-body">
+
+      <div class="kpi-summary" id="kpi-cards">
+        <div class="metrica"><div class="metrica-val" style="color:var(--text2)">—</div><div class="metrica-label">Período</div></div>
+        <div class="metrica"><div class="metrica-val" style="color:var(--cyan)">—</div><div class="metrica-label">Services</div></div>
+        <div class="metrica"><div class="metrica-val" style="color:var(--amber)">—</div><div class="metrica-label">Reiterados</div></div>
+        <div class="metrica"><div class="metrica-val" style="color:var(--amber)">—</div><div class="metrica-label">% Reiterados</div></div>
+      </div>
+
+      <div class="kpi-tabs-nav">
+        <button class="kpi-tab-btn active" onclick="kpiTab('periodos',this)">Evolución Períodos</button>
+        <button class="kpi-tab-btn" onclick="kpiTab('tecnicos',this)">Por Técnico</button>
+        <button class="kpi-tab-btn" onclick="kpiTab('detalle',this)">Detalle OTs</button>
+      </div>
+
+      <div id="kpi-panel-periodos" class="kpi-panel active"><div class="empty">Cargando...</div></div>
+      <div id="kpi-panel-tecnicos" class="kpi-panel"><div class="empty">Cargando...</div></div>
+      <div id="kpi-panel-detalle"  class="kpi-panel"><div class="empty">Cargando...</div></div>
+
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<script>
+// ========= RELOJ =========
+function actualizarReloj() {
+  document.getElementById('hora').textContent = new Date().toLocaleTimeString('es-AR');
+}
+setInterval(actualizarReloj, 1000);
+actualizarReloj();
+
+// ========= MÉTRICAS =========
+function actualizarMetricas(d) {
+  document.getElementById('m-total').textContent       = d.total        ?? '—';
+  document.getElementById('m-ok').textContent          = d.ok           ?? '—';
+  document.getElementById('m-interrupted').textContent = d.interrupted  ?? '—';
+  document.getElementById('m-desconocido').textContent = d.desconocido  ?? '—';
+  document.getElementById('m-tecnicos').textContent    = d.tecnicos     ?? '—';
+  document.getElementById('m-reit').textContent        = d.tasa_reiteracion != null ? d.tasa_reiteracion + '%' : '—';
+  if (d.ultima_consulta) document.getElementById('m-fecha').textContent = d.ultima_consulta;
+}
+
+// ========= PIPELINE =========
+function formatearMensajeEtapa(mensaje) {
+  if (!mensaje) return '';
+  // Intentar parsear como JSON (etapa ALERTAS devuelve array)
+  try {
+    const data = JSON.parse(mensaje);
+    if (Array.isArray(data)) {
+      return data.map(a => {
+        const icono = a.tipo === 'alerta' ? '🔴' : a.tipo === 'mejora' ? '🟢' : 'ℹ️';
+        return `<div style="padding:3px 0;font-size:11px;color:var(--text)">${icono} ${a.texto}</div>`;
+      }).join('');
+    }
+  } catch(e) {}
+  // Si no es JSON, mostrar como texto plano
+  return `<span style="font-size:11px;color:var(--text2)">${mensaje}</span>`;
+}
+
+function renderEtapas(etapas) {
+  const NOMBRES = {
+    1:'Insumos', 2:'Salesforce', 3:'Base datos', 4:'TAU', 5:'Alertas', 6:'Notificación'
+  };
+  const LOGINS = { 2:true, 4:true };
+
+  if (!etapas || !etapas.length) {
+    document.getElementById('pipeline-etapas').innerHTML =
+      [1,2,3,4,5,6].map(n => `
+        <div class="etapa pendiente">
+          <div class="etapa-dot dot-pendiente"></div>
+          <span class="etapa-num">${n}</span>
+          <span class="etapa-nombre">${NOMBRES[n]}</span>
+          <span class="etapa-desc">${LOGINS[n] ? '<span class="badge-login">LOGIN</span>' : ''}</span>
+          <span class="etapa-dur">—</span>
+        </div>`).join('');
+    return;
+  }
+
+  document.getElementById('pipeline-etapas').innerHTML = etapas.map(e => {
+    const estado = (e.estado || '').toLowerCase();
+    const cls    = estado === 'ok' ? 'ok' : estado === 'corriendo' ? 'corriendo' :
+                   estado === 'fallo' ? 'fallo' : estado === 'esperando' ? 'esperando' : 'pendiente';
+    const dot    = `dot-${cls === 'pendiente' ? 'pendiente' : cls}`;
+    const dur    = e.duracion_seg != null ? e.duracion_seg.toFixed(1) + 's' : '—';
+    const msg    = formatearMensajeEtapa(e.mensaje);
+
+    // Si el mensaje tiene múltiples líneas (alertas), mostrarlo en bloque debajo
+    const esMultilinea = msg.includes('<div');
+    if (esMultilinea) {
+      return `
+        <div class="etapa ${cls}" style="flex-wrap:wrap;align-items:flex-start">
+          <div style="display:flex;align-items:center;gap:10px;width:100%">
+            <div class="etapa-dot ${dot}"></div>
+            <span class="etapa-num">${e.etapa}</span>
+            <span class="etapa-nombre">${e.etapa_nombre}</span>
+            <span style="flex:1"></span>
+            <span class="etapa-dur">${dur}</span>
+          </div>
+          <div style="padding:6px 0 2px 36px;width:100%">${msg}</div>
+        </div>`;
+    }
+
+    return `
+      <div class="etapa ${cls}">
+        <div class="etapa-dot ${dot}"></div>
+        <span class="etapa-num">${e.etapa}</span>
+        <span class="etapa-nombre">${e.etapa_nombre}</span>
+        <span class="etapa-desc">${msg}</span>
+        <span class="etapa-dur">${dur}</span>
+      </div>`;
+  }).join('');
+}
+
+// ========= ML READINESS =========
+function actualizarML(d) {
+  const pct = d.pct_completado || 0;
+  document.getElementById('ml-pct').textContent   = pct + '%';
+  document.getElementById('ml-barra').style.width = pct + '%';
+  document.getElementById('ml-mensaje').textContent = d.mensaje || '';
+
+  const conds = [
+    { label: '≥90 días historial TAU',     ok: (d.dias_tau || 0) >= 90,         val: `${d.dias_tau || 0}d` },
+    { label: '≥300 labels positivos c/TAU', ok: (d.positivos_con_tau || 0) >= 300, val: d.positivos_con_tau || 0 },
+    { label: '≥2000 OTs con rx_ont',        ok: (d.ots_con_rxont || 0) >= 2000,   val: d.ots_con_rxont || 0 },
+  ];
+  document.getElementById('ml-condiciones').innerHTML = conds.map(c => `
+    <div class="ml-condicion">
+      <span>${c.label}</span>
+      <span>
+        <span style="font-family:var(--mono);font-size:11px;color:var(--text2);margin-right:8px">${c.val}</span>
+        <span class="${c.ok ? 'ml-check' : 'ml-cross'}">${c.ok ? '✓' : '○'}</span>
+      </span>
+    </div>`).join('');
+}
+
+// ========= ONTs EXCLUIDAS =========
+function actualizarExcluidas(data) {
+  const excluidas = data.ont_excluidas || [];
+  document.getElementById('excluidas-count').textContent = excluidas.length;
+  if (!excluidas.length) {
+    document.getElementById('tabla-excluidas-container').innerHTML = '<div class="empty">Sin exclusiones</div>';
+    return;
+  }
+  const html = `<table class="tabla-excluidas">
+    <thead><tr><th>Serial</th><th>Técnico</th><th>Motivo</th><th>Fecha</th><th></th></tr></thead>
+    <tbody>${excluidas.map(e => `<tr>
+      <td>${e.serial_number}</td>
+      <td>${(e.tecnico||'').split(',')[0]}</td>
+      <td>${e.motivo}</td>
+      <td>${e.fecha_exclusion ? e.fecha_exclusion.split('T')[0] : ''}</td>
+      <td><button class="btn btn-ghost btn-sm" onclick="quitarExcluida(${e.id})">×</button></td>
+    </tr>`).join('')}</tbody>
+  </table>`;
+  document.getElementById('tabla-excluidas-container').innerHTML = html;
+}
+
+async function agregarExcluida() {
+  const serial = document.getElementById('input-serial').value.trim();
+  const motivo = document.getElementById('input-motivo').value.trim();
+  if (!serial || !motivo) { alert('Completá serial y motivo'); return; }
+  const r = await fetch('/api/ont_excluidas', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({serial_number:serial, motivo})
+  });
+  const d = await r.json();
+  if (d.ok) {
+    document.getElementById('input-serial').value = '';
+    document.getElementById('input-motivo').value = '';
+    cargarExcluidas();
+  } else {
+    alert('Error: ' + (d.error || 'desconocido'));
+  }
+}
+
+async function quitarExcluida(id) {
+  await fetch('/api/ont_excluidas/'+id, {method:'DELETE'});
+  cargarExcluidas();
+}
+
+// ========= DESCARGAS =========
+async function descargar(tipo) {
+  const toast = document.getElementById('dl-toast');
+  toast.style.background = 'var(--green-dim)';
+  toast.style.color      = 'var(--green)';
+  toast.style.borderColor= 'rgba(16,217,138,.3)';
+  toast.textContent      = '📥 Descargando...';
+  toast.style.display    = 'block';
+
+  try {
+    const r = await fetch('/api/descargar/' + tipo);
+    if (r.ok) {
+      // Descarga real via blob
+      const blob = await r.blob();
+      const cd   = r.headers.get('Content-Disposition') || '';
+      const match = cd.match(/filename="?([^"]+)"?/);
+      const fname = match ? match[1] : tipo + '.xlsx';
+      const url   = URL.createObjectURL(blob);
+      const a     = document.createElement('a');
+      a.href = url; a.download = fname; a.click();
+      URL.revokeObjectURL(url);
+      toast.textContent = '✅ ' + fname;
+    } else {
+      const d = await r.json().catch(() => ({}));
+      toast.style.background = 'var(--red-dim)';
+      toast.style.color      = 'var(--red)';
+      toast.style.borderColor= 'rgba(255,61,90,.3)';
+      toast.textContent      = '❌ ' + (d.error || 'Archivo no encontrado');
+    }
+  } catch(e) {
+    toast.style.background = 'var(--red-dim)';
+    toast.style.color      = 'var(--red)';
+    toast.textContent      = '❌ Error de conexión';
+  }
+  setTimeout(() => toast.style.display = 'none', 4000);
+}
+
+// ========= KPI REITERADOS =========
+function kpiTab(tab, el) {
+  document.querySelectorAll('.kpi-tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.kpi-panel').forEach(p => p.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('kpi-panel-' + tab).classList.add('active');
+}
+
+function kpiPctClass(pct) { return pct <= 5 ? 'ok' : pct >= 10 ? 'mal' : ''; }
+
+function kpiBadge(estado) {
+  return estado === 'ABIERTO'
+    ? '<span class="badge-abierto">Abierto</span>'
+    : '<span class="badge-cerrado">Cerrado</span>';
+}
+
+function kpiBar(pct) {
+  const cls = kpiPctClass(pct);
+  return `<div class="kpi-pct-wrap">
+    <div class="kpi-pct-track"><div class="kpi-pct-fill ${cls}" style="width:${Math.min(pct*5,100)}%"></div></div>
+    <span class="kpi-pct-num ${cls}">${pct.toFixed(1)}%</span>
+  </div>`;
+}
+
+function kpiRenderCards(data) {
+  const p   = data.periodos[0] || {};
+  const pct = p.pct_reiterados || 0;
+  const cls = kpiPctClass(pct);
+  const pctColor = cls === 'ok' ? 'var(--green)' : cls === 'mal' ? 'var(--red)' : 'var(--amber)';
+  document.getElementById('kpi-cards').innerHTML = `
+    <div class="metrica">
+      <div class="metrica-val" style="font-size:18px;color:var(--cyan)">${p.periodo_fmt || p.periodo || '—'}</div>
+      <div class="metrica-label">Período &nbsp; ${p.periodo ? kpiBadge(p.estado) : ''}</div>
+    </div>
+    <div class="metrica">
+      <div class="metrica-val" style="color:var(--cyan)">${(p.total_services||0).toLocaleString('es-AR')}</div>
+      <div class="metrica-label">Total Services</div>
+    </div>
+    <div class="metrica">
+      <div class="metrica-val" style="color:var(--amber)">${(p.q_reiterados||0).toLocaleString('es-AR')}</div>
+      <div class="metrica-label">Reiterados (30d)</div>
+    </div>
+    <div class="metrica" style="border-left:3px solid ${pctColor}">
+      <div class="metrica-val" style="color:${pctColor}">${pct.toFixed(2)}%</div>
+      <div class="metrica-label">% Reiterados · meta ≤5%</div>
+    </div>`;
+  document.getElementById('kpi-updated').textContent = 'act: ' + data.updated_at;
+}
+
+function kpiRenderPeriodos(periodos) {
+  const el = document.getElementById('kpi-panel-periodos');
+  if (!periodos.length) { el.innerHTML = '<div class="empty">Sin datos de períodos</div>'; return; }
+  el.innerHTML = `<table class="kpi-table">
+    <thead><tr><th>Período</th><th>Estado</th><th>Services</th><th>Reiterados</th><th>% Reiterados</th></tr></thead>
+    <tbody>${periodos.map(p => `<tr>
+      <td style="font-family:var(--mono);font-weight:600">${p.periodo_fmt || p.periodo}</td>
+      <td>${kpiBadge(p.estado)}</td>
+      <td style="font-family:var(--mono)">${p.total_services.toLocaleString('es-AR')}</td>
+      <td style="font-family:var(--mono)">${p.q_reiterados.toLocaleString('es-AR')}</td>
+      <td>${kpiBar(p.pct_reiterados)}</td>
+    </tr>`).join('')}</tbody>
+  </table>`;
+}
+
+function kpiRenderTecnicos(tecnicos, periodo) {
+  const el = document.getElementById('kpi-panel-tecnicos');
+  if (!tecnicos.length) {
+    el.innerHTML = `<div class="empty">Sin técnicos con medición >30 OTs en ${periodo || 'el período actual'}</div>`;
+    return;
+  }
+  el.innerHTML = `<table class="kpi-table">
+    <thead><tr><th>#</th><th>Técnico</th><th>Services</th><th>Reiterados</th><th>% Reiterados</th></tr></thead>
+    <tbody>${tecnicos.map((t, i) => `<tr>
+      <td style="color:var(--text3);font-family:var(--mono)">${i+1}</td>
+      <td><div class="tec-name" title="${t.tecnico}">${t.tecnico}</div></td>
+      <td style="font-family:var(--mono)">${t.total_services}</td>
+      <td style="font-family:var(--mono)">${t.q_reiterados}</td>
+      <td>${kpiBar(t.pct_reiterados)}</td>
+    </tr>`).join('')}</tbody>
+  </table>`;
+}
+
+function kpiRenderDetalle(detalle) {
+  const el = document.getElementById('kpi-panel-detalle');
+  if (!detalle.length) { el.innerHTML = '<div class="empty">Sin OTs reiteradas en el período actual</div>'; return; }
+  el.innerHTML = `<div style="overflow-x:auto"><table class="kpi-table">
+    <thead><tr>
+      <th>OT Origen</th><th>OT Reiterada</th><th>Técnico</th>
+      <th>DNI/ID</th><th>Dirección</th><th>Fecha Origen</th><th>Fecha Reit.</th><th>Días</th>
+    </tr></thead>
+    <tbody>${detalle.map(d => `<tr>
+      <td style="font-family:var(--mono);font-size:10px">${d.id_ot}</td>
+      <td style="font-family:var(--mono);font-size:10px">${d.id_ot_reiterado||'—'}</td>
+      <td><div class="tec-name" title="${d.tecnico}">${d.tecnico}</div></td>
+      <td style="font-family:var(--mono)">${d.numero_identificacion||'—'}</td>
+      <td>${d.calle||'—'}</td>
+      <td style="font-family:var(--mono)">${d.fecha_origen||'—'}</td>
+      <td style="font-family:var(--mono)">${d.fecha_reiterado||'—'}</td>
+      <td style="text-align:center;font-family:var(--mono);font-weight:700;color:${d.dias_a_reiterado<=7?'var(--red)':'var(--amber)'}">${d.dias_a_reiterado}d</td>
+    </tr>`).join('')}</tbody>
+  </table></div>`;
+}
+
+async function cargarKPI() {
+  try {
+    const r = await fetch('/api/kpi/reiterados');
+    const d = await r.json();
+    if (d.error) {
+      document.getElementById('kpi-cards').innerHTML =
+        `<div class="empty" style="color:var(--red);grid-column:1/-1">Error DB: ${d.error}</div>`;
+      return;
+    }
+    kpiRenderCards(d);
+    kpiRenderPeriodos(d.periodos);
+    kpiRenderTecnicos(d.tecnicos, d.periodo_actual);
+    kpiRenderDetalle(d.detalle);
+  } catch(e) {
+    document.getElementById('kpi-cards').innerHTML =
+      `<div class="empty" style="color:var(--red);grid-column:1/-1">Sin respuesta del servidor — verificá que dashboard.py esté corriendo</div>`;
+    console.error('[KPI]', e);
+  }
+}
+
+// ========= ONTs EXCLUIDAS =========
+async function cargarExcluidas() {
+  try { actualizarExcluidas(await (await fetch('/api/ont_excluidas')).json()); } catch(e) {}
+}
+
+// ========= PIPELINE =========
+let _corriendo = false;
+
+async function ejecutarPipeline(desde=1, dryRun=false) {
+  if (_corriendo) return;
+  const btn = document.getElementById('btn-run');
+  btn.disabled = true;
+  btn.textContent = '⏳ Corriendo...';
+  document.getElementById('btn-detener').style.display = 'inline-flex';
+  const r = await fetch('/api/ejecutar', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({desde, dry_run:dryRun})
+  });
+  const d = await r.json();
+  if (!d.ok) {
+    alert('Error: ' + (d.error||'desconocido'));
+    btn.disabled = false;
+    btn.textContent = '▶ Ejecutar Pipeline';
+    document.getElementById('btn-detener').style.display = 'none';
+  }
+}
+
+async function detenerPipeline() {
+  if (!confirm('¿Detener el pipeline?')) return;
+  await fetch('/api/detener', {method:'POST'});
+}
+
+function abrirModalRun() {
+  document.getElementById('modal-run').style.display = 'flex';
+}
+
+function cerrarModal() {
+  document.getElementById('modal-run').style.display = 'none';
+}
+
+function ejecutarConOpciones() {
+  const desde  = parseInt(document.getElementById('opt-desde').value);
+  const dryRun = document.getElementById('opt-dryrun').checked;
+  cerrarModal();
+  ejecutarPipeline(desde, dryRun);
+}
+
+// ========= POLLING =========
+async function cargarEstado() {
+  try {
+    const d = await (await fetch('/api/estado')).json();
+    _corriendo = d.corriendo;
+    const btn      = document.getElementById('btn-run');
+    const badge    = document.getElementById('pipeline-badge');
+    const btnDet   = document.getElementById('btn-detener');
+
+    if (_corriendo) {
+      btn.disabled = true; btn.textContent = '⏳ Corriendo...';
+      btnDet.style.display = 'inline-flex';
+      badge.className = 'status-badge status-corriendo'; badge.textContent = 'CORRIENDO';
+    } else {
+      btn.disabled = false; btn.textContent = '▶ Ejecutar Pipeline';
+      btnDet.style.display = 'none';
+      const tieneErrores = (d.etapas||[]).some(e => e.estado === 'FALLO');
+      if ((d.etapas||[]).length > 0) {
+        badge.className = 'status-badge ' + (tieneErrores ? 'status-fallo' : 'status-ok');
+        badge.textContent = tieneErrores ? 'CON ERRORES' : 'COMPLETADO';
+      } else {
+        badge.className = 'status-badge status-idle'; badge.textContent = 'INACTIVO';
+      }
+    }
+    if (d.corrida_id) {
+      const c = d.corrida_id;
+      document.getElementById('corrida-id').textContent =
+        `${c.slice(6,8)}/${c.slice(4,6)}/${c.slice(0,4)} ${c.slice(9,11)}:${c.slice(11,13)}`;
+    }
+    renderEtapas(d.etapas);
+  } catch(e) {}
+}
+
+async function cargarSchedule() {
+  try {
+    const d   = await (await fetch('/api/schedule')).json();
+    const job = (d.jobs||[])[0];
+    if (job) document.getElementById('proximo-schedule').textContent = `TAU auto: ${job.proximo}`;
+  } catch(e) {}
+}
+
+// ========= INIT =========
+async function init() {
+  renderEtapas([]);
+  await Promise.all([
+    cargarEstado(),
+    (async()=>{ actualizarMetricas(await (await fetch('/api/metricas')).json()); })(),
+    (async()=>{ actualizarML(await (await fetch('/api/ml_readiness')).json()); })(),
+    cargarExcluidas(),
+    cargarSchedule(),
+    cargarKPI(),
+  ]);
+
+  setInterval(cargarEstado,  5000);
+  setInterval(()=>fetch('/api/metricas').then(r=>r.json()).then(actualizarMetricas), 30000);
+  setInterval(()=>fetch('/api/ml_readiness').then(r=>r.json()).then(actualizarML), 120000);
+  setInterval(cargarExcluidas, 60000);
+  setInterval(cargarKPI, 300000);
+}
+
+init();
+</script>
+</body>
+</html>

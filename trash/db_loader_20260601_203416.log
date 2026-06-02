@@ -1,0 +1,52 @@
+2026-06-01 20:34:16,721 [INFO] DB: C:\Dx_db\pipeline.db
+2026-06-01 20:34:16,722 [INFO] Datos: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-06-01 20:34:16,725 [INFO] Archivos TAU v2 encontrados: 0
+2026-06-01 20:34:16,726 [INFO] TAU v2 — Total: {'leidas': 0, 'insertadas': 0, 'saltadas': 0}
+2026-06-01 20:34:16,726 [INFO] Archivos TAU v3 encontrados: 3
+2026-06-01 20:34:16,727 [INFO] Procesando TAU: final_con_tau_v3_20260531_123011.xlsx
+2026-06-01 20:34:17,013 [INFO]   fecha_consulta inferida: 2026-05-31 12:30:11
+2026-06-01 20:34:17,014 [INFO]   Filas: 3  Columnas mapeadas: 17
+2026-06-01 20:34:17,020 [INFO]   Ya hay 3 lecturas con esa fecha — salto archivo
+2026-06-01 20:34:17,021 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260531_123011.xlsx
+2026-06-01 20:34:17,170 [INFO]   Ya cargado (12 filas) — salto
+2026-06-01 20:34:17,171 [INFO]   Resumen ya cargado para final_con_tau_v3_20260531_123011.xlsx — skip
+2026-06-01 20:34:17,171 [INFO] Procesando TAU: final_con_tau_v3_20260531_173740.xlsx
+2026-06-01 20:34:17,198 [INFO]   fecha_consulta inferida: 2026-05-31 17:37:40
+2026-06-01 20:34:17,199 [INFO]   Filas: 4  Columnas mapeadas: 17
+2026-06-01 20:34:17,202 [INFO]   Ya hay 4 lecturas con esa fecha — salto archivo
+2026-06-01 20:34:17,202 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260531_173740.xlsx
+2026-06-01 20:34:17,384 [INFO]   Total: 535 filas | con rxOnt válido: 0
+2026-06-01 20:34:17,384 [INFO]   Insertadas: 0  Saltadas: 0
+2026-06-01 20:34:17,384 [INFO]   Resumen ya cargado para final_con_tau_v3_20260531_173740.xlsx — skip
+2026-06-01 20:34:17,385 [INFO] Procesando TAU: final_con_tau_v3_20260601_203110.xlsx
+2026-06-01 20:34:17,412 [INFO]   fecha_consulta inferida: 2026-06-01 20:31:10
+2026-06-01 20:34:17,412 [INFO]   Filas: 1  Columnas mapeadas: 17
+2026-06-01 20:34:17,416 [INFO]   Ya hay 1 lecturas con esa fecha — salto archivo
+2026-06-01 20:34:17,417 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260601_203110.xlsx
+2026-06-01 20:34:17,562 [INFO]   Ya cargado (2 filas) — salto
+2026-06-01 20:34:17,562 [INFO]   Resumen ya cargado para final_con_tau_v3_20260601_203110.xlsx — skip
+2026-06-01 20:34:17,562 [INFO] TAU v3 Detalle — Total: {'leidas': 8, 'insertadas': 0, 'saltadas': 8}
+2026-06-01 20:34:17,563 [INFO] TAU v3 Total   — Total: {'leidas': 1561, 'insertadas': 0, 'saltadas': 1026}
+2026-06-01 20:34:17,563 [INFO] Buscando ONTs resueltas en: final_con_tau_v3_20260601_203110.xlsx
+2026-06-01 20:34:17,741 [INFO]   ONTs resueltas: 0 de 72 en problema
+2026-06-01 20:34:17,742 [INFO] 
+2026-06-01 20:34:17,754 [INFO] ✅ Estados TAU normalizados: 0 registros
+2026-06-01 20:34:17,755 [INFO] 
+2026-06-01 20:34:17,778 [INFO] ============================================================
+2026-06-01 20:34:17,778 [INFO] ML READINESS
+2026-06-01 20:34:17,778 [INFO] ============================================================
+2026-06-01 20:34:17,779 [INFO]   ❌ dias_historial_tau: 37 días (desde 2026-04-25 hasta 2026-06-01)
+2026-06-01 20:34:17,779 [INFO]   ✅ positivos_con_tau: 911 labels positivos con lectura TAU
+2026-06-01 20:34:17,779 [INFO]   ✅ ots_con_rxont: 2632 OTs únicas con rx_ont no nulo
+2026-06-01 20:34:17,780 [INFO]   ⏳ ML no activo (2/3 condiciones). Pendiente: historial TAU: 37/90 días
+2026-06-01 20:34:17,780 [INFO] ============================================================
+2026-06-01 20:34:17,792 [INFO] ============================================================
+2026-06-01 20:34:17,793 [INFO] Estado de carga
+2026-06-01 20:34:17,793 [INFO] ============================================================
+2026-06-01 20:34:17,795 [INFO]   ot_intervenciones: 10,877
+2026-06-01 20:34:17,796 [INFO]   tau_lecturas:      21,445
+2026-06-01 20:34:17,797 [INFO]   Rango fechas:      2026-01-02 08:33:32  →  2026-05-30 15:42:59
+2026-06-01 20:34:17,811 [INFO]   Últimas fuentes:
+2026-06-01 20:34:17,811 [INFO]     final.xlsx: 10,877
+2026-06-01 20:34:17,817 [INFO]   TAU rango:         2026-04-25 15:33:21  →  2026-06-01T20:31:13
+2026-06-01 20:34:17,818 [INFO] Listo

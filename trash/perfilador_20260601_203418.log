@@ -1,0 +1,40 @@
+20:34:18 | INFO    | ════════════════════════════════════════════════════════════
+20:34:18 | INFO    | PERFILADOR DE TÉCNICOS v1.0
+20:34:18 | INFO    | Corrida: 2026-06-01T20:34:18
+20:34:18 | INFO    | ════════════════════════════════════════════════════════════
+20:34:18 | INFO    | Modo MVP — supervisor: FEDERICO GRAMAJO
+20:34:18 | INFO    | ✅ Tablas del perfilador verificadas
+20:34:18 | INFO    | ── Cargando datos ──
+20:34:18 | INFO    |    Excluidas 5 OTs por ont_excluidas
+20:34:18 | INFO    | ✅ Datos: 2581 OTs, 5887 lecturas TAU, 2515 seriales
+20:34:18 | INFO    | ── Calculando checkpoints por OT ──
+20:34:26 | INFO    | ✅ Detalle OT: 2574 OTs con checkpoints
+20:34:26 | INFO    | ── Detectando alertas tempranas ──
+20:34:26 | INFO    |    Sin alertas tempranas
+20:34:26 | INFO    | ── Detectando degradación TAU vs PAF ──
+20:34:26 | INFO    | ✅ Degradación TAU vs PAF: 1 alto, 0 medio, 0 bajo (delta >5/1 | >3/0 | >2/0)
+20:34:26 | INFO    |    +1 alertas nuevas por degradación vs PAF
+20:34:26 | INFO    | ── Analizando infraestructura ──
+20:34:26 | INFO    |    Sin alertas de infraestructura
+20:34:26 | INFO    | ── Detectando clientes en ciclo ──
+20:34:26 | INFO    |    Sin clientes en ciclo
+20:34:26 | INFO    | ── Calculando perfil por técnico ──
+20:34:29 | INFO    | ✅ Perfil: 12 técnicos procesados
+20:34:29 | INFO    | ── Guardando en DB ──
+20:34:29 | INFO    |    ✅ perfil_tecnicos: 12 filas → DB
+20:34:30 | INFO    |    ✅ perfil_detalle_ot: 2574 filas → DB
+20:34:30 | INFO    |    ✅ alertas_tempranas: 1 filas → DB
+20:34:30 | INFO    | ── Exportando ──
+20:34:30 | INFO    | ✅ JSON exportado: C:\Dx_pipeline\datos\perfilador\perfil_20260601.json
+20:34:31 | INFO    | ✅ Excel exportado: C:\Dx_pipeline\datos\perfilador\perfil_20260601.xlsx
+20:34:31 | INFO    | ════════════════════════════════════════════════════════════
+20:34:31 | INFO    | RESUMEN
+20:34:31 | INFO    |   Técnicos:         12
+20:34:31 | INFO    |   OTs detalladas:   2574
+20:34:31 | INFO    |   Alertas tempra:   1
+20:34:31 | INFO    |   Infra (ports):    0
+20:34:31 | INFO    |   Clientes ciclo:   0
+20:34:31 | INFO    |   JSON: C:\Dx_pipeline\datos\perfilador\perfil_20260601.json
+20:34:31 | INFO    |   Excel: C:\Dx_pipeline\datos\perfilador\perfil_20260601.xlsx
+20:34:31 | INFO    | ════════════════════════════════════════════════════════════
+20:34:31 | INFO    | ✅ Perfilador completado

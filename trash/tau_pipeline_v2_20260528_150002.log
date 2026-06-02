@@ -1,0 +1,155 @@
+2026-05-28 15:00:02,566 [INFO] =======================================================
+2026-05-28 15:00:02,567 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-28 15:00:02,567 [INFO] =======================================================
+2026-05-28 15:00:02,567 [INFO] Script dir: C:\Dx_pipeline
+2026-05-28 15:00:02,569 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-28 15:00:02,569 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-28 15:00:02,570 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-28 15:00:04,140 [INFO] Total filas: 2629
+2026-05-28 15:00:04,144 [INFO] ==================================================
+2026-05-28 15:00:04,144 [INFO] Configuración activa:
+2026-05-28 15:00:04,144 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-28 15:00:04,145 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-28 15:00:04,145 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-28 15:00:04,145 [INFO]   WA modo:  PRUEBA
+2026-05-28 15:00:04,145 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-28 15:00:04,145 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-28 15:00:04,146 [INFO] ==================================================
+2026-05-28 15:00:04,154 [INFO] TAU  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 553/2629 filas
+2026-05-28 15:00:04,171 [INFO] ONTs excluidas: 1 filtradas (4 en lista) — quedan 552
+2026-05-28 15:00:04,177 [INFO] Cache de localización: 693 ONTs conocidas
+2026-05-28 15:00:04,181 [INFO] Delta: 63 nuevas + 489 en cache = 552 total
+2026-05-28 15:00:04,183 [INFO] Token en cache: expira en 16.5h  (legajo=u178516)
+2026-05-28 15:00:04,183 [INFO] Fase LOCALIZAR: 63 ONTs (LastMetricsByOnt)
+2026-05-28 15:01:06,340 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:01:16,751 [INFO]   [50/63]  elapsed:73s  eta:19s
+2026-05-28 15:01:44,938 [INFO] Fase LOCALIZAR: 0/63 localizadas con OLT
+2026-05-28 15:01:44,977 [INFO] Cache actualizado: 693 ONTs
+2026-05-28 15:01:45,143 [INFO] Fase ESTADO: consultando metricsGrid en 439 puerto(s)...
+2026-05-28 15:02:23,363 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:03:08,876 [INFO]   [20/439] puertos consultados
+2026-05-28 15:04:53,894 [INFO]   [40/439] puertos consultados
+2026-05-28 15:05:43,849 [INFO]   [60/439] puertos consultados
+2026-05-28 15:06:36,750 [INFO]   [80/439] puertos consultados
+2026-05-28 15:07:47,867 [INFO]   [100/439] puertos consultados
+2026-05-28 15:08:38,848 [INFO]   [120/439] puertos consultados
+2026-05-28 15:08:59,365 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:10:05,251 [INFO]   [140/439] puertos consultados
+2026-05-28 15:11:23,260 [INFO]   [160/439] puertos consultados
+2026-05-28 15:13:00,076 [INFO]   [180/439] puertos consultados
+2026-05-28 15:14:46,873 [INFO]   [200/439] puertos consultados
+2026-05-28 15:16:01,677 [INFO]   [220/439] puertos consultados
+2026-05-28 15:16:54,868 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:17:18,254 [INFO]   [240/439] puertos consultados
+2026-05-28 15:18:11,396 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:18:44,360 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:19:13,166 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:19:38,507 [INFO]   [260/439] puertos consultados
+2026-05-28 15:21:08,754 [INFO]   [280/439] puertos consultados
+2026-05-28 15:22:17,885 [INFO]   [300/439] puertos consultados
+2026-05-28 15:23:26,621 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:23:54,343 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:24:40,760 [INFO]   [320/439] puertos consultados
+2026-05-28 15:24:54,749 [WARNING] metricsGrid vacío para BUAR01/6/3
+2026-05-28 15:25:50,869 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:26:19,157 [INFO]   [340/439] puertos consultados
+2026-05-28 15:27:14,346 [INFO]   [360/439] puertos consultados
+2026-05-28 15:28:10,756 [INFO]   [380/439] puertos consultados
+2026-05-28 15:28:57,381 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:30:15,229 [INFO]   [400/439] puertos consultados
+2026-05-28 15:31:32,248 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:31:57,401 [INFO]   Backoff: esperando 10s (intento 2)
+2026-05-28 15:32:55,427 [INFO]   [420/439] puertos consultados
+2026-05-28 15:33:55,777 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 15:35:08,056 [INFO] Fase ESTADO completada. Distribución:
+2026-05-28 15:35:08,056 [INFO]     OK: 472
+2026-05-28 15:35:08,056 [INFO]     DESCONOCIDO: 66
+2026-05-28 15:35:08,056 [INFO]     REDUCED_ROBUSTNESS: 6
+2026-05-28 15:35:08,056 [INFO]     SWITCHED_OFF: 6
+2026-05-28 15:35:08,056 [INFO]     UNKNOW: 2
+2026-05-28 15:35:08,151 [INFO] Fase RESCATE: 5 ONTs en cache de inalcanzables (skip)
+2026-05-28 15:35:08,151 [INFO] Fase RESCATE: 61 ONTs → gpon/values (timeout=5s, max_retry=1)
+2026-05-28 15:35:13,307 [ERROR] ONT 485754437BE4BCB6 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:35:18,751 [ERROR] ONT 485754435434E8B7 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:35:24,227 [ERROR] ONT 4857544358F583AC — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:35:29,706 [ERROR] ONT 485754435BFF70B3 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:35:35,166 [ERROR] ONT 485754437758B9AA — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:35:40,623 [ERROR] ONT 4857544301B5F2AD — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:35:46,067 [ERROR] ONT 414C434CFBD9D1D2 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:35:51,523 [ERROR] ONT 4857544356C8D2B7 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:35:56,595 [INFO]   ✅ 48575443EE16EBAE: DESCONOCIDO → OK (rxOnt=-17.9 dBm)
+2026-05-28 15:35:59,815 [INFO]   ✅ 5445414E192905E2: DESCONOCIDO → OK (rxOnt=-19.6 dBm)
+2026-05-28 15:36:05,128 [ERROR] ONT 48575443B151D5B0 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:36:10,580 [ERROR] ONT 485754436177C3B6 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:36:16,030 [ERROR] ONT 414C434CFBE54F3F — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:36:21,499 [ERROR] ONT 48575443F60412AE — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:36:26,428 [INFO]   ✅ 414C434CFBDA1665: DESCONOCIDO → OK (rxOnt=-15.0 dBm)
+2026-05-28 15:36:29,527 [INFO]   ✅ 48575443B59CB3B3: DESCONOCIDO → OK (rxOnt=-17.6 dBm)
+2026-05-28 15:36:30,337 [INFO]   ✅ 48575443C54844B3: DESCONOCIDO → OK (rxOnt=-17.4 dBm)
+2026-05-28 15:36:31,062 [INFO]   ✅ 485754438061F4A3: DESCONOCIDO → OK (rxOnt=-20.1 dBm)
+2026-05-28 15:36:31,859 [INFO]   ✅ 414C434CB262F6F0: DESCONOCIDO → OK (rxOnt=-20.0 dBm)
+2026-05-28 15:36:33,475 [INFO]   ✅ 485754431586A2AB: DESCONOCIDO → OK (rxOnt=-18.4 dBm)
+2026-05-28 15:36:34,741 [INFO]   ✅ 48575443542E11B7: DESCONOCIDO → OK (rxOnt=-21.4 dBm)
+2026-05-28 15:36:35,955 [INFO]   ✅ 4857544373FD4EB0: DESCONOCIDO → OK (rxOnt=-18.8 dBm)
+2026-05-28 15:36:36,598 [INFO]   ✅ 48575443A71DA7AE: DESCONOCIDO → OK (rxOnt=-15.8 dBm)
+2026-05-28 15:36:37,217 [INFO]   ✅ 485754435873CBAC: DESCONOCIDO → OK (rxOnt=-23.2 dBm)
+2026-05-28 15:36:37,847 [INFO]   ✅ 534D42530045739F: DESCONOCIDO → OK (rxOnt=-16.6 dBm)
+2026-05-28 15:36:38,681 [INFO]   ✅ 48575443616BBAB6: DESCONOCIDO → OK (rxOnt=-20.4 dBm)
+2026-05-28 15:36:39,808 [INFO]   ✅ 48575443A56AC3AE: DESCONOCIDO → OK (rxOnt=-21.7 dBm)
+2026-05-28 15:36:40,485 [INFO]   ✅ 414C434CB2B690D8: DESCONOCIDO → OK (rxOnt=-17.4 dBm)
+2026-05-28 15:36:41,415 [INFO]   ✅ 414C434CFBDA2D54: DESCONOCIDO → OK (rxOnt=-13.9 dBm)
+2026-05-28 15:36:42,146 [INFO]   ✅ ALCLB49533EE: DESCONOCIDO → OK (rxOnt=-18.4 dBm)
+2026-05-28 15:36:43,688 [INFO]   ✅ 48575443593287AC: DESCONOCIDO → OK (rxOnt=-20.9 dBm)
+2026-05-28 15:36:44,418 [INFO]   ✅ ALCLFBFEBBF0: DESCONOCIDO → OK (rxOnt=-19.1 dBm)
+2026-05-28 15:36:45,192 [INFO]   ✅ ALCLB47949D6: DESCONOCIDO → OK (rxOnt=-21.6 dBm)
+2026-05-28 15:36:45,828 [INFO]   ✅ 48575443E47956AE: DESCONOCIDO → OK (rxOnt=-20.6 dBm)
+2026-05-28 15:36:46,544 [INFO]   ✅ 48575443618131B6: DESCONOCIDO → OK (rxOnt=-22.4 dBm)
+2026-05-28 15:36:47,521 [INFO]   ✅ 4857544368E79EAF: DESCONOCIDO → OK (rxOnt=-18.9 dBm)
+2026-05-28 15:36:48,432 [INFO]   ✅ ALCLFBD9DF05: DESCONOCIDO → OK (rxOnt=-20.8 dBm)
+2026-05-28 15:36:53,742 [ERROR] ONT 48575443F95B04AF — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:36:55,546 [INFO]   ✅ ALCLB47B58EA: DESCONOCIDO → OK (rxOnt=-18.4 dBm)
+2026-05-28 15:36:57,661 [INFO]   ✅ 414C434CB261DCAD: DESCONOCIDO → OK (rxOnt=-19.8 dBm)
+2026-05-28 15:36:58,292 [INFO]   ✅ ALCLB262CBB2: DESCONOCIDO → OK (rxOnt=-18.9 dBm)
+2026-05-28 15:36:59,689 [INFO]   ✅ 48575443F6643AAF: DESCONOCIDO → OK (rxOnt=-16.4 dBm)
+2026-05-28 15:37:02,592 [INFO]   ✅ 48575443542840B7: DESCONOCIDO → OK (rxOnt=-20.6 dBm)
+2026-05-28 15:37:03,178 [INFO]   ✅ 48575443F6053FAE: DESCONOCIDO → OK (rxOnt=-19.8 dBm)
+2026-05-28 15:37:04,443 [INFO]   ✅ 414C434CB4077FE5: DESCONOCIDO → OK (rxOnt=-23.0 dBm)
+2026-05-28 15:37:05,327 [INFO]   ✅ 534D425300456D73: DESCONOCIDO → OK (rxOnt=-20.2 dBm)
+2026-05-28 15:37:06,402 [INFO]   ✅ 48575443C1EF89B3: DESCONOCIDO → OK (rxOnt=-21.5 dBm)
+2026-05-28 15:37:07,094 [INFO]   ✅ 48575443A71401AE: DESCONOCIDO → OK (rxOnt=-17.5 dBm)
+2026-05-28 15:37:07,716 [INFO]   ✅ 48575443157DECAB: DESCONOCIDO → OK (rxOnt=-20.8 dBm)
+2026-05-28 15:37:07,716 [INFO]   [50/61] rescatadas:36
+2026-05-28 15:37:11,267 [INFO]   ✅ 414C434CFBFEBF24: DESCONOCIDO → OK (rxOnt=-17.5 dBm)
+2026-05-28 15:37:11,970 [INFO]   ✅ 485754437BF434B6: DESCONOCIDO → OK (rxOnt=-22.1 dBm)
+2026-05-28 15:37:12,888 [INFO]   ✅ 4857544310764BB3: DESCONOCIDO → OK (rxOnt=-22.4 dBm)
+2026-05-28 15:37:14,321 [INFO]   ✅ 48575443369D91B7: DESCONOCIDO → OK (rxOnt=-20.3 dBm)
+2026-05-28 15:37:19,642 [ERROR] ONT 534D425300263136 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:37:25,072 [ERROR] ONT 4857544357B2DEAF — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:37:30,483 [INFO]   ✅ ALCLB4934FE4: DESCONOCIDO → OK (rxOnt=-17.5 dBm)
+2026-05-28 15:37:35,804 [ERROR] ONT 534D4253001E7792 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 15:37:42,179 [INFO]   ✅ 48575443542A21B7: UNKNOW → OK (rxOnt=-16.4 dBm)
+2026-05-28 15:37:42,521 [INFO]   16 ONTs agregadas a cache de inalcanzables (no se reintentarán por 7 días)
+2026-05-28 15:37:42,647 [INFO] Fase RESCATE completada: 42 reclasificadas de 61
+2026-05-28 15:37:42,648 [INFO]   OK: 42
+2026-05-28 15:37:42,649 [INFO]   DESCONOCIDO: 18
+2026-05-28 15:37:42,649 [INFO]   UNKNOW: 1
+2026-05-28 15:37:42,665 [INFO] Filtradas (DEGRADED + INTERRUPTED): 0 de 552
+2026-05-28 15:37:42,761 [INFO] Generando Resumen_por_Tecnico...
+2026-05-28 15:37:42,878 [INFO]   Técnicos en resumen: 9
+2026-05-28 15:37:43,332 [INFO] Generando Excels por supervisor...
+2026-05-28 15:37:43,367 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (9 técnicos, 0 a verificar)
+2026-05-28 15:37:43,367 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\analisis_v3_20260528_153742
+2026-05-28 15:37:43,571 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-28 15:37:43,571 [INFO]   1 informes ejecutivos en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260528_153742
+2026-05-28 15:37:43,574 [INFO] =======================================================
+2026-05-28 15:37:43,574 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_v3_20260528_153742.xlsx
+2026-05-28 15:37:43,575 [INFO]   Total:          552 filas
+2026-05-28 15:37:43,575 [INFO]   Estado del servicio (TODAS las OTs):
+2026-05-28 15:37:43,576 [INFO]     OK: 514
+2026-05-28 15:37:43,576 [INFO]     REDUCED_ROBUSTNESS: 6
+2026-05-28 15:37:43,577 [INFO]     SWITCHED_OFF: 6
+2026-05-28 15:37:43,577 [INFO]     UNKNOW: 1
+2026-05-28 15:37:43,578 [INFO]     DESCONOCIDO: 25
+2026-05-28 15:37:43,578 [INFO]   Sin_Senal_ONT (DEGRADED+INTERRUPTED): 0 filas
+2026-05-28 15:37:43,578 [INFO]   Cache loc:      693 ONTs
+2026-05-28 15:37:43,578 [INFO] Proceso finalizado v3

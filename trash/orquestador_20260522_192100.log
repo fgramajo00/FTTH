@@ -1,0 +1,21 @@
+2026-05-22 19:21:00,597 [INFO] =======================================================
+2026-05-22 19:21:00,598 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-22 19:21:00,599 [INFO] Región Tucumán | 22/05/2026 19:21
+2026-05-22 19:21:00,599 [INFO] =======================================================
+2026-05-22 19:21:00,607 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-22 19:21:00,607 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-22 19:21:00,608 [INFO] Etapas a correr: [1, 2, 3, 4, 5, 6]
+2026-05-22 19:21:00,608 [INFO] Corrida ID: 20260522_192100
+2026-05-22 19:21:00,609 [INFO] 
+=======================================================
+2026-05-22 19:21:00,609 [INFO] ETAPA 1 — INSUMOS
+2026-05-22 19:21:00,609 [INFO] =======================================================
+2026-05-22 19:21:00,613 [INFO]   Corriendo: descargar_insumos.py 
+2026-05-22 19:22:59,553 [INFO]   Corriendo: procesar_unificado.py 
+2026-05-22 19:29:42,704 [ERROR]   procesar_unificado.py terminó con código 1
+2026-05-22 19:29:42,718 [ERROR] ❌ Pipeline abortado en Etapa 1
+2026-05-22 19:29:42,719 [INFO] 
+=======================================================
+2026-05-22 19:29:42,720 [INFO] Pipeline finalizado: 8.7 minutos
+2026-05-22 19:29:42,721 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260522_192100.log
+2026-05-22 19:29:42,721 [INFO] =======================================================

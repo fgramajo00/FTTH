@@ -1,0 +1,54 @@
+2026-05-19 15:00:00,340 [INFO] =======================================================
+2026-05-19 15:00:00,340 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-19 15:00:00,340 [INFO] Región Tucumán | 19/05/2026 15:00
+2026-05-19 15:00:00,340 [INFO] =======================================================
+2026-05-19 15:00:00,348 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-19 15:00:00,348 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-19 15:00:00,348 [INFO] Etapas a correr: [4, 5, 6]
+2026-05-19 15:00:00,348 [INFO] Corrida ID: 20260519_150000
+2026-05-19 15:00:00,349 [INFO] 
+=======================================================
+2026-05-19 15:00:00,349 [INFO] ETAPA 4 — TAU
+2026-05-19 15:00:00,349 [INFO] =======================================================
+2026-05-19 15:00:00,349 [INFO]   tau_problematicas_v3.py maneja el login de TAU internamente.
+2026-05-19 15:00:00,349 [INFO]   Escaneá el QR cuando Edge se abra solo.
+2026-05-19 15:00:00,352 [INFO]   Corriendo: tau_problematicas_v3.py 
+2026-05-19 15:19:29,281 [INFO]   Cargando lecturas TAU a pipeline.db...
+2026-05-19 15:19:29,296 [INFO]   Corriendo: db_loader.py --solo-tau
+2026-05-19 15:19:31,860 [INFO]   ✅ Etapa 4 OK (1172s)
+2026-05-19 15:19:31,863 [INFO] 
+=======================================================
+2026-05-19 15:19:31,864 [INFO] ETAPA 5 — ALERTAS
+2026-05-19 15:19:31,864 [INFO] =======================================================
+2026-05-19 15:19:31,955 [INFO]   7 alertas generadas
+2026-05-19 15:19:31,955 [INFO]     ⚠ [infraestructura] OLT BUAR01: 23 de 23 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-19 15:19:31,956 [INFO]     ⚠ [infraestructura] OLT YERN01: 9 de 9 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-19 15:19:31,956 [INFO]     ⚠ [infraestructura] OLT VLU701: 4 de 4 ONTs INTERRUPTED (100%) — posible problema de infraestructura
+2026-05-19 15:19:31,956 [INFO]     ℹ [cliente] Cliente DNI 70234451: 13 OTs en 60 días — problema estructural, no del técnico
+2026-05-19 15:19:31,957 [INFO]     ℹ [cliente] Cliente DNI 67542808: 8 OTs en 60 días — problema estructural, no del técnico
+2026-05-19 15:19:31,958 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-05-19 15:19:31,958 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 63 vs 153 semana anterior (-59%)
+2026-05-19 15:19:31,964 [INFO]   ✅ Etapa 5 OK (0s)
+2026-05-19 15:19:31,964 [INFO] 
+=======================================================
+2026-05-19 15:19:31,964 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-19 15:19:31,965 [INFO] =======================================================
+2026-05-19 15:19:31,966 [INFO]   Generando informes por supervisor...
+2026-05-19 15:19:31,966 [INFO]   Corriendo: generar_informe.py 
+2026-05-19 15:19:33,966 [INFO]   Generando mails por supervisor...
+2026-05-19 15:19:33,967 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-19 15:19:35,311 [INFO]   Enviando mails a supervisores...
+2026-05-19 15:19:35,313 [INFO]   Corriendo: enviar_mails.py 
+2026-05-19 15:19:43,403 [INFO]   Enviando resumen gerencial...
+2026-05-19 15:19:43,405 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-19 15:19:44,331 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-19 15:19:44,335 [INFO]   Consultando técnicos con casos activos...
+2026-05-19 15:19:44,635 [INFO]   1 técnicos con casos activos
+2026-05-19 15:19:45,879 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AOlEaQz0Bvu_PlYjckgY5OR"}}
+2026-05-19 15:19:45,881 [INFO]   WhatsApp: 0 enviados | 1 errores | 0 sin contacto
+2026-05-19 15:19:45,883 [INFO]   ✅ Etapa 6 OK (14s)
+2026-05-19 15:19:45,884 [INFO] 
+=======================================================
+2026-05-19 15:19:45,884 [INFO] Pipeline finalizado: 19.8 minutos
+2026-05-19 15:19:45,884 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260519_150000.log
+2026-05-19 15:19:45,884 [INFO] =======================================================

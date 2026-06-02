@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agente de Calidad FTTH — Tucumán</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:        #f0f2f5;
+    --bg2:       #f8f9fa;
+    --bg3:       #ffffff;
+    --border:    #e2e6ea;
+    --border2:   #d1d5db;
+    --accent:    #005a8c;
+    --accent2:   #0077b6;
+    --warn:      #d97706;
+    --danger:    #dc2626;
+    --ok:        #10b981;
+    --text:      #1a1d21;
+    --text2:     #4b5563;
+    --text3:     #9ca3af;
+    --mono:      'IBM Plex Mono', monospace;
+    --sans:      'IBM Plex Sans', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  /* ── Header ── */
+  header {
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+    padding: 0 24px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo-icon {
+    width: 32px;
+    height: 32px;
+    background: var(--accent2);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mono);
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: -1px;
+  }
+
+  .logo-text {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text);
+    letter-spacing: 0.5px;
+  }
+
+  .logo-sub {
+    font-size: 11px;
+    color: var(--text2);
+    font-family: var(--mono);
+    margin-top: 1px;
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--text3);
+    transition: background 0.3s;
+  }
+  .status-dot.connected { background: var(--ok); box-shadow: 0 0 6px var(--ok); }
+
+  .supervisor-badge {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--accent2);
+    background: rgba(0,119,182,0.08);
+    border: 1px solid rgba(0,119,182,0.2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    display: none;
+  }
+
+  .btn-limpiar {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text2);
+    background: none;
+    border: 1px solid var(--border2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+    transition: all 0.2s;
+  }
+  .btn-limpiar:hover { color: var(--text); border-color: var(--text2); }
+
+  /* ── Botón descargas ── */
+  .btn-descargas {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--ok);
+    background: rgba(16,185,129,0.06);
+    border: 1px solid rgba(16,185,129,0.25);
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+    transition: all 0.2s;
+  }
+  .btn-descargas:hover { background: rgba(16,185,129,0.12); border-color: var(--ok); }
+
+/* ── Panel de descargas ── */
+  #panel-descargas {
+    position: fixed;
+    top: 56px;
+    right: -340px;
+    width: 320px;
+    height: calc(100vh - 56px);
+    background: var(--bg3);
+    border-left: 1px solid var(--border);
+    box-shadow: -4px 0 16px rgba(0,0,0,0.06);
+    z-index: 50;
+    transition: right 0.25s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  #panel-descargas.abierto { right: 0; }
+
+  .panel-header {
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .panel-titulo {
+    font-size: 11px;
+    font-family: var(--mono);
+    color: var(--text2);
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+  }
+  .panel-cerrar {
+    background: none;
+    border: none;
+    color: var(--text3);
+    cursor: pointer;
+    font-size: 15px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: all 0.15s;
+  }
+  .panel-cerrar:hover { color: var(--text); background: var(--bg); }
+
+  .panel-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px 0;
+  }
+  .panel-body::-webkit-scrollbar { width: 3px; }
+  .panel-body::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+  .grupo-titulo {
+    font-size: 10px;
+    font-family: var(--mono);
+    color: var(--text3);
+    letter-spacing: 1px;
+    padding: 10px 20px 4px;
+    text-transform: uppercase;
+  }
+
+  .archivo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    transition: background 0.12s;
+    border-bottom: 1px solid var(--bg);
+  }
+  .archivo-item:hover { background: #f0f4f8; }
+
+  .archivo-info { flex: 1; min-width: 0; }
+  .archivo-nombre {
+    font-size: 12px;
+    font-family: var(--mono);
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .archivo-fecha { font-size: 11px; color: var(--text3); margin-top: 2px; }
+
+  .btn-bajar {
+    font-size: 11px;
+    font-family: var(--mono);
+    color: var(--ok);
+    background: rgba(16,185,129,0.08);
+    border: 1px solid rgba(16,185,129,0.2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: all 0.15s;
+  }
+  .btn-bajar:hover { background: rgba(16,185,129,0.15); border-color: var(--ok); }
+
+  .panel-msg {
+    padding: 20px;
+    font-size: 12px;
+    color: var(--text3);
+    font-family: var(--mono);
+  }
+
+  .tipo-tag {
+    display: inline-block;
+    font-size: 9px;
+    font-family: var(--mono);
+    padding: 1px 5px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.3px;
+  }
+  .tag-perfil   { background: rgba(0,119,182,0.1);  color: var(--accent2); }
+  .tag-informe  { background: rgba(217,119,6,0.1);  color: var(--warn); }
+  .tag-tau      { background: rgba(16,185,129,0.1); color: var(--ok); }
+  .tag-analisis { background: rgba(139,92,246,0.1); color: #7c3aed; }
+
+  /* ── Login screen ── */
+  #login-screen {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .login-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px;
+    width: 380px;
+  }
+
+  .login-title {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+
+  .login-sub {
+    font-size: 13px;
+    color: var(--text2);
+    margin-bottom: 28px;
+    line-height: 1.5;
+  }
+
+  .login-label {
+    font-size: 11px;
+    font-family: var(--mono);
+    color: var(--text2);
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .login-select {
+    width: 100%;
+    background: var(--bg3);
+    border: 1px solid var(--border2);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    outline: none;
+    margin-bottom: 20px;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236e7c8a' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+  }
+  .login-select:focus { border-color: var(--accent2); }
+
+  .btn-ingresar {
+    width: 100%;
+    background: var(--accent2);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 11px;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+    letter-spacing: 0.3px;
+  }
+  .btn-ingresar:hover { background: var(--accent); }
+  .btn-ingresar:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  /* ── Chat screen ── */
+  #chat-screen {
+    flex: 1;
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  #mensajes {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    scroll-behavior: smooth;
+  }
+
+  #mensajes::-webkit-scrollbar { width: 4px; }
+  #mensajes::-webkit-scrollbar-track { background: transparent; }
+  #mensajes::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+  /* Mensaje inicial del sistema */
+  .msg-sistema {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent2);
+    border-radius: 8px;
+    padding: 16px 20px;
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.6;
+  }
+
+  .msg-sistema strong { color: var(--accent); font-weight: 500; }
+
+  /* Sugerencias */
+  .sugerencias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .sugerencia {
+    font-size: 12px;
+    font-family: var(--mono);
+    color: var(--text2);
+    background: #e8ebef;
+    border: 1px solid var(--border2);
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .sugerencia:hover { color: var(--accent); border-color: var(--accent2); }
+
+  /* Mensajes del usuario */
+  .msg-user {
+    align-self: flex-end;
+    max-width: 70%;
+    background: var(--accent2);
+    border: 1px solid var(--accent2);
+    border-radius: 8px 8px 2px 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #ffffff;
+  }
+
+  /* Mensajes del agente */
+  .msg-agente {
+    align-self: flex-start;
+    max-width: 85%;
+    display: flex;
+    gap: 12px;
+  }
+
+  .agente-avatar {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .agente-bubble {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 2px 8px 8px 8px;
+    padding: 14px 18px;
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: var(--text);
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* Estilos dentro de la respuesta del agente */
+  .agente-bubble strong { color: var(--warn); font-weight: 600; }
+  .agente-bubble code {
+    font-family: var(--mono);
+    font-size: 12px;
+    background: #e8ebef;
+    padding: 1px 5px;
+    border-radius: 3px;
+    color: var(--accent);
+  }
+
+  /* Indicador de typing */
+  .typing {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 12px 18px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 2px 8px 8px 8px;
+  }
+  .typing span {
+    width: 6px;
+    height: 6px;
+    background: var(--text3);
+    border-radius: 50%;
+    animation: pulse 1.2s ease-in-out infinite;
+  }
+  .typing span:nth-child(2) { animation-delay: 0.2s; }
+  .typing span:nth-child(3) { animation-delay: 0.4s; }
+  @keyframes pulse {
+    0%, 100% { opacity: 0.3; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1); }
+  }
+
+  /* ── Input area ── */
+  #input-area {
+    background: var(--bg2);
+    border-top: 1px solid var(--border);
+    padding: 16px 24px;
+    flex-shrink: 0;
+  }
+
+  .input-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+  }
+
+  #input-msg {
+    flex: 1;
+    background: var(--bg3);
+    border: 1px solid var(--border2);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    padding: 11px 14px;
+    border-radius: 6px;
+    outline: none;
+    resize: none;
+    max-height: 120px;
+    min-height: 44px;
+    line-height: 1.5;
+    transition: border-color 0.2s;
+  }
+  #input-msg:focus { border-color: var(--accent2); }
+  #input-msg::placeholder { color: var(--text3); }
+
+  #btn-send {
+    width: 44px;
+    height: 44px;
+    background: var(--accent2);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: background 0.2s;
+  }
+  #btn-send:hover { background: var(--accent); }
+  #btn-send:disabled { opacity: 0.4; cursor: not-allowed; }
+  #btn-send svg { width: 18px; height: 18px; fill: #fff; }
+
+  .input-hint {
+    font-size: 11px;
+    color: var(--text3);
+    margin-top: 8px;
+    font-family: var(--mono);
+  }
+
+  /* ── Error toast ── */
+  #error-toast {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--danger);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 13px;
+    display: none;
+    z-index: 100;
+  }
+
+  /* ══════════════════════════════════════════
+     AVATAR AI AGENT — Animaciones
+     ══════════════════════════════════════════ */
+
+  /* Glow aura que respira */
+  .av-glow { animation: av-breathe 3s ease-in-out infinite; }
+  @keyframes av-breathe {
+    0%, 100% { opacity: .25; }
+    50%      { opacity: .55; }
+  }
+
+  /* Brillo de ojos */
+  .av-eye-shine { animation: av-shine 4s ease-in-out infinite; }
+  @keyframes av-shine {
+    0%, 100% { opacity: .6; }
+    50%      { opacity: 1; }
+  }
+
+  /* Órbita */
+  .av-orbit { animation: av-orbit-spin 6s linear infinite; transform-origin: 22px 22px; }
+  @keyframes av-orbit-spin {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  /* ── IDLE: parpadeo sutil ── */
+  .avatar-idle .av-eyelid { animation: av-blink 4s ease-in-out infinite; }
+  @keyframes av-blink {
+    0%, 92%, 100% { transform: scaleY(0); }
+    94%, 98%      { transform: scaleY(1); }
+  }
+
+  /* ── THINKING: ojos buscan, antena pulsa, órbita rápida ── */
+  .avatar-thinking .av-eye-l,
+  .avatar-thinking .av-eye-r {
+    animation: av-look 1.5s ease-in-out infinite;
+  }
+  @keyframes av-look {
+    0%, 100% { transform: translateX(0); }
+    30%      { transform: translateX(1.5px); }
+    70%      { transform: translateX(-1.5px); }
+  }
+  .avatar-thinking .av-glow {
+    animation: av-think-glow .8s ease-in-out infinite;
+  }
+  @keyframes av-think-glow {
+    0%, 100% { opacity: .3; }
+    50%      { opacity: .7; }
+  }
+  .avatar-thinking .av-antenna-dot {
+    animation: av-ant-pulse .6s ease infinite alternate;
+  }
+  @keyframes av-ant-pulse {
+    0%   { r: 1.5; opacity: .5; }
+    100% { r: 2.5; opacity: 1; }
+  }
+  .avatar-thinking .av-orbit { animation-duration: 2s; }
+  .avatar-thinking .av-eyelid { animation: none; transform: scaleY(0); }
+
+  /* ── SPEAKING: boca habla, glow estable, ojos grandes ── */
+  .avatar-speaking .av-mouth-path {
+    animation: av-speak .35s ease-in-out infinite alternate;
+  }
+  @keyframes av-speak {
+    0%   { d: path("M15 30 Q22 33 29 30"); }
+    100% { d: path("M15 30 Q22 36 29 30"); }
+  }
+  .avatar-speaking .av-glow {
+    animation: av-speak-glow 1s ease-in-out infinite;
+  }
+  @keyframes av-speak-glow {
+    0%, 100% { opacity: .35; }
+    50%      { opacity: .65; }
+  }
+  .avatar-speaking .av-orbit { animation-duration: 4s; }
+  .avatar-speaking .av-eyelid { animation: none; transform: scaleY(0); }
+  .avatar-speaking .av-eye-l ellipse,
+  .avatar-speaking .av-eye-r ellipse {
+    rx: 3.2;
+    ry: 3;
+  }
+
+  /* ── Badge de alertas en botón informes ── */
+  .btn-descargas {
+    position: relative;
+  }
+  .btn-descargas .alert-badge {
+    display: none;
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #EF4444;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 999px;
+    min-width: 18px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+    padding: 0 4px;
+    box-shadow: 0 0 0 2px white;
+    z-index: 10;
+  }
+  .btn-descargas.tiene-alertas {
+    background: #EF4444 !important;
+    border-color: #DC2626 !important;
+    color: white !important;
+    animation: pulso-alerta 1.5s ease-in-out infinite;
+  }
+  .btn-descargas.tiene-alertas .alert-badge {
+    display: block;
+  }
+  @keyframes pulso-alerta {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(239,68,68,0.5); }
+    50%       { box-shadow: 0 0 0 6px rgba(239,68,68,0); }
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo">
+    <div class="logo-icon">DX</div>
+    <div>
+      <div class="logo-text">Agente de Calidad FTTH</div>
+      <div class="logo-sub">Tucumán / SCL — Pipeline v3.1</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <div class="status-dot" id="status-dot"></div>
+    <div class="supervisor-badge" id="supervisor-badge"></div>
+    <button class="btn-descargas" id="btn-descargas" onclick="toggleDescargas()">
+      ⬇ Informes
+      <span class="alert-badge" id="alert-badge">0</span>
+    </button>
+    <button class="btn-limpiar" id="btn-limpiar" onclick="limpiarChat()">↺ Nueva conversación</button>
+  </div>
+</header>
+
+<!-- Login -->
+<div id="login-screen">
+  <div class="login-card">
+    <div class="login-title">Acceso al Agente</div>
+    <div class="login-sub">Seleccioná tu nombre para que el agente filtre los datos de tus técnicos.</div>
+    <div class="login-label">SUPERVISOR</div>
+    <select class="login-select" id="select-supervisor">
+      <option value="">— Seleccioná —</option>
+      {% for s in supervisores %}
+      <option value="{{ s }}">{{ s.title() }}</option>
+      {% endfor %}
+    </select>
+    <button class="btn-ingresar" id="btn-ingresar" onclick="iniciar()">Ingresar</button>
+  </div>
+</div>
+
+<!-- Chat -->
+<div id="chat-screen">
+  <div id="mensajes"></div>
+  <div id="input-area">
+    <div class="input-row">
+      <textarea id="input-msg" placeholder="Hacé una pregunta sobre tus técnicos..." rows="1"
+        onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+      <button id="btn-send" onclick="enviar()">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+    <div class="input-hint">Enter para enviar · Shift+Enter para nueva línea</div>
+  </div>
+</div>
+
+<!-- Panel de descargas -->
+<div id="panel-descargas">
+  <div class="panel-header">
+    <span class="panel-titulo">Informes del Pipeline</span>
+    <button class="panel-cerrar" onclick="toggleDescargas()">✕</button>
+  </div>
+  <div class="panel-body" id="panel-body">
+    <div class="panel-msg">Cargando archivos...</div>
+  </div>
+</div>
+
+<div id="error-toast"></div>
+
+<!-- ══════════════════════════════════════════════════
+     SVG Template del Avatar (hidden, se clona por JS)
+     ══════════════════════════════════════════════════ -->
+<template id="avatar-svg-template">
+  <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
+    <defs>
+      <radialGradient id="av-grad-body" cx="50%" cy="40%" r="50%">
+        <stop offset="0%" stop-color="#a855f7"/>
+        <stop offset="100%" stop-color="#7c3aed"/>
+      </radialGradient>
+      <radialGradient id="av-grad-eye" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#22d3ee"/>
+        <stop offset="100%" stop-color="#06b6d4"/>
+      </radialGradient>
+      <filter id="av-glow-filter" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="2.5" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <filter id="av-glow-sm" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="1.2" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <!-- Anillo orbital -->
+    <g class="av-orbit" opacity=".3">
+      <ellipse cx="22" cy="22" rx="20" ry="8" fill="none" stroke="#a855f7" stroke-width=".7" transform="rotate(-25 22 22)"/>
+      <circle cx="42" cy="22" r="1.5" fill="#c084fc" transform="rotate(-25 22 22)"/>
+    </g>
+    <!-- Aura glow -->
+    <circle cx="22" cy="22" r="17" fill="#a855f7" opacity=".15" class="av-glow"/>
+    <!-- Cabeza -->
+    <ellipse cx="22" cy="22" rx="14" ry="15" fill="url(#av-grad-body)"/>
+    <!-- Visor -->
+    <rect x="10" y="16" width="24" height="10" rx="5" fill="#1e1b4b" opacity=".6"/>
+    <!-- Ojos con glow -->
+    <g filter="url(#av-glow-filter)">
+      <g class="av-eye-l"><ellipse cx="16" cy="21" rx="3" ry="2.8" fill="url(#av-grad-eye)" class="av-eye-shine"/></g>
+      <g class="av-eye-r"><ellipse cx="28" cy="21" rx="3" ry="2.8" fill="url(#av-grad-eye)" class="av-eye-shine"/></g>
+    </g>
+    <!-- Brillos en ojos -->
+    <circle cx="14.5" cy="19.5" r=".8" fill="#fff" opacity=".8"/>
+    <circle cx="26.5" cy="19.5" r=".8" fill="#fff" opacity=".8"/>
+    <!-- Sonrisa -->
+    <path d="M15 30 Q22 34 29 30" fill="none" stroke="#22d3ee" stroke-width="1.2"
+          stroke-linecap="round" filter="url(#av-glow-sm)" class="av-mouth-path"/>
+    <!-- Antena -->
+    <line x1="22" y1="7" x2="22" y2="3" stroke="#c084fc" stroke-width="1"/>
+    <circle cx="22" cy="2.5" r="1.5" fill="#c084fc" class="av-antenna-dot"/>
+    <!-- Orejas -->
+    <rect x="7" y="19" width="2" height="5" rx="1" fill="#c084fc" opacity=".5"/>
+    <rect x="35" y="19" width="2" height="5" rx="1" fill="#c084fc" opacity=".5"/>
+    <!-- Párpados (para blink) -->
+    <rect class="av-eyelid" x="12" y="16" width="9" height="7" rx="3" fill="#7c3aed" transform-origin="16px 21px"/>
+    <rect class="av-eyelid" x="23" y="16" width="9" height="7" rx="3" fill="#7c3aed" transform-origin="28px 21px"/>
+    <!-- Neural dots (para thinking) -->
+    <g class="av-neural" opacity=".4">
+      <circle cx="34" cy="10" r="1.2" fill="#c084fc" class="av-antenna-dot"/>
+      <circle cx="37" cy="13" r="1" fill="#c084fc" class="av-antenna-dot" style="animation-delay:.2s"/>
+      <circle cx="35" cy="16" r=".8" fill="#c084fc" class="av-antenna-dot" style="animation-delay:.4s"/>
+    </g>
+  </svg>
+</template>
+
+<script>
+let enviando = false;
+
+const SUGERENCIAS = [
+  '¿Algún técnico está empeorando?',
+  '¿Hay ONTs en riesgo de reclamo esta semana?',
+  '¿Los problemas son del técnico o de la red?',
+  '¿Qué hago con el técnico que tiene más fallas?',
+  'Resumen ejecutivo para mandar a jefatura',
+];
+
+/* ── Avatar helpers ── */
+
+// Crea un clon del SVG del avatar
+function crearAvatarSVG(estado) {
+  var template = document.getElementById('avatar-svg-template');
+  var clone = template.content.cloneNode(true);
+  var svg = clone.querySelector('svg');
+  // Cada instancia necesita IDs únicos para los gradientes/filtros
+  var uid = 'av' + Math.random().toString(36).substr(2, 6);
+  svg.querySelectorAll('[id]').forEach(function(el) {
+    var oldId = el.id;
+    el.id = uid + '-' + oldId;
+    // Actualizar referencias url(#...)
+    svg.querySelectorAll('[fill],[filter],[stroke]').forEach(function(ref) {
+      ['fill', 'filter', 'stroke'].forEach(function(attr) {
+        var val = ref.getAttribute(attr);
+        if (val && val.indexOf('#' + oldId) !== -1) {
+          ref.setAttribute(attr, val.replace('#' + oldId, '#' + uid + '-' + oldId));
+        }
+      });
+    });
+  });
+  return svg;
+}
+
+function crearAvatarDiv(estado) {
+  var div = document.createElement('div');
+  div.className = 'agente-avatar avatar-' + (estado || 'idle');
+  div.appendChild(crearAvatarSVG(estado));
+  return div;
+}
+
+// Cambia el estado de todos los avatares visibles en el chat
+// (solo afecta al último mensaje del agente si es relevante)
+function setAvatarEstado(estado) {
+  // Cambiar el typing avatar si existe
+  var typingAvatar = document.querySelector('.msg-agente.typing-wrap .agente-avatar');
+  if (typingAvatar) {
+    typingAvatar.className = 'agente-avatar avatar-' + estado;
+  }
+}
+
+/* ── Chat logic ── */
+
+async function iniciar() {
+  const sup = document.getElementById('select-supervisor').value;
+  if (!sup) return;
+
+  const btn = document.getElementById('btn-ingresar');
+  btn.disabled = true;
+  btn.textContent = 'Cargando...';
+
+  try {
+    const r = await fetch('/api/iniciar', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({supervisor: sup})
+    });
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || 'Error al iniciar');
+
+    document.getElementById('login-screen').style.display = 'none';
+    document.getElementById('chat-screen').style.display = 'flex';
+    document.getElementById('status-dot').classList.add('connected');
+    document.getElementById('supervisor-badge').textContent = sup;
+    document.getElementById('supervisor-badge').style.display = 'block';
+    document.getElementById('btn-limpiar').style.display = 'block';
+    document.getElementById('btn-descargas').style.display = 'block';
+
+    // Activar badge de alertas inmediatamente post-login
+    actualizarBadgeAlertas();
+
+    var nombre_titulo = sup.split(' ').map(function(w) {
+      return w[0] + w.slice(1).toLowerCase();
+    }).join(' ');
+    agregarSistema(nombre_titulo);
+
+    document.getElementById('input-msg').focus();
+
+  } catch(e) {
+    mostrarError(e.message);
+    btn.disabled = false;
+    btn.textContent = 'Ingresar';
+  }
+}
+
+function agregarSistema(nombre) {
+  const div = document.createElement('div');
+  div.className = 'msg-sistema';
+  div.innerHTML = `
+    Hola <strong>${nombre}</strong>. Cargué el contexto operativo de tus técnicos desde la DB.<br>
+    Puedo analizar alertas tempranas, tendencias de calidad, y separar problemas de técnicos de problemas de red.<br><br>
+    ¿Por dónde arrancamos?
+    <div class="sugerencias">
+      ${SUGERENCIAS.map(s => `<div class="sugerencia" onclick="usarSugerencia('${s}')">${s}</div>`).join('')}
+    </div>
+  `;
+  document.getElementById('mensajes').appendChild(div);
+}
+
+function usarSugerencia(texto) {
+  document.getElementById('input-msg').value = texto;
+  enviar();
+}
+
+async function enviar() {
+  if (enviando) return;
+  const input = document.getElementById('input-msg');
+  const msg = input.value.trim();
+  if (!msg) return;
+
+  enviando = true;
+  input.value = '';
+  input.style.height = 'auto';
+  document.getElementById('btn-send').disabled = true;
+
+  agregarMensaje('user', msg);
+
+  const typing = agregarTyping();
+
+  try {
+    const r = await fetch('/api/chat', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({mensaje: msg})
+    });
+    const data = await r.json();
+    typing.remove();
+
+    if (!r.ok) throw new Error(data.error || 'Error del servidor');
+
+    agregarMensaje('agente', data.respuesta);
+
+  } catch(e) {
+    typing.remove();
+    agregarMensaje('agente', `❌ Error: ${e.message}`);
+  }
+
+  enviando = false;
+  document.getElementById('btn-send').disabled = false;
+  input.focus();
+}
+
+function agregarMensaje(rol, texto) {
+  const msgs = document.getElementById('mensajes');
+
+  if (rol === 'user') {
+    const div = document.createElement('div');
+    div.className = 'msg-user';
+    div.textContent = texto;
+    msgs.appendChild(div);
+  } else {
+    const wrap = document.createElement('div');
+    wrap.className = 'msg-agente';
+
+    // Avatar animado en estado "speaking" que pasa a "idle" después
+    var avatarDiv = crearAvatarDiv('speaking');
+    wrap.appendChild(avatarDiv);
+
+    var bubble = document.createElement('div');
+    bubble.className = 'agente-bubble';
+    bubble.textContent = texto;
+    wrap.appendChild(bubble);
+
+    msgs.appendChild(wrap);
+
+    // Después de 2 segundos, pasar a idle
+    setTimeout(function() {
+      avatarDiv.className = 'agente-avatar avatar-idle';
+    }, 2000);
+  }
+
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function agregarTyping() {
+  const msgs = document.getElementById('mensajes');
+  const wrap = document.createElement('div');
+  wrap.className = 'msg-agente typing-wrap';
+
+  // Avatar en estado "thinking"
+  var avatarDiv = crearAvatarDiv('thinking');
+  wrap.appendChild(avatarDiv);
+
+  var typingDiv = document.createElement('div');
+  typingDiv.className = 'typing';
+  typingDiv.innerHTML = '<span></span><span></span><span></span>';
+  wrap.appendChild(typingDiv);
+
+  msgs.appendChild(wrap);
+  msgs.scrollTop = msgs.scrollHeight;
+  return wrap;
+}
+
+async function limpiarChat() {
+  await fetch('/api/limpiar', {method: 'POST'});
+  const msgs = document.getElementById('mensajes');
+  msgs.innerHTML = '';
+  const sup = document.getElementById('supervisor-badge').textContent;
+  agregarSistema(sup.split(' ')[0]);
+  actualizarBadgeAlertas();
+}
+
+function handleKey(e) {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    enviar();
+  }
+}
+
+function autoResize(el) {
+  el.style.height = 'auto';
+  el.style.height = Math.min(el.scrollHeight, 120) + 'px';
+}
+
+function mostrarError(msg) {
+  const toast = document.getElementById('error-toast');
+  toast.textContent = msg;
+  toast.style.display = 'block';
+  setTimeout(() => toast.style.display = 'none', 4000);
+}
+
+/* ── Badge de alertas ── */
+async function actualizarBadgeAlertas() {
+  try {
+    const r = await fetch('/api/alertas_count');
+    const data = await r.json();
+    const count = data.count || 0;
+    const btn = document.getElementById('btn-descargas');
+    const badge = document.getElementById('alert-badge');
+    if (count > 0) {
+      badge.textContent = count;
+      btn.classList.add('tiene-alertas');
+      btn.title = `${data.temp || 0} ONTs en riesgo · ${data.tecnicos || 0} técnicos empeorando`;
+    } else {
+      btn.classList.remove('tiene-alertas');
+    }
+  } catch(e) {
+    // Silencioso si falla
+  }
+}
+// Refrescar badge cada 5 minutos automáticamente
+setInterval(actualizarBadgeAlertas, 5 * 60 * 1000);
+
+/* ── Panel de descargas ── */
+let panelAbierto = false;
+let archivosCache = null;
+
+const TIPO_META = {
+  perfil:   { label: 'PERFIL',    tag: 'tag-perfil'   },
+  informe:  { label: 'INFORME',   tag: 'tag-informe'  },
+  analisis: { label: 'ANÁLISIS',  tag: 'tag-analisis' },
+  tau:      { label: 'TAU',       tag: 'tag-tau'      },
+};
+
+async function toggleDescargas() {
+  const panel = document.getElementById('panel-descargas');
+  panelAbierto = !panelAbierto;
+  panel.classList.toggle('abierto', panelAbierto);
+  // Siempre recargar al abrir para mostrar archivos actuales
+  if (panelAbierto) await cargarArchivos();
+}
+
+async function cargarArchivos() {
+  const body = document.getElementById('panel-body');
+  try {
+    const sup = encodeURIComponent(document.getElementById('supervisor-badge').textContent || '');
+    const r = await fetch(`/api/descargas?supervisor=${sup}`);
+    const data = await r.json();
+    archivosCache = data.archivos || [];
+    renderArchivos(archivosCache);
+  } catch(e) {
+    body.innerHTML = `<div class="panel-msg">Error al cargar: ${e.message}</div>`;
+  }
+}
+
+function renderArchivos(archivos) {
+  const body = document.getElementById('panel-body');
+  if (!archivos.length) {
+    body.innerHTML = '<div class="panel-msg">Sin informe disponible para esta corrida.</div>';
+    return;
+  }
+  let html = '';
+  for (const a of archivos) {
+    html += `
+      <div class="archivo-item">
+        <div class="archivo-info">
+          <div class="archivo-nombre">${a.nombre}</div>
+          <div class="archivo-fecha">${a.fecha}</div>
+        </div>
+        <a class="btn-bajar" href="/api/descargar/${a.ruta}" download="${a.nombre}">↓ Bajar</a>
+      </div>`;
+  }
+  body.innerHTML = html;
+}
+</script>
+</body>
+</html>

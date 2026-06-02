@@ -1,0 +1,26 @@
+2026-05-19 20:17:13,241 [INFO] ============================================================
+2026-05-19 20:17:13,241 [INFO] Envío de mails via Gmail SMTP
+2026-05-19 20:17:13,242 [INFO] Fecha hoy: 19/05/2026 20:17
+2026-05-19 20:17:13,242 [INFO] ============================================================
+2026-05-19 20:17:13,243 [INFO] SMTP: smtp.gmail.com:587 como fgramajo00@gmail.com
+2026-05-19 20:17:13,243 [INFO] MVP activo → supervisor: 'FEDERICO GRAMAJO'
+2026-05-19 20:17:13,244 [INFO] Archivos en carpeta: 1
+2026-05-19 20:17:13,246 [INFO]   [HOY] mail_FEDERICO_GRAMAJO_20260519_201553.eml (sup=FEDERICO GRAMAJO)
+2026-05-19 20:17:13,256 [INFO] 
+2026-05-19 20:17:13,256 [INFO] Filtro fecha HOY: 1/1 (0 descartados por nombre de archivo)
+2026-05-19 20:17:13,257 [INFO] Filtro MVP ('FEDERICO GRAMAJO'): 1/1
+2026-05-19 20:17:13,257 [INFO] 
+2026-05-19 20:17:13,257 [INFO] A enviar: 1 archivo(s)
+2026-05-19 20:17:13,258 [INFO]   → mail_FEDERICO_GRAMAJO_20260519_201553.eml
+2026-05-19 20:17:13,258 [INFO] 
+2026-05-19 20:17:13,259 [INFO] 
+2026-05-19 20:17:13,259 [INFO] Procesando: mail_FEDERICO_GRAMAJO_20260519_201553.eml
+2026-05-19 20:17:24,872 [INFO]   ✅ Enviado: mail_FEDERICO_GRAMAJO_20260519_201553.eml
+2026-05-19 20:17:24,872 [INFO]      → FGramajo@personal.com.ar
+2026-05-19 20:17:24,873 [INFO]      CC: HJAcuna@teco.com.ar
+2026-05-19 20:17:24,880 [INFO]      movido a enviados/mail_FEDERICO_GRAMAJO_20260519_201553.eml
+2026-05-19 20:17:25,882 [INFO] 
+2026-05-19 20:17:25,882 [INFO] ============================================================
+2026-05-19 20:17:25,882 [INFO] Enviados: 1 | Errores: 0
+2026-05-19 20:17:25,883 [INFO] Log: C:\Dx_pipeline\trash\enviar_mails_20260519_201713.log
+2026-05-19 20:17:25,883 [INFO] ============================================================

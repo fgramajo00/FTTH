@@ -1,0 +1,465 @@
+<!-- ═══════════════════════════════════════════════════════════════════════
+     SECCIÓN KPI REITERADOS — pegar dentro del <body> de templates/index.html
+     Requiere: kpi_reiterados.py registrado en dashboard.py
+     ═══════════════════════════════════════════════════════════════════════ -->
+
+<style>
+  /* ── Variables y reset base ─────────────────────────────────────────────── */
+  :root {
+    --kpi-bg:          #0d1117;
+    --kpi-surface:     #161b22;
+    --kpi-border:      #21262d;
+    --kpi-accent:      #e36209;
+    --kpi-accent2:     #1f6feb;
+    --kpi-green:       #2ea043;
+    --kpi-red:         #da3633;
+    --kpi-yellow:      #d29922;
+    --kpi-text:        #e6edf3;
+    --kpi-muted:       #7d8590;
+    --kpi-radius:      8px;
+  }
+
+  /* ── Contenedor principal ────────────────────────────────────────────────── */
+  #kpi-reiterados {
+    background: var(--kpi-bg);
+    border: 1px solid var(--kpi-border);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 24px 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: var(--kpi-text);
+  }
+
+  /* ── Header ──────────────────────────────────────────────────────────────── */
+  .kpi-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--kpi-border);
+  }
+  .kpi-header h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--kpi-text);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .kpi-header h2::before {
+    content: '◈';
+    color: var(--kpi-accent);
+  }
+  .kpi-updated {
+    font-size: 11px;
+    color: var(--kpi-muted);
+  }
+
+  /* ── Cards resumen ───────────────────────────────────────────────────────── */
+  .kpi-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .kpi-card {
+    background: var(--kpi-surface);
+    border: 1px solid var(--kpi-border);
+    border-radius: var(--kpi-radius);
+    padding: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+  .kpi-card::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--kpi-accent);
+  }
+  .kpi-card.verde::after  { background: var(--kpi-green); }
+  .kpi-card.rojo::after   { background: var(--kpi-red); }
+  .kpi-card.azul::after   { background: var(--kpi-accent2); }
+  .kpi-card label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--kpi-muted);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .kpi-card .val {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--kpi-text);
+  }
+  .kpi-card .val.pct { color: var(--kpi-accent); }
+  .kpi-card .val.pct.ok  { color: var(--kpi-green); }
+  .kpi-card .val.pct.mal { color: var(--kpi-red); }
+  .kpi-card .sub {
+    font-size: 11px;
+    color: var(--kpi-muted);
+    margin-top: 4px;
+  }
+
+  /* ── Badge Abierto/Cerrado ───────────────────────────────────────────────── */
+  .badge-periodo {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+  .badge-abierto { background: rgba(46,160,67,.15); color: var(--kpi-green); border: 1px solid rgba(46,160,67,.3); }
+  .badge-cerrado { background: rgba(110,118,129,.15); color: var(--kpi-muted); border: 1px solid rgba(110,118,129,.3); }
+
+  /* ── Tabs ────────────────────────────────────────────────────────────────── */
+  .kpi-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--kpi-border);
+    padding-bottom: -1px;
+  }
+  .kpi-tab {
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--kpi-muted);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all .15s;
+    margin-bottom: -1px;
+  }
+  .kpi-tab:hover { color: var(--kpi-text); }
+  .kpi-tab.active {
+    color: var(--kpi-text);
+    border-bottom-color: var(--kpi-accent);
+  }
+  .kpi-panel { display: none; }
+  .kpi-panel.active { display: block; }
+
+  /* ── Tablas ──────────────────────────────────────────────────────────────── */
+  .kpi-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+  .kpi-table th {
+    text-align: left;
+    padding: 8px 12px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--kpi-muted);
+    border-bottom: 1px solid var(--kpi-border);
+    font-weight: 500;
+  }
+  .kpi-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(33,38,45,.6);
+    color: var(--kpi-text);
+    vertical-align: middle;
+  }
+  .kpi-table tr:last-child td { border-bottom: none; }
+  .kpi-table tr:hover td { background: rgba(255,255,255,.02); }
+
+  /* Barra de progreso inline */
+  .pct-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .pct-bar-track {
+    flex: 1;
+    height: 4px;
+    background: var(--kpi-border);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .pct-bar-fill {
+    height: 100%;
+    border-radius: 2px;
+    background: var(--kpi-accent);
+    transition: width .4s ease;
+  }
+  .pct-bar-fill.ok  { background: var(--kpi-green); }
+  .pct-bar-fill.mal { background: var(--kpi-red); }
+  .pct-label { font-size: 12px; font-weight: 600; min-width: 40px; text-align: right; }
+
+  /* Nombre técnico truncado */
+  .tec-nombre {
+    max-width: 240px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* ── Estado vacío ────────────────────────────────────────────────────────── */
+  .kpi-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--kpi-muted);
+    font-size: 13px;
+  }
+
+  /* ── Loader ──────────────────────────────────────────────────────────────── */
+  .kpi-loading {
+    text-align: center;
+    padding: 32px;
+    color: var(--kpi-muted);
+    font-size: 12px;
+  }
+  .kpi-spinner {
+    display: inline-block;
+    width: 16px; height: 16px;
+    border: 2px solid var(--kpi-border);
+    border-top-color: var(--kpi-accent);
+    border-radius: 50%;
+    animation: spin .6s linear infinite;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+
+<!-- ── Markup ──────────────────────────────────────────────────────────────── -->
+<section id="kpi-reiterados">
+
+  <div class="kpi-header">
+    <h2>KPI Reiterados — Calidad FTTH</h2>
+    <span class="kpi-updated" id="kpi-updated">Cargando...</span>
+  </div>
+
+  <!-- Cards resumen período actual -->
+  <div class="kpi-cards" id="kpi-cards">
+    <div class="kpi-loading">
+      <span class="kpi-spinner"></span>Consultando base de datos...
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="kpi-tabs">
+    <div class="kpi-tab active" onclick="kpiShowTab('periodos', this)">Evolución Períodos</div>
+    <div class="kpi-tab" onclick="kpiShowTab('tecnicos', this)">Por Técnico</div>
+    <div class="kpi-tab" onclick="kpiShowTab('detalle', this)">Detalle OTs</div>
+  </div>
+
+  <div id="kpi-tab-periodos" class="kpi-panel active">
+    <div class="kpi-loading"><span class="kpi-spinner"></span></div>
+  </div>
+
+  <div id="kpi-tab-tecnicos" class="kpi-panel">
+    <div class="kpi-loading"><span class="kpi-spinner"></span></div>
+  </div>
+
+  <div id="kpi-tab-detalle" class="kpi-panel">
+    <div class="kpi-loading"><span class="kpi-spinner"></span></div>
+  </div>
+
+</section>
+
+<!-- ── JavaScript ─────────────────────────────────────────────────────────── -->
+<script>
+(function () {
+
+  // ── Helpers ──────────────────────────────────────────────────────────────
+  function pctClass(pct) {
+    if (pct === null || pct === undefined) return '';
+    return pct <= 5 ? 'ok' : pct >= 10 ? 'mal' : '';
+  }
+
+  function badge(estado) {
+    const cls = estado === 'ABIERTO' ? 'badge-abierto' : 'badge-cerrado';
+    return `<span class="badge-periodo ${cls}">${estado}</span>`;
+  }
+
+  function barHtml(pct) {
+    const cls = pctClass(pct);
+    const w   = Math.min(pct * 5, 100); // escala visual: 20% = barra llena
+    return `
+      <div class="pct-bar">
+        <div class="pct-bar-track">
+          <div class="pct-bar-fill ${cls}" style="width:${w}%"></div>
+        </div>
+        <span class="pct-label ${cls}">${pct.toFixed(1)}%</span>
+      </div>`;
+  }
+
+  // ── Tabs ─────────────────────────────────────────────────────────────────
+  window.kpiShowTab = function(tab, el) {
+    document.querySelectorAll('.kpi-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.kpi-panel').forEach(p => p.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('kpi-tab-' + tab).classList.add('active');
+  };
+
+  // ── Render cards resumen ─────────────────────────────────────────────────
+  function renderCards(data) {
+    const p   = data.periodos[0];
+    const tot = p ? p.total_services : 0;
+    const rei = p ? p.q_reiterados  : 0;
+    const pct = p ? p.pct_reiterados : 0;
+    const cls = pctClass(pct);
+
+    document.getElementById('kpi-cards').innerHTML = `
+      <div class="kpi-card azul">
+        <label>Período actual</label>
+        <div class="val">${p ? p.periodo : '—'}</div>
+        <div class="sub">${badge(p ? p.estado : 'N/D')}</div>
+      </div>
+      <div class="kpi-card">
+        <label>Total Services</label>
+        <div class="val">${tot.toLocaleString('es-AR')}</div>
+        <div class="sub">con técnico asignado</div>
+      </div>
+      <div class="kpi-card">
+        <label>Reiterados</label>
+        <div class="val">${rei.toLocaleString('es-AR')}</div>
+        <div class="sub">en 30 días</div>
+      </div>
+      <div class="kpi-card ${cls === 'ok' ? 'verde' : cls === 'mal' ? 'rojo' : ''}">
+        <label>% Reiterados</label>
+        <div class="val pct ${cls}">${pct.toFixed(2)}%</div>
+        <div class="sub">meta ≤ 5%</div>
+      </div>
+    `;
+    document.getElementById('kpi-updated').textContent = 'Actualizado: ' + data.updated_at;
+  }
+
+  // ── Render tabla períodos ────────────────────────────────────────────────
+  function renderPeriodos(periodos) {
+    if (!periodos.length) {
+      document.getElementById('kpi-tab-periodos').innerHTML =
+        '<div class="kpi-empty">Sin datos de períodos</div>';
+      return;
+    }
+
+    const filas = periodos.map(p => `
+      <tr>
+        <td><strong>${p.periodo}</strong></td>
+        <td>${badge(p.estado)}</td>
+        <td>${p.total_services.toLocaleString('es-AR')}</td>
+        <td>${p.q_reiterados.toLocaleString('es-AR')}</td>
+        <td>${barHtml(p.pct_reiterados)}</td>
+      </tr>`).join('');
+
+    document.getElementById('kpi-tab-periodos').innerHTML = `
+      <table class="kpi-table">
+        <thead>
+          <tr>
+            <th>Período</th>
+            <th>Estado</th>
+            <th>Services</th>
+            <th>Reiterados</th>
+            <th>% Reiterados</th>
+          </tr>
+        </thead>
+        <tbody>${filas}</tbody>
+      </table>`;
+  }
+
+  // ── Render tabla técnicos ─────────────────────────────────────────────────
+  function renderTecnicos(tecnicos, periodo) {
+    const el = document.getElementById('kpi-tab-tecnicos');
+    if (!tecnicos.length) {
+      el.innerHTML = '<div class="kpi-empty">Sin técnicos con medición > 30 OTs en el período ' + (periodo || '') + '</div>';
+      return;
+    }
+
+    const filas = tecnicos.map((t, i) => `
+      <tr>
+        <td style="color:var(--kpi-muted);font-size:11px">${i + 1}</td>
+        <td><div class="tec-nombre" title="${t.tecnico}">${t.tecnico}</div></td>
+        <td>${t.total_services}</td>
+        <td>${t.q_reiterados}</td>
+        <td>${barHtml(t.pct_reiterados)}</td>
+      </tr>`).join('');
+
+    el.innerHTML = `
+      <table class="kpi-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Técnico</th>
+            <th>Services</th>
+            <th>Reiterados</th>
+            <th>% Reiterados</th>
+          </tr>
+        </thead>
+        <tbody>${filas}</tbody>
+      </table>`;
+  }
+
+  // ── Render detalle OTs ────────────────────────────────────────────────────
+  function renderDetalle(detalle) {
+    const el = document.getElementById('kpi-tab-detalle');
+    if (!detalle.length) {
+      el.innerHTML = '<div class="kpi-empty">Sin OTs reiteradas en el período actual</div>';
+      return;
+    }
+
+    const filas = detalle.map(d => `
+      <tr>
+        <td style="font-family:monospace;font-size:11px">${d.id_ot}</td>
+        <td style="font-family:monospace;font-size:11px">${d.id_ot_reiterado || '—'}</td>
+        <td><div class="tec-nombre" title="${d.tecnico}">${d.tecnico}</div></td>
+        <td>${d.numero_identificacion || '—'}</td>
+        <td>${d.calle || '—'}</td>
+        <td>${d.fecha_origen || '—'}</td>
+        <td>${d.fecha_reiterado || '—'}</td>
+        <td style="text-align:center">
+          <span style="color:${d.dias_a_reiterado <= 7 ? 'var(--kpi-red)' : 'var(--kpi-yellow)'};font-weight:600">
+            ${d.dias_a_reiterado}d
+          </span>
+        </td>
+      </tr>`).join('');
+
+    el.innerHTML = `
+      <div style="overflow-x:auto">
+        <table class="kpi-table">
+          <thead>
+            <tr>
+              <th>OT Origen</th>
+              <th>OT Reiterada</th>
+              <th>Técnico</th>
+              <th>DNI/ID</th>
+              <th>Dirección</th>
+              <th>Fecha Origen</th>
+              <th>Fecha Reit.</th>
+              <th>Días</th>
+            </tr>
+          </thead>
+          <tbody>${filas}</tbody>
+        </table>
+      </div>`;
+  }
+
+  // ── Fetch y render ────────────────────────────────────────────────────────
+  function cargarKPI() {
+    fetch('/api/kpi/reiterados')
+      .then(r => r.json())
+      .then(data => {
+        renderCards(data);
+        renderPeriodos(data.periodos);
+        renderTecnicos(data.tecnicos, data.periodo_actual);
+        renderDetalle(data.detalle);
+      })
+      .catch(err => {
+        document.getElementById('kpi-cards').innerHTML =
+          `<div class="kpi-empty">Error al cargar KPI: ${err.message}</div>`;
+        console.error('[KPI Reiterados]', err);
+      });
+  }
+
+  // Cargar al iniciar y cada 5 minutos
+  cargarKPI();
+  setInterval(cargarKPI, 5 * 60 * 1000);
+
+})();
+</script>

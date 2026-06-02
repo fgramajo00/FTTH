@@ -1,0 +1,72 @@
+2026-05-23 12:58:31,915 [INFO] DB: C:\Dx_db\pipeline.db
+2026-05-23 12:58:31,915 [INFO] Datos: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-23 12:58:31,927 [INFO] Archivos TAU v2 encontrados: 0
+2026-05-23 12:58:31,929 [INFO] TAU v2 — Total: {'leidas': 0, 'insertadas': 0, 'saltadas': 0}
+2026-05-23 12:58:31,933 [INFO] Archivos TAU v3 encontrados: 6
+2026-05-23 12:58:31,933 [INFO] Procesando TAU: final_con_tau_v3_20260520_220246.xlsx
+2026-05-23 12:58:32,613 [INFO]   fecha_consulta inferida: 2026-05-20 22:02:46
+2026-05-23 12:58:32,616 [INFO]   Filas: 1  Columnas mapeadas: 17
+2026-05-23 12:58:32,650 [INFO]   Ya hay 1 lecturas con esa fecha — salto archivo
+2026-05-23 12:58:32,650 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260520_220246.xlsx
+2026-05-23 12:58:32,851 [INFO]   Total: 416 filas | con rxOnt válido: 0
+2026-05-23 12:58:32,860 [INFO]   Insertadas: 0  Saltadas: 0
+2026-05-23 12:58:32,862 [INFO]   Resumen ya cargado para final_con_tau_v3_20260520_220246.xlsx — skip
+2026-05-23 12:58:32,867 [INFO] Procesando TAU: final_con_tau_v3_20260521_114242.xlsx
+2026-05-23 12:58:33,060 [INFO]   fecha_consulta inferida: 2026-05-21 11:42:42
+2026-05-23 12:58:33,063 [INFO]   Filas: 1  Columnas mapeadas: 17
+2026-05-23 12:58:33,069 [INFO]   Ya hay 1 lecturas con esa fecha — salto archivo
+2026-05-23 12:58:33,069 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260521_114242.xlsx
+2026-05-23 12:58:33,315 [INFO]   Total: 433 filas | con rxOnt válido: 0
+2026-05-23 12:58:33,315 [INFO]   Insertadas: 0  Saltadas: 0
+2026-05-23 12:58:33,315 [INFO]   Resumen ya cargado para final_con_tau_v3_20260521_114242.xlsx — skip
+2026-05-23 12:58:33,315 [INFO] Procesando TAU: final_con_tau_v3_20260521_161511.xlsx
+2026-05-23 12:58:33,417 [INFO]   fecha_consulta inferida: 2026-05-21 16:15:11
+2026-05-23 12:58:33,417 [INFO]   Filas: 1  Columnas mapeadas: 17
+2026-05-23 12:58:33,429 [INFO]   Ya hay 1 lecturas con esa fecha — salto archivo
+2026-05-23 12:58:33,429 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260521_161511.xlsx
+2026-05-23 12:58:33,575 [INFO]   Total: 433 filas | con rxOnt válido: 0
+2026-05-23 12:58:33,575 [INFO]   Insertadas: 0  Saltadas: 0
+2026-05-23 12:58:33,575 [INFO]   Resumen ya cargado para final_con_tau_v3_20260521_161511.xlsx — skip
+2026-05-23 12:58:33,575 [INFO] Procesando TAU: final_con_tau_v3_20260522_171239.xlsx
+2026-05-23 12:58:33,584 [INFO]   Sin hoja TAU_Detalle (hojas: ['Total', 'Resumen_Global']) — salto
+2026-05-23 12:58:33,584 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260522_171239.xlsx
+2026-05-23 12:58:33,733 [INFO]   Total: 433 filas | con rxOnt válido: 0
+2026-05-23 12:58:33,733 [INFO]   Insertadas: 0  Saltadas: 0
+2026-05-23 12:58:33,733 [INFO]   Resumen ya cargado para final_con_tau_v3_20260522_171239.xlsx — skip
+2026-05-23 12:58:33,733 [INFO] Procesando TAU: final_con_tau_v3_20260523_031209.xlsx
+2026-05-23 12:58:33,769 [INFO]   fecha_consulta inferida: 2026-05-23 03:12:09
+2026-05-23 12:58:33,769 [INFO]   Filas: 1  Columnas mapeadas: 17
+2026-05-23 12:58:33,769 [INFO]   Ya hay 1 lecturas con esa fecha — salto archivo
+2026-05-23 12:58:33,769 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260523_031209.xlsx
+2026-05-23 12:58:33,924 [INFO]   Total: 433 filas | con rxOnt válido: 0
+2026-05-23 12:58:33,924 [INFO]   Insertadas: 0  Saltadas: 0
+2026-05-23 12:58:33,924 [INFO]   Resumen ya cargado para final_con_tau_v3_20260523_031209.xlsx — skip
+2026-05-23 12:58:33,924 [INFO] Procesando TAU: final_con_tau_v3_20260523_125829.xlsx
+2026-05-23 12:58:33,956 [INFO]   fecha_consulta inferida: 2026-05-23 12:58:29
+2026-05-23 12:58:33,956 [INFO]   Filas: 6  Columnas mapeadas: 12
+2026-05-23 12:58:33,973 [INFO]   Insertadas: 6  Saltadas: 0
+2026-05-23 12:58:33,973 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260523_125829.xlsx
+2026-05-23 12:58:34,192 [INFO]   Total: 433 filas | con rxOnt válido: 0
+2026-05-23 12:58:34,192 [INFO]   Insertadas: 0  Saltadas: 0
+2026-05-23 12:58:34,224 [INFO]   Resumen cargado: 431 OTs | OK:331 INT:6 DESC:90
+2026-05-23 12:58:34,224 [INFO] TAU v3 Detalle — Total: {'leidas': 10, 'insertadas': 6, 'saltadas': 4}
+2026-05-23 12:58:34,224 [INFO] TAU v3 Total   — Total: {'leidas': 2581, 'insertadas': 0, 'saltadas': 0}
+2026-05-23 12:58:34,224 [INFO] 
+2026-05-23 12:58:34,283 [INFO] ============================================================
+2026-05-23 12:58:34,283 [INFO] ML READINESS
+2026-05-23 12:58:34,283 [INFO] ============================================================
+2026-05-23 12:58:34,283 [INFO]   ❌ dias_historial_tau: 28 días (desde 2026-04-25 hasta 2026-05-23)
+2026-05-23 12:58:34,283 [INFO]   ✅ positivos_con_tau: 911 labels positivos con lectura TAU
+2026-05-23 12:58:34,283 [INFO]   ✅ ots_con_rxont: 2534 OTs únicas con rx_ont no nulo
+2026-05-23 12:58:34,283 [INFO]   ⏳ ML no activo (2/3 condiciones). Pendiente: historial TAU: 28/90 días
+2026-05-23 12:58:34,283 [INFO] ============================================================
+2026-05-23 12:58:34,288 [INFO] ============================================================
+2026-05-23 12:58:34,288 [INFO] Estado de carga
+2026-05-23 12:58:34,288 [INFO] ============================================================
+2026-05-23 12:58:34,288 [INFO]   ot_intervenciones: 9,553
+2026-05-23 12:58:34,288 [INFO]   tau_lecturas:      21,256
+2026-05-23 12:58:34,302 [INFO]   Rango fechas:      2026-01-02 08:33:32  →  2026-05-20 18:53:02
+2026-05-23 12:58:34,321 [INFO]   Últimas fuentes:
+2026-05-23 12:58:34,321 [INFO]     final.xlsx: 9,553
+2026-05-23 12:58:34,325 [INFO]   TAU rango:         2026-04-25 15:33:21  →  2026-05-23 12:58:29
+2026-05-23 12:58:34,325 [INFO] Listo

@@ -1,0 +1,37 @@
+12:30:16 | INFO    | ════════════════════════════════════════════════════════════
+12:30:16 | INFO    | PERFILADOR DE TÉCNICOS v1.0
+12:30:16 | INFO    | Corrida: 2026-05-31T12:30:16
+12:30:16 | INFO    | ════════════════════════════════════════════════════════════
+12:30:16 | INFO    | Modo MVP — supervisor: FEDERICO GRAMAJO
+12:30:16 | INFO    | ✅ Tablas del perfilador verificadas
+12:30:16 | INFO    | ── Cargando datos ──
+12:30:16 | INFO    |    Excluidas 5 OTs por ont_excluidas
+12:30:16 | INFO    | ✅ Datos: 2577 OTs, 5879 lecturas TAU, 2512 seriales
+12:30:16 | INFO    | ── Calculando checkpoints por OT ──
+12:30:22 | INFO    | ✅ Detalle OT: 2570 OTs con checkpoints
+12:30:22 | INFO    | ── Detectando alertas tempranas ──
+12:30:22 | INFO    | ✅ Alertas tempranas: 1 alto, 0 medio, 0 bajo
+12:30:22 | INFO    | ── Analizando infraestructura ──
+12:30:22 | INFO    |    Sin alertas de infraestructura
+12:30:22 | INFO    | ── Detectando clientes en ciclo ──
+12:30:22 | INFO    |    Sin clientes en ciclo
+12:30:22 | INFO    | ── Calculando perfil por técnico ──
+12:30:25 | INFO    | ✅ Perfil: 12 técnicos procesados
+12:30:25 | INFO    | ── Guardando en DB ──
+12:30:25 | INFO    |    ✅ perfil_tecnicos: 12 filas → DB
+12:30:26 | INFO    |    ✅ perfil_detalle_ot: 2570 filas → DB
+12:30:26 | INFO    |    ✅ alertas_tempranas: 1 filas → DB
+12:30:26 | INFO    | ── Exportando ──
+12:30:26 | INFO    | ✅ JSON exportado: C:\Dx_pipeline\datos\perfilador\perfil_20260531.json
+12:30:27 | INFO    | ✅ Excel exportado: C:\Dx_pipeline\datos\perfilador\perfil_20260531.xlsx
+12:30:27 | INFO    | ════════════════════════════════════════════════════════════
+12:30:27 | INFO    | RESUMEN
+12:30:27 | INFO    |   Técnicos:         12
+12:30:27 | INFO    |   OTs detalladas:   2570
+12:30:27 | INFO    |   Alertas tempra:   1
+12:30:27 | INFO    |   Infra (ports):    0
+12:30:27 | INFO    |   Clientes ciclo:   0
+12:30:27 | INFO    |   JSON: C:\Dx_pipeline\datos\perfilador\perfil_20260531.json
+12:30:27 | INFO    |   Excel: C:\Dx_pipeline\datos\perfilador\perfil_20260531.xlsx
+12:30:27 | INFO    | ════════════════════════════════════════════════════════════
+12:30:27 | INFO    | ✅ Perfilador completado

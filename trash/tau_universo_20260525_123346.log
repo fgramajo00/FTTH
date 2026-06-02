@@ -1,0 +1,54 @@
+2026-05-25 12:33:46,128 [INFO] Script dir: C:\Dx_pipeline
+2026-05-25 12:33:46,128 [INFO] CWD actual: C:\Dx_pipeline
+2026-05-25 12:33:46,128 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-25 12:33:46,128 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-25 12:33:46,317 [INFO] Total filas: 10 | Lotes de 50
+2026-05-25 12:33:46,320 [INFO] ==================================================
+2026-05-25 12:33:46,320 [INFO] Configuración activa:
+2026-05-25 12:33:46,322 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-25 12:33:46,322 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-25 12:33:46,322 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-25 12:33:46,322 [INFO]   WA modo:  PRUEBA
+2026-05-25 12:33:46,322 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-25 12:33:46,322 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-25 12:33:46,322 [INFO] ==================================================
+2026-05-25 12:33:46,327 [INFO] TAU_UNIVERSO  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 10/10 filas
+2026-05-25 12:33:46,360 [INFO] ONTs excluidas: 0 filtradas (4 en lista) — quedan 10
+2026-05-25 12:33:46,360 [INFO] Token en cache: expira en 4.5h  (legajo=u178516)
+2026-05-25 12:33:46,360 [INFO] Fase masiva con 3 workers paralelos (gpon/values OnDemand)...
+2026-05-25 12:33:47,978 [INFO] DEBUG gpon 4857544378BCA5B6: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:47,980 [INFO] DEBUG gpon 414C434CB40ADEC0: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:47,980 [INFO] DEBUG gpon 4857544378BCA5B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:47,980 [INFO] DEBUG gpon 414C434CB40ADEC0: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:47,982 [INFO] DEBUG gpon 48575443C132C3AF: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:47,995 [INFO] DEBUG gpon 48575443C132C3AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:48,166 [INFO] DEBUG gpon 4857544354A36EB3: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:48,166 [INFO] DEBUG gpon 4857544378C8F1B6: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:48,166 [INFO] DEBUG gpon 4857544354A36EB3: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:48,166 [INFO] DEBUG gpon 4857544378C8F1B6: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:48,184 [INFO] DEBUG gpon 48575443AEB7B89E: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:48,185 [INFO] DEBUG gpon 48575443AEB7B89E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:48,335 [INFO] DEBUG gpon 48575443CFE217AF: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:48,338 [INFO] DEBUG gpon 48575443CFE217AF: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:48,338 [INFO] DEBUG gpon 534D4253005DE714: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:48,341 [INFO] DEBUG gpon 534D4253005DE714: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:48,377 [INFO] DEBUG gpon ALCLB4796690: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:48,377 [INFO] DEBUG gpon ALCLB4796690: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:48,509 [INFO] DEBUG gpon 48575443E8D52C9E: status=200, keys=['error', 'data', 'message']
+2026-05-25 12:33:48,509 [INFO] DEBUG gpon 48575443E8D52C9E: data_keys=['serial', 'serialNumber', 'rxOnt', 'access', 'ipAddress', 'portal', 'startTime'], rxOnt='NaN'
+2026-05-25 12:33:48,509 [INFO]   Progreso: 10/10 | ok: 0
+2026-05-25 12:33:48,527 [INFO] Fase masiva: 0 ok | 0 no-data | 0 error | 0 sin-ONT | total 10
+2026-05-25 12:33:48,542 [INFO] Filtrados (tau_rxOnt problemático): 10
+2026-05-25 12:33:48,547 [INFO]     NaN: 10
+2026-05-25 12:33:48,547 [INFO] Generando Resumen_por_Tecnico...
+2026-05-25 12:33:48,575 [INFO]   Técnicos en resumen: 6
+2026-05-25 12:33:48,621 [INFO] Generando Excels por supervisor...
+2026-05-25 12:33:48,642 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (6 técnicos, 0 a verificar)
+2026-05-25 12:33:48,643 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\universo_20260525_123348
+2026-05-25 12:33:48,644 [INFO] ==================================================
+2026-05-25 12:33:48,644 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_universo_20260525_123348.xlsx
+2026-05-25 12:33:48,644 [INFO]   Total:          10 filas
+2026-05-25 12:33:48,644 [INFO]   Sin_Senal_ONT:  10 filas (sin detalle — ver tau_problematicas.py)
+2026-05-25 12:33:48,644 [INFO]   Resumen:        6 técnicos
+2026-05-25 12:33:48,644 [INFO] NOTA: Para detalle de estado ONT (DEGRADED/INTERRUPTED) corré tau_problematicas.py
+2026-05-25 12:33:48,644 [INFO] Proceso finalizado

@@ -1,0 +1,87 @@
+2026-05-24 21:05:19,945 [INFO] =======================================================
+2026-05-24 21:05:19,945 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-24 21:05:19,945 [INFO] =======================================================
+2026-05-24 21:05:19,945 [INFO] Script dir: C:\Dx_pipeline
+2026-05-24 21:05:19,945 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-24 21:05:19,945 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-24 21:05:19,948 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-24 21:05:20,649 [INFO] Total filas: 2015
+2026-05-24 21:05:20,656 [INFO] ==================================================
+2026-05-24 21:05:20,656 [INFO] Configuración activa:
+2026-05-24 21:05:20,656 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-24 21:05:20,656 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-24 21:05:20,656 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-24 21:05:20,656 [INFO]   WA modo:  PRUEBA
+2026-05-24 21:05:20,656 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-24 21:05:20,658 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-24 21:05:20,658 [INFO] ==================================================
+2026-05-24 21:05:20,660 [INFO] TAU  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 421/2015 filas
+2026-05-24 21:05:20,671 [INFO] ONTs excluidas: 0 filtradas (4 en lista) — quedan 421
+2026-05-24 21:05:20,678 [INFO] Cache de localización: 505 ONTs conocidas
+2026-05-24 21:05:20,678 [INFO] Delta: 44 nuevas + 377 en cache = 421 total
+2026-05-24 21:05:20,678 [INFO] Sin token válido en cache — relogueando...
+2026-05-24 21:05:20,678 [INFO] Abriendo Edge para capturar token...
+2026-05-24 21:05:45,731 [INFO] Login detectado
+2026-05-24 21:05:50,733 [INFO] Estrategia 1: captura via CDP Network...
+2026-05-24 21:05:54,913 [INFO] Token capturado via CDP Network logs
+2026-05-24 21:05:54,913 [INFO] Token capturado (454 chars, expira en 20.0h  (legajo=u178516))
+2026-05-24 21:05:54,913 [INFO] Token cacheado en C:\Dx_pipeline\tau_token.txt
+2026-05-24 21:06:00,418 [INFO] Fase LOCALIZAR: 44 ONTs (LastMetricsByOnt)
+2026-05-24 21:06:36,394 [INFO] Fase LOCALIZAR: 30/44 localizadas con OLT
+2026-05-24 21:06:36,408 [INFO] Cache actualizado: 533 ONTs
+2026-05-24 21:06:36,612 [INFO] Fase ESTADO: consultando metricsGrid en 374 puerto(s)...
+2026-05-24 21:07:33,304 [INFO]   [20/374] puertos consultados
+2026-05-24 21:08:25,926 [INFO]   [40/374] puertos consultados
+2026-05-24 21:09:20,349 [INFO]   [60/374] puertos consultados
+2026-05-24 21:10:13,141 [INFO]   [80/374] puertos consultados
+2026-05-24 21:10:57,306 [INFO]   [100/374] puertos consultados
+2026-05-24 21:11:41,504 [INFO]   [120/374] puertos consultados
+2026-05-24 21:12:22,209 [INFO]   [140/374] puertos consultados
+2026-05-24 21:13:24,727 [INFO]   [160/374] puertos consultados
+2026-05-24 21:14:28,425 [INFO]   [180/374] puertos consultados
+2026-05-24 21:15:28,994 [INFO]   [200/374] puertos consultados
+2026-05-24 21:16:20,844 [INFO]   [220/374] puertos consultados
+2026-05-24 21:17:14,427 [INFO]   [240/374] puertos consultados
+2026-05-24 21:18:04,314 [INFO]   [260/374] puertos consultados
+2026-05-24 21:19:00,828 [INFO]   [280/374] puertos consultados
+2026-05-24 21:19:43,802 [INFO]   [300/374] puertos consultados
+2026-05-24 21:20:26,530 [INFO]   [320/374] puertos consultados
+2026-05-24 21:21:35,916 [INFO]   [340/374] puertos consultados
+2026-05-24 21:22:44,316 [INFO]   [360/374] puertos consultados
+2026-05-24 21:23:17,955 [INFO] Fase ESTADO completada. Distribución:
+2026-05-24 21:23:17,955 [INFO]     OK: 400
+2026-05-24 21:23:17,955 [INFO]     DESCONOCIDO: 14
+2026-05-24 21:23:17,955 [INFO]     SWITCHED_OFF: 4
+2026-05-24 21:23:17,955 [INFO]     REDUCED_ROBUSTNESS: 2
+2026-05-24 21:23:17,967 [INFO]     INTERRUPTED: 1
+2026-05-24 21:23:18,033 [INFO] Fase RESCATE: 11 ONTs en cache de inalcanzables (skip)
+2026-05-24 21:23:18,033 [INFO] Fase RESCATE: 1 ONTs → gpon/values (timeout=5s, max_retry=1)
+2026-05-24 21:23:23,279 [ERROR] ONT 414C434CB2664788 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-24 21:23:23,587 [INFO]   1 ONTs agregadas a cache de inalcanzables (no se reintentarán por 7 días)
+2026-05-24 21:23:23,615 [INFO] Fase RESCATE completada: 0 reclasificadas de 1
+2026-05-24 21:23:23,618 [INFO]   DESCONOCIDO: 1
+2026-05-24 21:23:23,623 [INFO] Filtradas (DEGRADED + INTERRUPTED): 1 de 421
+2026-05-24 21:23:23,623 [INFO] Fase RXONT: 1 ONTs (gpon/values)
+2026-05-24 21:23:27,067 [INFO] Fase DETALLE: 1 ONTs (Info + metrics + historic)
+2026-05-24 21:23:48,700 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-24 21:24:09,534 [INFO]   [1/1]  OK:1  err:0  elapsed:42s  eta:0s
+2026-05-24 21:24:10,046 [INFO] Generando Resumen_por_Tecnico...
+2026-05-24 21:24:10,110 [INFO]   Técnicos en resumen: 10
+2026-05-24 21:24:10,453 [INFO] Generando Excels por supervisor...
+2026-05-24 21:24:10,507 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (10 técnicos, 1 a verificar)
+2026-05-24 21:24:10,507 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\analisis_v3_20260524_212410
+2026-05-24 21:24:10,649 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-24 21:24:10,649 [INFO]   1 informes ejecutivos en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260524_212410
+2026-05-24 21:24:10,649 [INFO] =======================================================
+2026-05-24 21:24:10,649 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_v3_20260524_212410.xlsx
+2026-05-24 21:24:10,649 [INFO]   Total:          421 filas
+2026-05-24 21:24:10,649 [INFO]   Estado del servicio (TODAS las OTs):
+2026-05-24 21:24:10,649 [INFO]     OK: 400
+2026-05-24 21:24:10,660 [INFO]     REDUCED_ROBUSTNESS: 2
+2026-05-24 21:24:10,660 [INFO]     INTERRUPTED: 1
+2026-05-24 21:24:10,660 [INFO]     SWITCHED_OFF: 4
+2026-05-24 21:24:10,660 [INFO]     DESCONOCIDO: 14
+2026-05-24 21:24:10,660 [INFO]   Sin_Senal_ONT (DEGRADED+INTERRUPTED): 1 filas
+2026-05-24 21:24:10,660 [INFO]   TAU_Detalle:    1 filas
+2026-05-24 21:24:10,660 [INFO]   Cache loc:      533 ONTs
+2026-05-24 21:24:10,660 [INFO] Proceso finalizado v3

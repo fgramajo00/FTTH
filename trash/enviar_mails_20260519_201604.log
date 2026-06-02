@@ -1,0 +1,28 @@
+2026-05-19 20:16:04,858 [INFO] ============================================================
+2026-05-19 20:16:04,858 [INFO] Envío de mails via Gmail SMTP
+2026-05-19 20:16:04,859 [INFO] Fecha hoy: 19/05/2026 20:16
+2026-05-19 20:16:04,859 [INFO] ============================================================
+2026-05-19 20:16:04,860 [INFO] SMTP: smtp.gmail.com:587 como fgramajo00@gmail.com
+2026-05-19 20:16:04,861 [INFO] MVP activo → supervisor: 'FEDERICO GRAMAJO'
+2026-05-19 20:16:04,862 [INFO] Archivos en carpeta: 1
+2026-05-19 20:16:04,864 [INFO]   [HOY] mail_FEDERICO_GRAMAJO_20260519_201553.eml (sup=FEDERICO GRAMAJO)
+2026-05-19 20:16:04,864 [INFO] 
+2026-05-19 20:16:04,864 [INFO] Filtro fecha HOY: 1/1 (0 descartados por nombre de archivo)
+2026-05-19 20:16:04,865 [INFO] Filtro MVP ('FEDERICO GRAMAJO'): 1/1
+2026-05-19 20:16:04,865 [INFO] 
+2026-05-19 20:16:04,865 [INFO] A enviar: 1 archivo(s)
+2026-05-19 20:16:04,865 [INFO]   → mail_FEDERICO_GRAMAJO_20260519_201553.eml
+2026-05-19 20:16:04,865 [INFO] 
+2026-05-19 20:16:04,866 [INFO] *** DRY-RUN ***
+2026-05-19 20:16:04,866 [INFO] 
+2026-05-19 20:16:04,866 [INFO] 
+2026-05-19 20:16:04,866 [INFO] Procesando: mail_FEDERICO_GRAMAJO_20260519_201553.eml
+2026-05-19 20:16:04,882 [INFO]   [DRY-RUN] mail_FEDERICO_GRAMAJO_20260519_201553.eml
+2026-05-19 20:16:04,883 [INFO]     To: FGramajo@personal.com.ar
+2026-05-19 20:16:04,883 [INFO]     CC: HJAcuna@teco.com.ar
+2026-05-19 20:16:04,883 [INFO]     Asunto: [Calidad FTTH] Desfasados 19/05 — FEDERICO GRAMAJO — 5 técnicos / 6 casos activos
+2026-05-19 20:16:04,884 [INFO] 
+2026-05-19 20:16:04,884 [INFO] ============================================================
+2026-05-19 20:16:04,884 [INFO] Enviados: 1 | Errores: 0
+2026-05-19 20:16:04,884 [INFO] Log: C:\Dx_pipeline\trash\enviar_mails_20260519_201604.log
+2026-05-19 20:16:04,885 [INFO] ============================================================

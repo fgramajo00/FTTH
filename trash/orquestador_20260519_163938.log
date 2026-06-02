@@ -1,0 +1,24 @@
+2026-05-19 16:39:38,060 [INFO] =======================================================
+2026-05-19 16:39:38,060 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-19 16:39:38,062 [INFO] Región Tucumán | 19/05/2026 16:39
+2026-05-19 16:39:38,062 [INFO] =======================================================
+2026-05-19 16:39:38,066 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-19 16:39:38,067 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-19 16:39:38,067 [INFO] Etapas a correr: [1, 2, 3, 4, 5, 6]
+2026-05-19 16:39:38,068 [INFO] Corrida ID: 20260519_163938
+2026-05-19 16:39:38,068 [INFO] 
+=======================================================
+2026-05-19 16:39:38,068 [INFO] ETAPA 1 — INSUMOS
+2026-05-19 16:39:38,068 [INFO] =======================================================
+2026-05-19 16:39:38,073 [INFO]   Corriendo: descargar_insumos.py 
+2026-05-19 16:41:37,866 [INFO]   Corriendo: procesar_unificado.py 
+2026-05-19 16:47:08,035 [INFO]   ✅ Etapa 1 OK (450s)
+2026-05-19 16:47:08,040 [INFO] 
+=======================================================
+2026-05-19 16:47:08,040 [INFO] ETAPA 2 — SALESFORCE
+2026-05-19 16:47:08,041 [INFO] =======================================================
+2026-05-19 16:47:13,257 [INFO]   Edge abierto → https://telecomcrm.lightning.force.com
+2026-05-19 16:47:13,258 [INFO]   Edge abierto → logueate a Salesforce
+2026-05-19 16:47:13,743 [INFO]   Esperando login Salesforce (detección automática)...
+2026-05-19 16:47:41,455 [INFO]   ✅ Login Salesforce detectado
+2026-05-19 16:47:43,490 [INFO]   Corriendo: completar_seriales_sf.py 

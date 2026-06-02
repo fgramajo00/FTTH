@@ -1,0 +1,8 @@
+2026-05-31 15:40:43,692 [INFO] ============================================================
+2026-05-31 15:40:43,692 [INFO] Carga de acompañamientos — Pipeline FTTH Tucumán
+2026-05-31 15:40:43,692 [INFO] ============================================================
+2026-05-31 15:40:43,692 [WARNING] ⚠ config.json no encontrado en C:\Dx_pipeline\db\config.json ni en C:\Dx_pipeline\config.json
+2026-05-31 15:40:43,692 [ERROR] ❌ No se especificó ruta al Excel de Forms.
+2026-05-31 15:40:43,692 [ERROR]    Opciones:
+2026-05-31 15:40:43,694 [ERROR]    1. Agregar a config.json: "acompañamiento": {"forms_excel": "C:\\...\\archivo.xlsx"}
+2026-05-31 15:40:43,694 [ERROR]    2. Usar --ruta C:\ruta\al\archivo.xlsx

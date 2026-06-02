@@ -1,0 +1,16 @@
+2026-05-19 17:22:45,608 [INFO] ============================================================
+2026-05-19 17:22:45,609 [INFO] generar_informe — TAU + ML
+2026-05-19 17:22:45,609 [INFO] ============================================================
+2026-05-19 17:22:45,611 [INFO] Leyendo TAU: final_con_tau_v3_20260519_172035.xlsx
+2026-05-19 17:22:45,640 [INFO]   Resumen: 10 técnicos | OTs TAU imputables: 0
+2026-05-19 17:22:45,653 [INFO] [MVP] Informes limitados a: ['FEDERICO GRAMAJO']
+2026-05-19 17:22:45,653 [INFO] 
+Generando informe: FEDERICO GRAMAJO
+2026-05-19 17:22:45,925 [INFO]   ML ALTO limitado al top 20
+2026-05-19 17:22:45,925 [INFO]   Predicciones ML ALTO para FEDERICO GRAMAJO: 20
+2026-05-19 17:22:46,220 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-19 17:22:46,220 [INFO] 
+============================================================
+2026-05-19 17:22:46,220 [INFO] Informes generados: 1
+2026-05-19 17:22:46,221 [INFO] Carpeta: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260519_172245
+2026-05-19 17:22:46,222 [INFO] ============================================================

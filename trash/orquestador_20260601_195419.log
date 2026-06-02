@@ -1,0 +1,92 @@
+2026-06-01 19:54:19,277 [INFO] =======================================================
+2026-06-01 19:54:19,277 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-06-01 19:54:19,277 [INFO] Región Tucumán | 01/06/2026 19:54
+2026-06-01 19:54:19,278 [INFO] =======================================================
+2026-06-01 19:54:19,283 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-06-01 19:54:19,284 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-06-01 19:54:19,284 [INFO] Etapas a correr: [1, 2, 3, 4, 5, 6]
+2026-06-01 19:54:19,285 [INFO] Corrida ID: 20260601_195419
+2026-06-01 19:54:19,286 [INFO] 
+=======================================================
+2026-06-01 19:54:19,286 [INFO] ETAPA 1 — INSUMOS
+2026-06-01 19:54:19,286 [INFO] =======================================================
+2026-06-01 19:54:19,290 [INFO]   Corriendo: descargar_insumos.py 
+2026-06-01 19:57:25,908 [INFO]   Corriendo: procesar_unificado.py 
+2026-06-01 20:04:02,182 [INFO]   ✅ Etapa 1 OK (583s)
+2026-06-01 20:04:02,187 [INFO] 
+=======================================================
+2026-06-01 20:04:02,187 [INFO] ETAPA 2 — SALESFORCE
+2026-06-01 20:04:02,187 [INFO] =======================================================
+2026-06-01 20:04:07,421 [INFO]   Edge abierto → https://telecomcrm.lightning.force.com
+2026-06-01 20:04:07,424 [INFO]   Edge abierto → logueate a Salesforce
+2026-06-01 20:04:08,295 [INFO]   Esperando login Salesforce (detección automática)...
+2026-06-01 20:04:43,062 [INFO]   ✅ Login Salesforce detectado
+2026-06-01 20:04:45,090 [INFO]   Corriendo: completar_seriales_sf.py 
+2026-06-01 20:05:38,142 [INFO]   Edge cerrado
+2026-06-01 20:05:38,143 [INFO]   ✅ Etapa 2 OK (96s)
+2026-06-01 20:05:38,145 [INFO] 
+=======================================================
+2026-06-01 20:05:38,146 [INFO] ETAPA 3 — BASE DE DATOS
+2026-06-01 20:05:38,147 [INFO] =======================================================
+2026-06-01 20:05:38,152 [INFO]   Corriendo: db_loader.py 
+2026-06-01 20:05:42,809 [INFO]   Sincronizando acompañamientos desde Forms...
+2026-06-01 20:05:42,810 [INFO]   Corriendo: cargar_acompañamientos.py 
+2026-06-01 20:05:44,253 [INFO]   ✅ Acompañamientos sincronizados
+2026-06-01 20:05:44,254 [INFO]   ✅ Etapa 3 OK (6s)
+2026-06-01 20:05:44,255 [INFO] 
+=======================================================
+2026-06-01 20:05:44,255 [INFO] ETAPA 4 — TAU
+2026-06-01 20:05:44,256 [INFO] =======================================================
+2026-06-01 20:05:44,256 [INFO]   tau_problematicas_v3.py maneja el login de TAU internamente.
+2026-06-01 20:05:44,256 [INFO]   Escaneá el QR cuando Edge se abra solo.
+2026-06-01 20:05:44,258 [INFO]   Corriendo: tau_problematicas_v3.py 
+2026-06-01 20:31:11,298 [INFO]   Cargando lecturas TAU a pipeline.db...
+2026-06-01 20:31:11,303 [INFO]   Corriendo: db_loader.py --solo-tau
+2026-06-01 20:31:13,894 [INFO]   Corriendo tau_universo.py (rxOnt masivo)...
+2026-06-01 20:31:13,895 [INFO]   Corriendo: tau_universo.py 
+2026-06-01 20:34:15,876 [INFO]   ✅ TAU universo completado
+2026-06-01 20:34:15,877 [INFO]   Corriendo: db_loader.py --solo-tau
+2026-06-01 20:34:17,948 [INFO]   Corriendo perfilador_tecnicos.py...
+2026-06-01 20:34:17,950 [INFO]   Corriendo: perfilador_tecnicos.py 
+2026-06-01 20:34:31,156 [INFO]   ✅ Perfilador completado
+2026-06-01 20:34:31,167 [INFO]   Midiendo impacto de intervenciones...
+2026-06-01 20:34:31,168 [INFO]   Corriendo: medir_impacto.py 
+2026-06-01 20:34:31,387 [INFO]   ✅ Impacto de intervenciones evaluado
+2026-06-01 20:34:31,390 [INFO]   ✅ Etapa 4 OK (1727s)
+2026-06-01 20:34:31,390 [INFO] 
+=======================================================
+2026-06-01 20:34:31,390 [INFO] ETAPA 5 — ALERTAS
+2026-06-01 20:34:31,391 [INFO] =======================================================
+2026-06-01 20:34:31,462 [INFO]   5 alertas generadas
+2026-06-01 20:34:31,464 [INFO]     ⚠ [infraestructura] OLT MUS401: 3 de 4 ONTs INTERRUPTED (75%) — posible problema de infraestructura
+2026-06-01 20:34:31,465 [INFO]     ℹ [cliente] Cliente DNI 70234451: 13 OTs en 60 días — problema estructural, no del técnico
+2026-06-01 20:34:31,466 [INFO]     ℹ [cliente] Cliente DNI 18357207: 6 OTs en 60 días — problema estructural, no del técnico
+2026-06-01 20:34:31,466 [INFO]     ℹ [cliente] Cliente DNI 67542808: 6 OTs en 60 días — problema estructural, no del técnico
+2026-06-01 20:34:31,467 [INFO]     ✅ [tendencia] INTERRUPTED esta semana: 9 vs 29 semana anterior (-69%)
+2026-06-01 20:34:31,469 [INFO]   ✅ Etapa 5 OK (0s)
+2026-06-01 20:34:31,470 [INFO] 
+=======================================================
+2026-06-01 20:34:31,470 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-06-01 20:34:31,470 [INFO] =======================================================
+2026-06-01 20:34:31,472 [INFO]   Generando informes por supervisor...
+2026-06-01 20:34:31,473 [INFO]   Corriendo: generar_informe.py 
+2026-06-01 20:34:33,261 [INFO]   Generando mails por supervisor...
+2026-06-01 20:34:33,272 [INFO]   Corriendo: notificar_desfasados.py 
+2026-06-01 20:34:34,759 [INFO]   ⏭  Envío de mails DESACTIVADO — abrir los .eml manualmente
+2026-06-01 20:34:34,760 [INFO]       Carpeta: datos/notificaciones/
+2026-06-01 20:34:34,760 [INFO]   Generando análisis de calidad (Agente Claude)...
+2026-06-01 20:34:34,761 [INFO]   Corriendo: agente_claude.py 
+2026-06-01 20:35:48,186 [INFO]   ✅ Análisis de calidad generado
+2026-06-01 20:35:48,188 [INFO]   Enviando resumen gerencial...
+2026-06-01 20:35:48,198 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-06-01 20:35:54,965 [INFO]   Enviando WhatsApp a técnicos...
+2026-06-01 20:35:54,967 [INFO]   Consultando técnicos con casos activos...
+2026-06-01 20:35:55,256 [INFO]   1 técnicos con casos activos
+2026-06-01 20:35:57,447 [ERROR]   ❌ WA error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"A6AYi5Nl61QkgRAgZtC-BwD"}}
+2026-06-01 20:35:57,450 [INFO]   WhatsApp: 0 enviados | 1 errores | 0 sin contacto
+2026-06-01 20:35:57,451 [INFO]   ✅ Etapa 6 OK (86s)
+2026-06-01 20:35:57,451 [INFO] 
+=======================================================
+2026-06-01 20:35:57,451 [INFO] Pipeline finalizado: 41.6 minutos
+2026-06-01 20:35:57,452 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260601_195419.log
+2026-06-01 20:35:57,452 [INFO] =======================================================

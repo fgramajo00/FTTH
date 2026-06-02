@@ -1,0 +1,55 @@
+2026-05-31 17:04:08,754 [INFO] =======================================================
+2026-05-31 17:04:08,754 [INFO] Agente Claude — Análisis de Calidad Técnica FTTH
+2026-05-31 17:04:08,755 [INFO] =======================================================
+2026-05-31 17:04:08,758 [INFO]   Recopilando contexto...
+2026-05-31 17:04:08,759 [INFO]   Contexto: 12 técnicos | 1 alertas temp | 1 alertas infra | 6 intervenciones
+2026-05-31 17:04:08,760 [INFO] 
+[DRY-RUN] Contexto que se enviaría a la API:
+2026-05-31 17:04:08,760 [INFO] === CORRIDA: 31/05/2026 17:04 ===
+
+## PERFIL DE TÉCNICOS (última corrida)
+
+### HECTOR LUCIANO BASUALDO,61LTD041 (n=325 OTs)
+  Tasa falla: 30d=30.0% | 60d=12.0% | 90d=10.1% | delta=+18.0pp
+  Curva salud: día1=100.0% | día7=93.8% | día14=91.2% | día30=93.1%
+
+### EDGARDO NICOLAS RAMIREZ,61LTD022 (n=285 OTs)
+  Tasa falla: 30d=25.0% | 60d=5.2% | 90d=4.3% | delta=+19.8pp
+  Curva salud: día1=90.0% | día7=93.9% | día14=93.3% | día30=100.0%
+
+### GONZALO DANIEL MEDINA,61LTD016 (n=13 OTs)
+  Tasa falla: 30d=25.0% | 60d=20.0% | 90d=20.0% | delta=+5.0pp
+  Curva salud: día1=100.0% | día7=50.0% | día14=s/d | día30=s/d
+
+### EDUARDO NICOLAS GARCIA,61LTD028 (n=303 OTs)
+  Tasa falla: 30d=14.3% | 60d=4.2% | 90d=3.4% | delta=+10.1pp
+  Curva salud: día1=94.7% | día7=100.0% | día14=100.0% | día30=95.5%
+
+### WALTER MAXIMILIANO ALBORNOZ,61LTD035 (n=400 OTs)
+  Tasa falla: 30d=12.5% | 60d=4.9% | 90d=3.8% | delta=+7.6pp
+  Curva salud: día1=92.9% | día7=97.5% | día14=95.1% | día30=100.0%
+
+### MARIO PAOLO VERA,61LTD030 (n=229 OTs)
+  Tasa falla: 30d=10.5% | 60d=3.7% | 90d=2.4% | delta=+6.8pp
+  Curva salud: día1=100.0% | día7=0.0% | día14=100.0% | día30=100.0%
+
+### ADRIAN JUAREZ,61LTD002 (n=329 OTs)
+  Tasa falla: 30d=4.3% | 60d=3.9% | 90d=3.0% | delta=+0.5pp
+  Curva salud: día1=95.0% | día7=100.0% | día14=100.0% | día30=96.8%
+  ONTs en riesgo: alto=1 | medio=0
+
+### AMADO HORACIO SILVA,61COD004 (n=1 OTs)
+  Tasa falla: 30d=s/d | 60d=0.0% | 90d=0.0% | delta=s/d
+  Curva salud: día1=s/d | día7=s/d | día14=s/d | día30=100.0%
+
+### JOSE DAVID EL GANDUR,61LTD036 (n=175 OTs)
+  Tasa falla: 30d=s/d | 60d=0.0% | 90d=0.0% | delta=s/d
+  Curva salud: día1=s/d | día7=100.0% | día14=100.0% | día30=100.0%
+
+### LUIS DANIEL PALMERI,61LTD026 (n=178 OTs)
+  Tasa falla: 30d=0.0% | 60d=3.1% | 90d=4.4% | delta=-3.1pp
+  Curva salud: día1=100.0% | día7=100.0% | día14=100.0% | día30=92.9%
+
+### MAURO EXEQUIEL FALCON,61LTD042 (n=150 OTs)
+  Tasa falla: 30d=s/d | 60d=0.0% | 90d=0.0% | delta=s/d
+  Curva salud: día1=s/d | día7=s/d | ...

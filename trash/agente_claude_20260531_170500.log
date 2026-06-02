@@ -1,0 +1,10 @@
+2026-05-31 17:05:00,498 [INFO] =======================================================
+2026-05-31 17:05:00,498 [INFO] Agente Claude — Análisis de Calidad Técnica FTTH
+2026-05-31 17:05:00,498 [INFO] =======================================================
+2026-05-31 17:05:00,501 [INFO]   Recopilando contexto...
+2026-05-31 17:05:00,503 [INFO]   Contexto: 12 técnicos | 1 alertas temp | 1 alertas infra | 6 intervenciones
+2026-05-31 17:05:00,504 [INFO]   API key cargada desde: C:\Dx_db\config.json
+2026-05-31 17:05:00,504 [INFO]   Llamando a API Claude (claude-sonnet-4-20250514)...
+2026-05-31 17:05:00,504 [INFO]   Contexto: 3389 chars | System: 319 chars
+2026-05-31 17:05:01,174 [ERROR]   ❌ API error 404: {"type":"error","error":{"type":"not_found_error","message":"model: claude-sonnet-4-20250514"},"request_id":"req_011CbbFH4kv3LqdxrX6JuEro"}
+2026-05-31 17:05:01,181 [ERROR]   ❌ Análisis no generado

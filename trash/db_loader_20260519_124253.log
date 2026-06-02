@@ -1,0 +1,34 @@
+2026-05-19 12:42:53,886 [INFO] DB: C:\Dx_db\pipeline.db
+2026-05-19 12:42:53,888 [INFO] Datos: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-19 12:42:53,896 [INFO] Archivos TAU v2 encontrados: 0
+2026-05-19 12:42:53,896 [INFO] TAU v2 — Total: {'leidas': 0, 'insertadas': 0, 'saltadas': 0}
+2026-05-19 12:42:53,896 [INFO] Archivos TAU v3 encontrados: 1
+2026-05-19 12:42:53,896 [INFO] Procesando TAU: final_con_tau_v3_20260519_124252.xlsx
+2026-05-19 12:42:54,404 [INFO]   fecha_consulta inferida: 2026-05-19 12:42:52
+2026-05-19 12:42:54,407 [INFO]   Filas: 1  Columnas mapeadas: 17
+2026-05-19 12:42:54,445 [INFO]   Insertadas: 1  Saltadas: 0
+2026-05-19 12:42:54,445 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260519_124252.xlsx
+2026-05-19 12:42:54,581 [INFO]   Total: 405 filas | con rxOnt válido: 0
+2026-05-19 12:42:54,581 [INFO]   Insertadas: 0  Saltadas: 0
+2026-05-19 12:42:54,617 [INFO]   Resumen cargado: 403 OTs | OK:378 INT:1 DESC:16
+2026-05-19 12:42:54,617 [INFO] TAU v3 Detalle — Total: {'leidas': 1, 'insertadas': 1, 'saltadas': 0}
+2026-05-19 12:42:54,617 [INFO] TAU v3 Total   — Total: {'leidas': 405, 'insertadas': 0, 'saltadas': 0}
+2026-05-19 12:42:54,617 [INFO] 
+2026-05-19 12:42:54,672 [INFO] ============================================================
+2026-05-19 12:42:54,672 [INFO] ML READINESS
+2026-05-19 12:42:54,672 [INFO] ============================================================
+2026-05-19 12:42:54,673 [INFO]   ❌ dias_historial_tau: 24 días (desde 2026-04-25 hasta 2026-05-19)
+2026-05-19 12:42:54,673 [INFO]   ✅ positivos_con_tau: 911 labels positivos con lectura TAU
+2026-05-19 12:42:54,673 [INFO]   ✅ ots_con_rxont: 2530 OTs únicas con rx_ont no nulo
+2026-05-19 12:42:54,673 [INFO]   ⏳ ML no activo (2/3 condiciones). Pendiente: historial TAU: 24/90 días
+2026-05-19 12:42:54,673 [INFO] ============================================================
+2026-05-19 12:42:54,673 [INFO] ============================================================
+2026-05-19 12:42:54,673 [INFO] Estado de carga
+2026-05-19 12:42:54,673 [INFO] ============================================================
+2026-05-19 12:42:54,685 [INFO]   ot_intervenciones: 9,389
+2026-05-19 12:42:54,685 [INFO]   tau_lecturas:      21,245
+2026-05-19 12:42:54,688 [INFO]   Rango fechas:      2026-01-02 08:33:32  →  2026-05-18 19:18:15
+2026-05-19 12:42:54,696 [INFO]   Últimas fuentes:
+2026-05-19 12:42:54,696 [INFO]     final.xlsx: 9,389
+2026-05-19 12:42:54,703 [INFO]   TAU rango:         2026-04-25 15:33:21  →  2026-05-19 12:42:52
+2026-05-19 12:42:54,703 [INFO] Listo

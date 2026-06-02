@@ -1,0 +1,157 @@
+2026-05-28 11:29:44,295 [INFO] =======================================================
+2026-05-28 11:29:44,295 [INFO] Pipeline TAU v3 — delta + rescate + backoff
+2026-05-28 11:29:44,295 [INFO] =======================================================
+2026-05-28 11:29:44,295 [INFO] Script dir: C:\Dx_pipeline
+2026-05-28 11:29:44,297 [INFO] Datos dir:  C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-28 11:29:44,297 [INFO] Buscando entrada: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx
+2026-05-28 11:29:44,297 [INFO] Leyendo C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final.xlsx...
+2026-05-28 11:29:45,569 [INFO] Total filas: 2629
+2026-05-28 11:29:45,571 [INFO] ==================================================
+2026-05-28 11:29:45,571 [INFO] Configuración activa:
+2026-05-28 11:29:45,571 [INFO]   DB:       C:\Dx_db\pipeline.db
+2026-05-28 11:29:45,571 [INFO]   Datos:    C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-05-28 11:29:45,571 [INFO]   SMTP:     smtp.gmail.com:587
+2026-05-28 11:29:45,571 [INFO]   WA modo:  PRUEBA
+2026-05-28 11:29:45,571 [INFO]   TAU delay:0.3s | lote:3s
+2026-05-28 11:29:45,571 [INFO]   MVP:      ✅ ACTIVO → supervisor='FEDERICO GRAMAJO'
+2026-05-28 11:29:45,575 [INFO] ==================================================
+2026-05-28 11:29:45,582 [INFO] TAU  [MVP] Filtro activo → supervisor='FEDERICO GRAMAJO' | 553/2629 filas
+2026-05-28 11:29:45,597 [INFO] ONTs excluidas: 1 filtradas (4 en lista) — quedan 552
+2026-05-28 11:29:45,598 [INFO] Cache de localización: 555 ONTs conocidas
+2026-05-28 11:29:45,598 [INFO] Delta: 201 nuevas + 351 en cache = 552 total
+2026-05-28 11:29:45,598 [INFO] Sin token válido en cache — relogueando...
+2026-05-28 11:29:45,598 [INFO] Abriendo Edge para capturar token...
+2026-05-28 11:30:13,620 [INFO] Login detectado
+2026-05-28 11:30:18,622 [INFO] Estrategia 1: captura via CDP Network...
+2026-05-28 11:30:22,732 [INFO] Token capturado via CDP Network logs
+2026-05-28 11:30:22,732 [INFO] Token capturado (454 chars, expira en 20.0h  (legajo=u178516))
+2026-05-28 11:30:22,732 [INFO] Token cacheado en C:\Dx_pipeline\tau_token.txt
+2026-05-28 11:30:28,043 [INFO] Fase LOCALIZAR: 201 ONTs (LastMetricsByOnt)
+2026-05-28 11:31:34,996 [INFO]   [50/201]  elapsed:67s  eta:202s
+2026-05-28 11:33:23,884 [INFO]   [100/201]  elapsed:176s  eta:178s
+2026-05-28 11:34:34,066 [INFO]   [150/201]  elapsed:246s  eta:84s
+2026-05-28 11:35:22,465 [INFO]   [200/201]  elapsed:294s  eta:1s
+2026-05-28 11:35:26,195 [INFO] Fase LOCALIZAR: 138/201 localizadas con OLT
+2026-05-28 11:35:26,251 [INFO] Cache actualizado: 693 ONTs
+2026-05-28 11:35:26,416 [INFO] Fase ESTADO: consultando metricsGrid en 439 puerto(s)...
+2026-05-28 11:35:35,451 [WARNING] metricsGrid vacío para BUAR01/6/3
+2026-05-28 11:36:35,932 [INFO]   [20/439] puertos consultados
+2026-05-28 11:37:30,059 [INFO]   [40/439] puertos consultados
+2026-05-28 11:38:26,439 [INFO]   [60/439] puertos consultados
+2026-05-28 11:39:46,314 [INFO]   [80/439] puertos consultados
+2026-05-28 11:41:10,522 [INFO]   [100/439] puertos consultados
+2026-05-28 11:42:11,506 [INFO]   [120/439] puertos consultados
+2026-05-28 11:43:18,437 [INFO]   [140/439] puertos consultados
+2026-05-28 11:44:45,148 [INFO]   [160/439] puertos consultados
+2026-05-28 11:45:49,441 [INFO]   [180/439] puertos consultados
+2026-05-28 11:46:54,584 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 11:47:19,807 [INFO]   Backoff: esperando 10s (intento 2)
+2026-05-28 11:47:58,251 [INFO]   [200/439] puertos consultados
+2026-05-28 11:49:01,835 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 11:49:20,978 [INFO]   [220/439] puertos consultados
+2026-05-28 11:50:30,800 [INFO]   [240/439] puertos consultados
+2026-05-28 11:51:25,132 [INFO]   [260/439] puertos consultados
+2026-05-28 11:52:11,907 [INFO]   [280/439] puertos consultados
+2026-05-28 11:53:02,007 [INFO]   [300/439] puertos consultados
+2026-05-28 11:53:58,807 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 11:54:39,540 [INFO]   [320/439] puertos consultados
+2026-05-28 11:56:03,581 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 11:56:26,416 [INFO]   [340/439] puertos consultados
+2026-05-28 11:57:24,922 [INFO]   [360/439] puertos consultados
+2026-05-28 11:57:45,440 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 11:58:58,369 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 11:59:33,724 [INFO]   [380/439] puertos consultados
+2026-05-28 11:59:58,657 [INFO]   Backoff: esperando 5s (intento 1)
+2026-05-28 12:01:05,802 [INFO]   [400/439] puertos consultados
+2026-05-28 12:02:50,625 [INFO]   [420/439] puertos consultados
+2026-05-28 12:04:06,228 [INFO] Fase ESTADO completada. Distribución:
+2026-05-28 12:04:06,232 [INFO]     OK: 473
+2026-05-28 12:04:06,232 [INFO]     DESCONOCIDO: 66
+2026-05-28 12:04:06,232 [INFO]     REDUCED_ROBUSTNESS: 7
+2026-05-28 12:04:06,232 [INFO]     SWITCHED_OFF: 5
+2026-05-28 12:04:06,232 [INFO]     UNKNOW: 1
+2026-05-28 12:04:06,388 [INFO] Fase RESCATE: 2 ONTs en cache de inalcanzables (skip)
+2026-05-28 12:04:06,390 [INFO] Fase RESCATE: 63 ONTs → gpon/values (timeout=5s, max_retry=1)
+2026-05-28 12:04:11,582 [ERROR] ONT 414C434CFBDA4A56 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 12:04:17,035 [ERROR] ONT 485754435E94F9B3 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 12:04:22,540 [ERROR] ONT 414C434CB261DD26 — falló 1 veces: HTTPSConnectionPool(host='tau-bff.telecom.com.ar', port=443): Read timed out. (read timeout=5)
+2026-05-28 12:04:24,048 [INFO]   ✅ 485754437BE4BCB6: DESCONOCIDO → OK (rxOnt=-19.1 dBm)
+2026-05-28 12:04:24,787 [INFO]   ✅ 485754435434E8B7: DESCONOCIDO → OK (rxOnt=-17.7 dBm)
+2026-05-28 12:04:26,804 [INFO]   ✅ 4857544358F583AC: DESCONOCIDO → OK (rxOnt=-19.1 dBm)
+2026-05-28 12:04:27,660 [INFO]   ✅ 485754435BFF70B3: DESCONOCIDO → OK (rxOnt=-19.1 dBm)
+2026-05-28 12:04:28,773 [INFO]   ✅ 4857544301B5F2AD: DESCONOCIDO → OK (rxOnt=-17.7 dBm)
+2026-05-28 12:04:29,328 [INFO]   ✅ 414C434CFBD9D1D2: DESCONOCIDO → OK (rxOnt=-19.1 dBm)
+2026-05-28 12:04:30,509 [INFO]   ✅ 4857544356C8D2B7: DESCONOCIDO → OK (rxOnt=-18.0 dBm)
+2026-05-28 12:04:31,049 [INFO]   ✅ 48575443EE16EBAE: DESCONOCIDO → OK (rxOnt=-17.9 dBm)
+2026-05-28 12:04:31,814 [INFO]   ✅ 5445414E192905E2: DESCONOCIDO → OK (rxOnt=-19.3 dBm)
+2026-05-28 12:04:33,011 [INFO]   ✅ 48575443B151D5B0: DESCONOCIDO → OK (rxOnt=-21.1 dBm)
+2026-05-28 12:04:33,618 [INFO]   ✅ 485754436177C3B6: DESCONOCIDO → OK (rxOnt=-15.6 dBm)
+2026-05-28 12:04:34,210 [INFO]   ✅ 414C434CFBE54F3F: DESCONOCIDO → OK (rxOnt=-21.8 dBm)
+2026-05-28 12:04:35,516 [INFO]   ✅ 48575443F60412AE: DESCONOCIDO → OK (rxOnt=-22.2 dBm)
+2026-05-28 12:04:36,056 [INFO]   ✅ 414C434CFBDA1665: DESCONOCIDO → OK (rxOnt=-15.1 dBm)
+2026-05-28 12:04:36,671 [INFO]   ✅ 48575443B59CB3B3: DESCONOCIDO → OK (rxOnt=-17.7 dBm)
+2026-05-28 12:04:37,532 [INFO]   ✅ 48575443C54844B3: DESCONOCIDO → OK (rxOnt=-17.5 dBm)
+2026-05-28 12:04:38,241 [INFO]   ✅ 485754438061F4A3: DESCONOCIDO → OK (rxOnt=-20.0 dBm)
+2026-05-28 12:04:39,747 [INFO]   ✅ 414C434CB262F6F0: DESCONOCIDO → OK (rxOnt=-19.9 dBm)
+2026-05-28 12:04:40,496 [INFO]   ✅ 485754431586A2AB: DESCONOCIDO → OK (rxOnt=-18.3 dBm)
+2026-05-28 12:04:41,073 [INFO]   ✅ 48575443542E11B7: DESCONOCIDO → OK (rxOnt=-21.4 dBm)
+2026-05-28 12:04:41,612 [INFO]   ✅ 4857544373FD4EB0: DESCONOCIDO → OK (rxOnt=-18.8 dBm)
+2026-05-28 12:04:42,174 [INFO]   ✅ 48575443A71DA7AE: DESCONOCIDO → OK (rxOnt=-15.6 dBm)
+2026-05-28 12:04:42,926 [INFO]   ✅ 485754435873CBAC: DESCONOCIDO → OK (rxOnt=-23.0 dBm)
+2026-05-28 12:04:44,015 [INFO]   ✅ 534D42530045739F: DESCONOCIDO → OK (rxOnt=-16.6 dBm)
+2026-05-28 12:04:45,543 [INFO]   ✅ 48575443616BBAB6: DESCONOCIDO → OK (rxOnt=-20.6 dBm)
+2026-05-28 12:04:46,073 [INFO]   ✅ 48575443A56AC3AE: DESCONOCIDO → OK (rxOnt=-21.7 dBm)
+2026-05-28 12:04:46,906 [INFO]   ✅ 414C434CB2B690D8: DESCONOCIDO → OK (rxOnt=-17.3 dBm)
+2026-05-28 12:04:47,504 [INFO]   ✅ 414C434CFBDA2D54: DESCONOCIDO → OK (rxOnt=-13.8 dBm)
+2026-05-28 12:04:48,013 [INFO]   ✅ ALCLB49533EE: DESCONOCIDO → OK (rxOnt=-18.3 dBm)
+2026-05-28 12:04:48,576 [INFO]   ✅ 48575443593287AC: DESCONOCIDO → OK (rxOnt=-20.9 dBm)
+2026-05-28 12:04:49,116 [INFO]   ✅ ALCLFBFEBBF0: DESCONOCIDO → OK (rxOnt=-19.6 dBm)
+2026-05-28 12:04:49,648 [INFO]   ✅ ALCLB47949D6: DESCONOCIDO → OK (rxOnt=-21.5 dBm)
+2026-05-28 12:04:50,207 [INFO]   ✅ 48575443E47956AE: DESCONOCIDO → OK (rxOnt=-20.6 dBm)
+2026-05-28 12:04:50,732 [INFO]   ✅ 48575443618131B6: DESCONOCIDO → OK (rxOnt=-22.4 dBm)
+2026-05-28 12:04:51,295 [INFO]   ✅ 4857544368E79EAF: DESCONOCIDO → OK (rxOnt=-18.7 dBm)
+2026-05-28 12:04:51,854 [INFO]   ✅ ALCLFBD9DF05: DESCONOCIDO → OK (rxOnt=-20.6 dBm)
+2026-05-28 12:04:53,416 [INFO]   ✅ ALCLB47B58EA: DESCONOCIDO → OK (rxOnt=-18.4 dBm)
+2026-05-28 12:04:54,703 [INFO]   ✅ 414C434CB261DCAD: DESCONOCIDO → OK (rxOnt=-19.8 dBm)
+2026-05-28 12:04:55,321 [INFO]   ✅ ALCLB262CBB2: DESCONOCIDO → OK (rxOnt=-18.9 dBm)
+2026-05-28 12:04:55,841 [INFO]   ✅ 48575443F6643AAF: DESCONOCIDO → OK (rxOnt=-16.4 dBm)
+2026-05-28 12:04:56,395 [INFO]   ✅ 48575443542840B7: DESCONOCIDO → OK (rxOnt=-20.6 dBm)
+2026-05-28 12:04:56,906 [INFO]   ✅ 48575443F6053FAE: DESCONOCIDO → OK (rxOnt=-19.8 dBm)
+2026-05-28 12:04:57,465 [INFO]   ✅ 414C434CB4077FE5: DESCONOCIDO → OK (rxOnt=-23.3 dBm)
+2026-05-28 12:04:58,005 [INFO]   ✅ 534D425300456D73: DESCONOCIDO → OK (rxOnt=-20.2 dBm)
+2026-05-28 12:04:58,006 [INFO]   [50/63] rescatadas:44
+2026-05-28 12:05:01,267 [INFO]   ✅ 48575443C1EF89B3: DESCONOCIDO → OK (rxOnt=-21.6 dBm)
+2026-05-28 12:05:02,695 [INFO]   ✅ 48575443A71401AE: DESCONOCIDO → OK (rxOnt=-17.5 dBm)
+2026-05-28 12:05:03,206 [INFO]   ✅ 48575443157DECAB: DESCONOCIDO → OK (rxOnt=-20.7 dBm)
+2026-05-28 12:05:04,164 [INFO]   ✅ 414C434CFBFEBF24: DESCONOCIDO → OK (rxOnt=-17.4 dBm)
+2026-05-28 12:05:04,689 [INFO]   ✅ 485754437BF434B6: DESCONOCIDO → OK (rxOnt=-22.1 dBm)
+2026-05-28 12:05:05,210 [INFO]   ✅ 4857544310764BB3: DESCONOCIDO → OK (rxOnt=-22.4 dBm)
+2026-05-28 12:05:05,766 [INFO]   ✅ 48575443369D91B7: DESCONOCIDO → OK (rxOnt=-20.3 dBm)
+2026-05-28 12:05:06,359 [INFO]   ✅ 534D425300263136: DESCONOCIDO → OK (rxOnt=-19.1 dBm)
+2026-05-28 12:05:06,998 [INFO]   ✅ 4857544357B2DEAF: DESCONOCIDO → OK (rxOnt=-21.7 dBm)
+2026-05-28 12:05:07,764 [INFO]   ✅ ALCLB4934FE4: DESCONOCIDO → OK (rxOnt=-17.6 dBm)
+2026-05-28 12:05:10,759 [INFO]   3 ONTs agregadas a cache de inalcanzables (no se reintentarán por 7 días)
+2026-05-28 12:05:10,815 [INFO] Fase RESCATE completada: 54 reclasificadas de 63
+2026-05-28 12:05:10,815 [INFO]   OK: 54
+2026-05-28 12:05:10,816 [INFO]   DESCONOCIDO: 8
+2026-05-28 12:05:10,816 [INFO]   UNKNOW: 1
+2026-05-28 12:05:10,829 [INFO] Filtradas (DEGRADED + INTERRUPTED): 0 de 552
+2026-05-28 12:05:10,906 [INFO] Generando Resumen_por_Tecnico...
+2026-05-28 12:05:11,093 [INFO]   Técnicos en resumen: 9
+2026-05-28 12:05:11,683 [INFO] Generando Excels por supervisor...
+2026-05-28 12:05:11,716 [INFO]   → analisis_FEDERICO_GRAMAJO.xlsx  (9 técnicos, 0 a verificar)
+2026-05-28 12:05:11,717 [INFO]   1 archivos generados en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\por_supervisor\analisis_v3_20260528_120510
+2026-05-28 12:05:11,899 [INFO]   → informe_FEDERICO_GRAMAJO.xlsx
+2026-05-28 12:05:11,899 [INFO]   1 informes ejecutivos en: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\informes\informe_20260528_120510
+2026-05-28 12:05:11,902 [INFO] =======================================================
+2026-05-28 12:05:11,902 [INFO] Archivo principal: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos\final_con_tau_v3_20260528_120510.xlsx
+2026-05-28 12:05:11,903 [INFO]   Total:          552 filas
+2026-05-28 12:05:11,903 [INFO]   Estado del servicio (TODAS las OTs):
+2026-05-28 12:05:11,905 [INFO]     OK: 527
+2026-05-28 12:05:11,905 [INFO]     REDUCED_ROBUSTNESS: 7
+2026-05-28 12:05:11,905 [INFO]     SWITCHED_OFF: 5
+2026-05-28 12:05:11,907 [INFO]     UNKNOW: 1
+2026-05-28 12:05:11,907 [INFO]     DESCONOCIDO: 12
+2026-05-28 12:05:11,907 [INFO]   Sin_Senal_ONT (DEGRADED+INTERRUPTED): 0 filas
+2026-05-28 12:05:11,908 [INFO]   Cache loc:      693 ONTs
+2026-05-28 12:05:11,908 [INFO] Proceso finalizado v3

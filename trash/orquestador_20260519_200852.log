@@ -1,0 +1,38 @@
+2026-05-19 20:08:52,095 [INFO] =======================================================
+2026-05-19 20:08:52,095 [INFO] Pipeline Supervisión Calidad FTTH — Telecom Argentina
+2026-05-19 20:08:52,095 [INFO] Región Tucumán | 19/05/2026 20:08
+2026-05-19 20:08:52,095 [INFO] *** MODO DRY-RUN — sin ejecución real ***
+2026-05-19 20:08:52,095 [INFO] =======================================================
+2026-05-19 20:08:52,111 [INFO] 🔬 MODO MVP ACTIVO → supervisor: 'FEDERICO GRAMAJO'
+2026-05-19 20:08:52,111 [INFO]    Para masivo: cambiar mvp.activo=false en config.json
+2026-05-19 20:08:52,111 [INFO] Etapas a correr: [6]
+2026-05-19 20:08:52,111 [INFO] Corrida ID: 20260519_200852
+2026-05-19 20:08:52,111 [INFO] 
+=======================================================
+2026-05-19 20:08:52,111 [INFO] ETAPA 6 — NOTIFICACIÓN
+2026-05-19 20:08:52,111 [INFO] =======================================================
+2026-05-19 20:08:52,111 [INFO]   Generando informes por supervisor...
+2026-05-19 20:08:52,111 [INFO]   Corriendo: generar_informe.py 
+2026-05-19 20:08:52,111 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\generar_informe.py
+2026-05-19 20:08:52,111 [INFO]   Generando mails por supervisor...
+2026-05-19 20:08:52,111 [INFO]   Corriendo: notificar_desfasados.py 
+2026-05-19 20:08:52,111 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\notificar_desfasados.py
+2026-05-19 20:08:52,111 [INFO]   Enviando mails a supervisores...
+2026-05-19 20:08:52,111 [INFO]   Corriendo: enviar_mails.py 
+2026-05-19 20:08:52,111 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\enviar_mails.py
+2026-05-19 20:08:52,111 [INFO]   Enviando resumen gerencial...
+2026-05-19 20:08:52,125 [INFO]   Corriendo: enviar_resumen_gerencial.py 
+2026-05-19 20:08:52,125 [INFO]   [DRY-RUN] C:\Dx_pipeline\venv\Scripts\python.exe C:\Dx_pipeline\enviar_resumen_gerencial.py
+2026-05-19 20:08:52,125 [INFO]   Enviando WhatsApp a técnicos...
+2026-05-19 20:08:52,125 [INFO]   Consultando técnicos con casos activos...
+2026-05-19 20:08:52,330 [INFO]   1 técnicos con casos activos
+2026-05-19 20:08:52,610 [INFO]   [DRY-RUN] WA → 543816406136: 📡 Calidad FTTH — Telecom Argentina
+
+Técnico: Edgardo Nicolas...
+2026-05-19 20:08:52,610 [INFO]   WhatsApp: 1 enviados | 0 errores | 0 sin contacto
+2026-05-19 20:08:52,610 [INFO]   ✅ Etapa 6 OK (0s)
+2026-05-19 20:08:52,616 [INFO] 
+=======================================================
+2026-05-19 20:08:52,616 [INFO] Pipeline finalizado: 0.0 minutos
+2026-05-19 20:08:52,616 [INFO] Log guardado en: C:\Dx_pipeline\trash\orquestador_20260519_200852.log
+2026-05-19 20:08:52,616 [INFO] =======================================================

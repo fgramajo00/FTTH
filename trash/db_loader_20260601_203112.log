@@ -1,0 +1,55 @@
+2026-06-01 20:31:12,402 [INFO] DB: C:\Dx_db\pipeline.db
+2026-06-01 20:31:12,402 [INFO] Datos: C:\Users\u178516\OneDrive - Telecom Argentina SA\Desktop\Dx\datos
+2026-06-01 20:31:12,408 [INFO] Archivos TAU v2 encontrados: 0
+2026-06-01 20:31:12,409 [INFO] TAU v2 — Total: {'leidas': 0, 'insertadas': 0, 'saltadas': 0}
+2026-06-01 20:31:12,410 [INFO] Archivos TAU v3 encontrados: 3
+2026-06-01 20:31:12,411 [INFO] Procesando TAU: final_con_tau_v3_20260531_123011.xlsx
+2026-06-01 20:31:12,775 [INFO]   fecha_consulta inferida: 2026-05-31 12:30:11
+2026-06-01 20:31:12,777 [INFO]   Filas: 3  Columnas mapeadas: 17
+2026-06-01 20:31:12,817 [INFO]   Ya hay 3 lecturas con esa fecha — salto archivo
+2026-06-01 20:31:12,817 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260531_123011.xlsx
+2026-06-01 20:31:12,970 [INFO]   Ya cargado (12 filas) — salto
+2026-06-01 20:31:12,981 [INFO]   Resumen ya cargado para final_con_tau_v3_20260531_123011.xlsx — skip
+2026-06-01 20:31:12,981 [INFO] Procesando TAU: final_con_tau_v3_20260531_173740.xlsx
+2026-06-01 20:31:13,015 [INFO]   fecha_consulta inferida: 2026-05-31 17:37:40
+2026-06-01 20:31:13,015 [INFO]   Filas: 4  Columnas mapeadas: 17
+2026-06-01 20:31:13,018 [INFO]   Ya hay 4 lecturas con esa fecha — salto archivo
+2026-06-01 20:31:13,019 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260531_173740.xlsx
+2026-06-01 20:31:13,201 [INFO]   Total: 535 filas | con rxOnt válido: 0
+2026-06-01 20:31:13,201 [INFO]   Insertadas: 0  Saltadas: 0
+2026-06-01 20:31:13,202 [INFO]   Resumen ya cargado para final_con_tau_v3_20260531_173740.xlsx — skip
+2026-06-01 20:31:13,202 [INFO] Procesando TAU: final_con_tau_v3_20260601_203110.xlsx
+2026-06-01 20:31:13,229 [INFO]   fecha_consulta inferida: 2026-06-01 20:31:10
+2026-06-01 20:31:13,230 [INFO]   Filas: 1  Columnas mapeadas: 17
+2026-06-01 20:31:13,246 [INFO]   Insertadas: 1  Saltadas: 0
+2026-06-01 20:31:13,246 [INFO] Procesando TAU Total v3: final_con_tau_v3_20260601_203110.xlsx
+2026-06-01 20:31:13,403 [INFO]   Total: 491 filas | con rxOnt válido: 2
+2026-06-01 20:31:13,415 [INFO]   Insertadas: 2  Saltadas: 0
+2026-06-01 20:31:13,442 [INFO]   Resumen cargado: 490 OTs | OK:470 INT:1 DESC:8
+2026-06-01 20:31:13,442 [INFO] TAU v3 Detalle — Total: {'leidas': 8, 'insertadas': 1, 'saltadas': 7}
+2026-06-01 20:31:13,442 [INFO] TAU v3 Total   — Total: {'leidas': 1561, 'insertadas': 2, 'saltadas': 535}
+2026-06-01 20:31:13,442 [INFO] Buscando ONTs resueltas en: final_con_tau_v3_20260601_203110.xlsx
+2026-06-01 20:31:13,666 [INFO]   ✅ 48575443CAEF2BB3: INTERRUPTED → OK
+2026-06-01 20:31:13,667 [INFO]   ONTs resueltas: 1 de 73 en problema
+2026-06-01 20:31:13,667 [INFO] ONTs resueltas: 1
+2026-06-01 20:31:13,668 [INFO] 
+2026-06-01 20:31:13,701 [INFO] ✅ Estados TAU normalizados: 0 registros
+2026-06-01 20:31:13,701 [INFO] 
+2026-06-01 20:31:13,727 [INFO] ============================================================
+2026-06-01 20:31:13,728 [INFO] ML READINESS
+2026-06-01 20:31:13,728 [INFO] ============================================================
+2026-06-01 20:31:13,728 [INFO]   ❌ dias_historial_tau: 37 días (desde 2026-04-25 hasta 2026-06-01)
+2026-06-01 20:31:13,728 [INFO]   ✅ positivos_con_tau: 911 labels positivos con lectura TAU
+2026-06-01 20:31:13,728 [INFO]   ✅ ots_con_rxont: 2632 OTs únicas con rx_ont no nulo
+2026-06-01 20:31:13,728 [INFO]   ⏳ ML no activo (2/3 condiciones). Pendiente: historial TAU: 37/90 días
+2026-06-01 20:31:13,730 [INFO] ============================================================
+2026-06-01 20:31:13,730 [INFO] ============================================================
+2026-06-01 20:31:13,731 [INFO] Estado de carga
+2026-06-01 20:31:13,731 [INFO] ============================================================
+2026-06-01 20:31:13,749 [INFO]   ot_intervenciones: 10,877
+2026-06-01 20:31:13,749 [INFO]   tau_lecturas:      21,445
+2026-06-01 20:31:13,752 [INFO]   Rango fechas:      2026-01-02 08:33:32  →  2026-05-30 15:42:59
+2026-06-01 20:31:13,766 [INFO]   Últimas fuentes:
+2026-06-01 20:31:13,766 [INFO]     final.xlsx: 10,877
+2026-06-01 20:31:13,770 [INFO]   TAU rango:         2026-04-25 15:33:21  →  2026-06-01T20:31:13
+2026-06-01 20:31:13,772 [INFO] Listo

@@ -1,0 +1,15 @@
+2026-06-01 16:03:27,219 [INFO] ============================================================
+2026-06-01 16:03:27,220 [INFO] Carga de acompañamientos — Pipeline FTTH Tucumán
+2026-06-01 16:03:27,220 [INFO] ============================================================
+2026-06-01 16:03:27,220 [INFO]   Config cargado desde: C:\Dx_db\config.json
+2026-06-01 16:03:27,224 [INFO] Leyendo: Registro de Acompañamiento Técnico FTTH.xlsx
+2026-06-01 16:03:27,623 [INFO]   5 respuestas encontradas
+2026-06-01 16:03:27,623 [INFO]   Columnas: ['Id', 'Hora de inicio', 'Hora de finalización', 'Correo electrónico', 'Nombre', 'Supervisor que registra:', 'Tecnico acompañado:', 'Fecha del acompañamiento:\xa0', 'Tipo de intervencion:\xa0', '¿La intervención tiene OT asociada?\n', 'Número/s de OT o codcaso (separados por coma si son varios)', 'Serial de la ONT', '¿Qué aspectos se trabajaron?', 'Observación adicional (opcional', 'Evaluación del técnico en la intervención']
+2026-06-01 16:03:27,627 [INFO]   Columnas mapeadas por nombre: 15
+2026-06-01 16:03:27,645 [INFO] ============================================================
+2026-06-01 16:03:27,645 [INFO]   Nuevas:     0
+2026-06-01 16:03:27,646 [INFO]   Duplicadas: 5
+2026-06-01 16:03:27,646 [INFO]   Inválidas:  0
+2026-06-01 16:03:27,646 [INFO]   Errores:    0
+2026-06-01 16:03:27,646 [INFO] ============================================================
+2026-06-01 16:03:27,646 [INFO] Sin novedades — todas las respuestas ya estaban cargadas

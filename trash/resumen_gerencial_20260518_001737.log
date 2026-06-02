@@ -1,0 +1,14 @@
+2026-05-18 00:17:37,635 [INFO] ============================================================
+2026-05-18 00:17:37,636 [INFO] Resumen gerencial FTTH
+2026-05-18 00:17:37,636 [INFO] ============================================================
+2026-05-18 00:17:37,639 [INFO] Carpeta de informes: informe_20260518_001735
+2026-05-18 00:17:37,640 [INFO] Informes encontrados: 1
+2026-05-18 00:17:37,640 [INFO]   informe_FEDERICO_GRAMAJO.xlsx
+2026-05-18 00:17:37,685 [INFO] Métricas globales:
+2026-05-18 00:17:37,686 [INFO]   Técnicos: 74 | OTs: 1863
+2026-05-18 00:17:37,686 [INFO]   Fallas TAU: INTERRUPTED=502 DEGRADED=0 ROB=0
+2026-05-18 00:17:37,686 [INFO]   ML ALTO: 3039 | Tasa reit.: 6.9%
+2026-05-18 00:17:45,102 [INFO] ✅ Mail gerencial enviado → HJAcuna@teco.com.ar
+2026-05-18 00:17:45,102 [INFO]    CC: FGramajo@teco.com.ar,AHSilva@personal.com.ar,LEFemenias@personal.com.ar,CMMedina@personal.com.ar
+2026-05-18 00:17:45,103 [INFO]    Adjuntos: 1
+2026-05-18 00:17:45,138 [INFO] ============================================================

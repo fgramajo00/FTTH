@@ -1,0 +1,19 @@
+{
+    "_INSTRUCCIONES": "Agregar esta sección dentro de config.json (al mismo nivel que mvp, smtp, etc.)",
+    "_NOTA": "Reemplazar la ruta de forms_excel con la ruta real del Excel generado por Microsoft Forms",
+
+    "acompañamiento": {
+        "forms_excel": "C:\\Users\\u178516\\OneDrive - Telecom\\Documents\\Registro de Acompañamiento Técnico FTTH.xlsx",
+        "evaluar_impacto_dias": 30,
+        "areas_validas": [
+            "Armado de conectores / pulido",
+            "Tendido de fibra / radio de curvatura",
+            "Procedimiento de conexión y activación",
+            "Uso de herramienta (clivadora, pulidora)",
+            "Actitud y disposición al trabajo",
+            "Cobertura de ONT / Ubicación",
+            "Identificación de falla en red (splitter, port)",
+            "Otro"
+        ]
+    }
+}
